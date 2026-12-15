@@ -1,0 +1,34 @@
+import os, json, numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+plt.rcParams.update({'font.size': 8, 'axes.titlesize': 9, 'axes.labelsize': 9, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'legend.fontsize': 8, 'legend.frameon': False, 'axes.spines.top': False, 'axes.spines.right': False, 'axes.titlelocation': 'left', 'savefig.dpi': 400, 'savefig.bbox': 'tight'})
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); BLUE, GREY, ORANGE, TEAL, LIGHT = '#1F4E9E', '#6B6B6B', '#C8641B', '#1B7F79', '#BDBDBD'
+def check(fig, path, w=None): plt.close(fig)
+def panel_letter(ax, s, dx=-.18, dy=1.02): ax.text(dx, dy, s, transform=ax.transAxes, fontweight='bold', fontsize=10)
+def boxes(ax, B, A):
+    """plain block diagram. B: name -> (x, y, w, h, text, colour); A: list of (from, to, label)"""
+    from matplotlib.patches import FancyBboxPatch
+    for n, (x, y, w, h, t, c) in B.items():
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0,rounding_size=.08', fc=c + '18', ec=c, lw=1.1)); ax.text(x + w / 2, y + h / 2, t, ha='center', va='center', fontsize=7, linespacing=1.3)
+    for p, q, (s, e) in A: ax.annotate('', xy=e, xytext=s, arrowprops=dict(arrowstyle='-|>', lw=1, color=GREY, shrinkA=1, shrinkB=1))
+    ax.axis('off')
+
+R = ROOT + '/results/'; O = ROOT + '/figures/'; V = {'hai-21.03': 'HAI 21.03 (development)', 'hai-20.07': 'HAI 20.07 (confirmation)'}
+fig, ax = plt.subplots(figsize=(7.2, 2.1)); ax.set_xlim(0, 10); ax.set_ylim(0, 2.5); T = [('Zone sensors\nand actuators', GREY), ('Virtual sensors\nresidual per tag,\nzone inputs only', BLUE), ('Zone score\ntail probability vs\nnormal operation', BLUE), ('Attack belief\nbounded evidence\n+ prior', TEAL), ('Zone action\nallow, restrict\nor isolate', ORANGE)]
+boxes(ax, {i: (i * 2.06, .55, 1.72, 1.35, t, c) for i, (t, c) in enumerate(T)}, [(0, 0, ((i * 2.06 + 1.72, 1.22), ((i + 1) * 2.06, 1.22))) for i in range(4)]); fig.savefig(O + 'fig1_overview.png'); check(fig, O + 'fig1_overview.png')
+P = ['No segmentation', 'Plant-wide isolation (q=0.999)', 'Zone isolation (q=0.999)', 'Zone isolation (best q in hindsight)', 'Risk-aware, two actions', 'Risk-aware, three actions']; N = ['No segmentation', 'Plant-wide isolation', 'Zone isolation, fixed threshold', 'Zone isolation, hindsight threshold', 'Risk-aware, two actions', 'Risk-aware, three actions']
+fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.7), sharey=True, gridspec_kw=dict(wspace=.12)); y = np.arange(6)[::-1]
+for a, (v, t), l in zip(ax, V.items(), 'ab'):
+    d = pd.read_csv(f'{R}{v}_policy.csv'); d = d[d.detector == 'GBM-zone'].set_index('policy').loc[P]; a.barh(y, d.harm_per_day, color=ORANGE, height=.62, label='harm from uncontained attack'); a.barh(y, d.intervention_per_day, left=d.harm_per_day, color=LIGHT, hatch='////', edgecolor='white', lw=0, height=.62, label='cost of intervention')
+    for i, c in zip(y, d.cost_per_day): a.text(c + 60, i, f'{c / 1000:.2f}k', va='center', fontsize=7.5)
+    a.set_yticks(y, N); a.set_xlim(0, 5000); a.set_xticks([0, 1000, 2000, 3000, 4000], ['0', '1k', '2k', '3k', '4k']); a.set_xlabel('Expected cost per day'); a.set_title(t)
+panel_letter(ax[0], 'a', dx=-.62); panel_letter(ax[1], 'b', dx=-.04); fig.legend(*ax[0].get_legend_handles_labels(), loc='lower center', ncol=2, bbox_to_anchor=(.5, -.17)); fig.savefig(O + 'fig2_policy_cost.png'); check(fig, O + 'fig2_policy_cost.png')
+M = {'GBM-zone': ('Boosted trees, zone inputs', BLUE, 'o'), 'GBM-plant': ('Boosted trees, plant inputs', TEAL, 's'), 'Ridge-plant': ('Ridge, plant inputs', ORANGE, '^'), 'PCA': ('PCA', GREY, 'D'), 'Autoencoder': ('Autoencoder', '#8F8F8F', 'v')}
+fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.8), gridspec_kw=dict(wspace=.35))
+for j, (a, v) in enumerate(zip(ax[:1], V)): pass
+a = ax[0]
+for i, (m, (n, c, k)) in enumerate(M.items()):
+    q = [pd.read_csv(f'{R}{v}_policy.csv').query('detector==@m and policy=="Risk-aware, three actions"').cost_per_day.iloc[0] for v in V]; a.plot([0, 1], q, color=c, marker=k, lw=2 if m == 'GBM-zone' else 1.1, ms=5, label=n)
+ns = [pd.read_csv(f'{R}{v}_policy.csv').query('policy=="No segmentation"').cost_per_day.iloc[0] for v in V]; a.plot([0, 1], ns, color='black', ls=':', lw=1.2, label='No segmentation'); a.set_xticks([0, 1], ['HAI 21.03', 'HAI 20.07']); a.set_xlim(-.15, 1.15); a.set_ylabel('Cost per day, three actions'); a.set_yticks([0, 2000, 4000, 6000, 8000], ['0', '2k', '4k', '6k', '8k']); a.set_title('Detector choice'); a.legend(loc='upper left', fontsize=7); a.set_ylim(0, 14500); a.set_yticks([0, 2000, 4000, 6000, 8000], ['0', '2k', '4k', '6k', '8k'])
+a = ax[1]; s = pd.read_csv(R + 'hai-20.07_sensitivity.csv'); s = s[s.study == 'intervention cost']
+for p, n, c, k, ls in (('Risk-aware, three actions', 'Risk-aware, three actions', BLUE, 'o', '-'), ('Zone isolation (q=0.999)', 'Zone isolation, fixed', ORANGE, 's', '--'), ('Plant-wide isolation (q=0.999)', 'Plant-wide isolation', GREY, 'D', '-.'), ('No segmentation', 'No segmentation', 'black', None, ':')): q = s[s.policy == p]; a.plot(q.value, q.cost_per_day, color=c, marker=k, ls=ls, ms=4.5, lw=1.4, label=n)
+a.set_xscale('log'); a.set_yscale('log'); a.set_xticks([.125, .25, .5, 1, 2, 4], ['1/8', '1/4', '1/2', '1', '2', '4']); a.minorticks_off(); a.set_yticks([1000, 3000, 10000], ['1k', '3k', '10k']); a.set_ylim(700, 60000); a.set_xlabel('Intervention cost, relative to base'); a.set_ylabel('Cost per day, HAI 20.07'); a.set_title('Cost assumption'); a.legend(loc='upper left', fontsize=7)
+panel_letter(ax[0], 'a'); panel_letter(ax[1], 'b'); fig.savefig(O + 'fig3_sensitivity.png'); check(fig, O + 'fig3_sensitivity.png')

@@ -20,6 +20,15 @@ The replay result above does **not** carry over when isolation acts on a simulat
 | Two actions, trusted fallback | 13.8 |
 | Perfect detection, trusted fallback | 3.8 |
 
+Replacing only the inconsistent signal, with the conduit left open, does help (third study, frozen code, new runs; `results/closed_loop3_frozen.sha256`):
+
+| Unsafe minutes per attack run | Plant as calibrated | Aged plant | 20 altered plants |
+|---|---|---|---|
+| No action | 9.6 | 10.4 | 10.2 |
+| Zone isolation, bounded | 11.0 | 11.7 | 10.9 |
+| Selective gateway | 2.8 | 5.3 | 2.9 |
+| Perfect detection | 2.4 | 3.3 | 2.5 |
+
 ## Reproduce
 
 ```bash
@@ -34,6 +43,9 @@ python src/cost_tables.py results
 cd src && PYTHONPATH=. python closed_loop.py ../results 300        # about 20 minutes
 for w in attack normal; do PYTHONPATH=. python closed_loop2.py ../results $w; done && cd ..
 python src/closed_loop_summary.py results
+cd src && export OMP_NUM_THREADS=1 && for w in base aged altered evade; do python closed_loop3.py ../results $w; done && cd ..   # about 2 hours
+python src/closed_loop3_summary.py results
+python src/setpoints_hai.py data/hai results
 python src/figures.py
 ```
 
@@ -43,12 +55,13 @@ The figures can be redrawn from the included result files without the data.
 
 - `src/detect.py` zone models and baselines; `src/policy.py` evidence, actions, replay; `src/drift.py` calibration drift; `src/cost_tables.py` random cost tables
 - `src/plant.py` simulated plant; `src/closed_loop.py`, `src/closed_loop2.py` closed-loop experiments. `plant.py` gained the trusted-fallback option after the first experiment; behaviour without it is unchanged
+- `src/plant2.py` plant with operator changes and altered constants; `src/gateway.py` signal-selective gateway; `src/closed_loop3.py` its confirmation; `src/setpoints_hai.py` set-point estimation on real data
 - `results/frozen_before_hai-20.07.sha256`: hashes of both scripts recorded before the confirmation run
 - `results/` every number in the paper; `figures/` the paper figures; `scripts/fetch_data.sh` public data at fixed commits
 
 ## Limits
 
-The replay assumes that isolation does not change the process. The simulated plant was written for this study and is not validated against a real one. Costs and consequences are assumptions.
+The gateway does not stop falsified sensors inside a zone. Some real set points cannot be estimated well enough. The replay assumes that isolation does not change the process. The simulated plant was written for this study and is not validated against a real one. Costs and consequences are assumptions.
 
 ## Data and licence
 

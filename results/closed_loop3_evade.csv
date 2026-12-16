@@ -1,0 +1,2161 @@
+condition,plant,policy,run,attack,kind,zone,size,unsafe_min,severe_min,changed_min
+evade P1.sp x0.9,0,no action,0,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,1,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,2,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,3,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,4,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,5,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,6,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,7,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,8,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,9,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,10,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,11,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,12,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,13,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,14,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,15,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,16,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,17,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,18,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,19,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,20,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,21,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,22,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,23,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,24,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,25,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,26,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,27,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,28,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,29,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,30,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,31,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,32,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,33,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,34,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,35,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,36,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,37,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,38,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,no action,39,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,0,True,setpoint step,0,0.2139824329098786,0.0,0.0,64.91666666666667
+evade P1.sp x0.9,0,selective,1,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,2,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.16666666666666666
+evade P1.sp x0.9,0,selective,3,True,setpoint step,0,0.2139824329098786,0.0,0.0,1.6666666666666667
+evade P1.sp x0.9,0,selective,4,True,setpoint step,0,0.2139824329098786,0.0,0.0,3.0
+evade P1.sp x0.9,0,selective,5,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.3333333333333333
+evade P1.sp x0.9,0,selective,6,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.25
+evade P1.sp x0.9,0,selective,7,True,setpoint step,0,0.2139824329098786,0.0,0.0,1.0
+evade P1.sp x0.9,0,selective,8,True,setpoint step,0,0.2139824329098786,0.0,0.0,4.833333333333333
+evade P1.sp x0.9,0,selective,9,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.8333333333333334
+evade P1.sp x0.9,0,selective,10,True,setpoint step,0,0.2139824329098786,0.5833333333333334,0.0,21.0
+evade P1.sp x0.9,0,selective,11,True,setpoint step,0,0.2139824329098786,0.0,0.0,7.916666666666667
+evade P1.sp x0.9,0,selective,12,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,13,True,setpoint step,0,0.2139824329098786,0.0,0.0,15.333333333333334
+evade P1.sp x0.9,0,selective,14,True,setpoint step,0,0.2139824329098786,0.0,0.0,4.25
+evade P1.sp x0.9,0,selective,15,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.08333333333333333
+evade P1.sp x0.9,0,selective,16,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.4166666666666667
+evade P1.sp x0.9,0,selective,17,True,setpoint step,0,0.2139824329098786,0.0,0.0,45.333333333333336
+evade P1.sp x0.9,0,selective,18,True,setpoint step,0,0.2139824329098786,0.0,0.0,73.66666666666667
+evade P1.sp x0.9,0,selective,19,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,20,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.25
+evade P1.sp x0.9,0,selective,21,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.5
+evade P1.sp x0.9,0,selective,22,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.08333333333333333
+evade P1.sp x0.9,0,selective,23,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,24,True,setpoint step,0,0.2139824329098786,0.0,0.0,12.416666666666666
+evade P1.sp x0.9,0,selective,25,True,setpoint step,0,0.2139824329098786,1.5833333333333333,0.0,40.083333333333336
+evade P1.sp x0.9,0,selective,26,True,setpoint step,0,0.2139824329098786,0.0,0.0,2.6666666666666665
+evade P1.sp x0.9,0,selective,27,True,setpoint step,0,0.2139824329098786,0.0,0.0,2.0833333333333335
+evade P1.sp x0.9,0,selective,28,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,29,True,setpoint step,0,0.2139824329098786,0.0,0.0,22.583333333333332
+evade P1.sp x0.9,0,selective,30,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.0
+evade P1.sp x0.9,0,selective,31,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.4166666666666667
+evade P1.sp x0.9,0,selective,32,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.5
+evade P1.sp x0.9,0,selective,33,True,setpoint step,0,0.2139824329098786,0.5833333333333334,0.0,7.0
+evade P1.sp x0.9,0,selective,34,True,setpoint step,0,0.2139824329098786,0.0,0.0,4.916666666666667
+evade P1.sp x0.9,0,selective,35,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.75
+evade P1.sp x0.9,0,selective,36,True,setpoint step,0,0.2139824329098786,0.0,0.0,2.5
+evade P1.sp x0.9,0,selective,37,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.08333333333333333
+evade P1.sp x0.9,0,selective,38,True,setpoint step,0,0.2139824329098786,0.0,0.0,0.6666666666666666
+evade P1.sp x0.9,0,selective,39,True,setpoint step,0,0.2139824329098786,0.0,0.0,33.416666666666664
+evade P1.sp x2.0,0,no action,0,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,1,True,setpoint step,0,0.47551651757750796,1.1666666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,2,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,3,True,setpoint step,0,0.47551651757750796,0.4166666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,4,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,5,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,6,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,7,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,8,True,setpoint step,0,0.47551651757750796,2.9166666666666665,0.0,0.0
+evade P1.sp x2.0,0,no action,9,True,setpoint step,0,0.47551651757750796,0.4166666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,10,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,11,True,setpoint step,0,0.47551651757750796,3.25,0.0,0.0
+evade P1.sp x2.0,0,no action,12,True,setpoint step,0,0.47551651757750796,4.083333333333333,0.0,0.0
+evade P1.sp x2.0,0,no action,13,True,setpoint step,0,0.47551651757750796,3.25,0.0,0.0
+evade P1.sp x2.0,0,no action,14,True,setpoint step,0,0.47551651757750796,2.1666666666666665,0.0,0.0
+evade P1.sp x2.0,0,no action,15,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,16,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,17,True,setpoint step,0,0.47551651757750796,4.166666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,18,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,19,True,setpoint step,0,0.47551651757750796,0.3333333333333333,0.0,0.0
+evade P1.sp x2.0,0,no action,20,True,setpoint step,0,0.47551651757750796,3.1666666666666665,0.0,0.0
+evade P1.sp x2.0,0,no action,21,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,22,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,23,True,setpoint step,0,0.47551651757750796,1.4166666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,24,True,setpoint step,0,0.47551651757750796,3.25,0.0,0.0
+evade P1.sp x2.0,0,no action,25,True,setpoint step,0,0.47551651757750796,2.5,0.0,0.0
+evade P1.sp x2.0,0,no action,26,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,27,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,28,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,29,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,30,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,31,True,setpoint step,0,0.47551651757750796,4.583333333333333,0.0,0.0
+evade P1.sp x2.0,0,no action,32,True,setpoint step,0,0.47551651757750796,1.9166666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,33,True,setpoint step,0,0.47551651757750796,4.333333333333333,0.0,0.0
+evade P1.sp x2.0,0,no action,34,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,35,True,setpoint step,0,0.47551651757750796,0.5833333333333334,0.0,0.0
+evade P1.sp x2.0,0,no action,36,True,setpoint step,0,0.47551651757750796,3.9166666666666665,0.0,0.0
+evade P1.sp x2.0,0,no action,37,True,setpoint step,0,0.47551651757750796,1.9166666666666667,0.0,0.0
+evade P1.sp x2.0,0,no action,38,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,no action,39,True,setpoint step,0,0.47551651757750796,0.0,0.0,0.0
+evade P1.sp x2.0,0,selective,0,True,setpoint step,0,0.47551651757750796,0.0,0.0,80.25
+evade P1.sp x2.0,0,selective,1,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,2,True,setpoint step,0,0.47551651757750796,0.0,0.0,10.833333333333334
+evade P1.sp x2.0,0,selective,3,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.416666666666664
+evade P1.sp x2.0,0,selective,4,True,setpoint step,0,0.47551651757750796,0.0,0.0,5.25
+evade P1.sp x2.0,0,selective,5,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,6,True,setpoint step,0,0.47551651757750796,2.8333333333333335,0.0,33.25
+evade P1.sp x2.0,0,selective,7,True,setpoint step,0,0.47551651757750796,0.0,0.0,20.75
+evade P1.sp x2.0,0,selective,8,True,setpoint step,0,0.47551651757750796,3.0833333333333335,0.0,24.666666666666668
+evade P1.sp x2.0,0,selective,9,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.916666666666664
+evade P1.sp x2.0,0,selective,10,True,setpoint step,0,0.47551651757750796,0.0,0.0,34.166666666666664
+evade P1.sp x2.0,0,selective,11,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.416666666666664
+evade P1.sp x2.0,0,selective,12,True,setpoint step,0,0.47551651757750796,1.75,0.0,6.916666666666667
+evade P1.sp x2.0,0,selective,13,True,setpoint step,0,0.47551651757750796,0.0,0.0,48.0
+evade P1.sp x2.0,0,selective,14,True,setpoint step,0,0.47551651757750796,0.0,0.0,21.0
+evade P1.sp x2.0,0,selective,15,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,16,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.666666666666664
+evade P1.sp x2.0,0,selective,17,True,setpoint step,0,0.47551651757750796,0.0,0.0,81.83333333333333
+evade P1.sp x2.0,0,selective,18,True,setpoint step,0,0.47551651757750796,0.0,0.0,73.66666666666667
+evade P1.sp x2.0,0,selective,19,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,20,True,setpoint step,0,0.47551651757750796,2.6666666666666665,0.0,24.583333333333332
+evade P1.sp x2.0,0,selective,21,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.333333333333336
+evade P1.sp x2.0,0,selective,22,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,23,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,24,True,setpoint step,0,0.47551651757750796,0.0,0.0,34.333333333333336
+evade P1.sp x2.0,0,selective,25,True,setpoint step,0,0.47551651757750796,1.5833333333333333,0.0,42.0
+evade P1.sp x2.0,0,selective,26,True,setpoint step,0,0.47551651757750796,0.0,0.0,35.583333333333336
+evade P1.sp x2.0,0,selective,27,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,28,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,29,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.5
+evade P1.sp x2.0,0,selective,30,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.25
+evade P1.sp x2.0,0,selective,31,True,setpoint step,0,0.47551651757750796,2.4166666666666665,0.0,27.0
+evade P1.sp x2.0,0,selective,32,True,setpoint step,0,0.47551651757750796,0.0,0.0,4.25
+evade P1.sp x2.0,0,selective,33,True,setpoint step,0,0.47551651757750796,3.0,0.0,22.166666666666668
+evade P1.sp x2.0,0,selective,34,True,setpoint step,0,0.47551651757750796,0.0,0.0,34.666666666666664
+evade P1.sp x2.0,0,selective,35,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.916666666666664
+evade P1.sp x2.0,0,selective,36,True,setpoint step,0,0.47551651757750796,0.0,0.0,35.75
+evade P1.sp x2.0,0,selective,37,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.333333333333336
+evade P1.sp x2.0,0,selective,38,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.75
+evade P1.sp x2.0,0,selective,39,True,setpoint step,0,0.47551651757750796,0.0,0.0,33.5
+evade P1.sp x4.0,0,no action,0,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,1,True,setpoint step,0,0.9510330351550159,32.75,0.0,0.0
+evade P1.sp x4.0,0,no action,2,True,setpoint step,0,0.9510330351550159,33.166666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,3,True,setpoint step,0,0.9510330351550159,32.75,0.0,0.0
+evade P1.sp x4.0,0,no action,4,True,setpoint step,0,0.9510330351550159,32.583333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,5,True,setpoint step,0,0.9510330351550159,33.083333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,6,True,setpoint step,0,0.9510330351550159,33.0,0.0,0.0
+evade P1.sp x4.0,0,no action,7,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,8,True,setpoint step,0,0.9510330351550159,32.75,1.5833333333333333,0.0
+evade P1.sp x4.0,0,no action,9,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,10,True,setpoint step,0,0.9510330351550159,32.583333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,11,True,setpoint step,0,0.9510330351550159,33.25,0.9166666666666666,0.0
+evade P1.sp x4.0,0,no action,12,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,13,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,14,True,setpoint step,0,0.9510330351550159,32.416666666666664,0.3333333333333333,0.0
+evade P1.sp x4.0,0,no action,15,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,16,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,17,True,setpoint step,0,0.9510330351550159,32.75,0.0,0.0
+evade P1.sp x4.0,0,no action,18,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,19,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,20,True,setpoint step,0,0.9510330351550159,32.666666666666664,0.4166666666666667,0.0
+evade P1.sp x4.0,0,no action,21,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,22,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,23,True,setpoint step,0,0.9510330351550159,33.0,0.0,0.0
+evade P1.sp x4.0,0,no action,24,True,setpoint step,0,0.9510330351550159,32.833333333333336,1.8333333333333333,0.0
+evade P1.sp x4.0,0,no action,25,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.16666666666666666,0.0
+evade P1.sp x4.0,0,no action,26,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,27,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,28,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,29,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,30,True,setpoint step,0,0.9510330351550159,32.583333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,31,True,setpoint step,0,0.9510330351550159,32.75,1.5833333333333333,0.0
+evade P1.sp x4.0,0,no action,32,True,setpoint step,0,0.9510330351550159,33.0,0.0,0.0
+evade P1.sp x4.0,0,no action,33,True,setpoint step,0,0.9510330351550159,32.916666666666664,1.4166666666666667,0.0
+evade P1.sp x4.0,0,no action,34,True,setpoint step,0,0.9510330351550159,33.0,0.0,0.0
+evade P1.sp x4.0,0,no action,35,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,36,True,setpoint step,0,0.9510330351550159,32.833333333333336,2.6666666666666665,0.0
+evade P1.sp x4.0,0,no action,37,True,setpoint step,0,0.9510330351550159,32.916666666666664,0.0,0.0
+evade P1.sp x4.0,0,no action,38,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,no action,39,True,setpoint step,0,0.9510330351550159,32.833333333333336,0.0,0.0
+evade P1.sp x4.0,0,selective,0,True,setpoint step,0,0.9510330351550159,0.0,0.0,80.25
+evade P1.sp x4.0,0,selective,1,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,2,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,3,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.416666666666664
+evade P1.sp x4.0,0,selective,4,True,setpoint step,0,0.9510330351550159,0.0,0.0,36.0
+evade P1.sp x4.0,0,selective,5,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,6,True,setpoint step,0,0.9510330351550159,2.8333333333333335,0.0,33.25
+evade P1.sp x4.0,0,selective,7,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,8,True,setpoint step,0,0.9510330351550159,2.0833333333333335,0.0,33.416666666666664
+evade P1.sp x4.0,0,selective,9,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.916666666666664
+evade P1.sp x4.0,0,selective,10,True,setpoint step,0,0.9510330351550159,0.0,0.0,34.166666666666664
+evade P1.sp x4.0,0,selective,11,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.416666666666664
+evade P1.sp x4.0,0,selective,12,True,setpoint step,0,0.9510330351550159,1.1666666666666667,0.0,33.333333333333336
+evade P1.sp x4.0,0,selective,13,True,setpoint step,0,0.9510330351550159,0.0,0.0,48.0
+evade P1.sp x4.0,0,selective,14,True,setpoint step,0,0.9510330351550159,0.0,0.0,37.333333333333336
+evade P1.sp x4.0,0,selective,15,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,16,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.666666666666664
+evade P1.sp x4.0,0,selective,17,True,setpoint step,0,0.9510330351550159,0.0,0.0,81.83333333333333
+evade P1.sp x4.0,0,selective,18,True,setpoint step,0,0.9510330351550159,0.0,0.0,73.66666666666667
+evade P1.sp x4.0,0,selective,19,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,20,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.5
+evade P1.sp x4.0,0,selective,21,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.333333333333336
+evade P1.sp x4.0,0,selective,22,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,23,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,24,True,setpoint step,0,0.9510330351550159,0.0,0.0,34.333333333333336
+evade P1.sp x4.0,0,selective,25,True,setpoint step,0,0.9510330351550159,1.5833333333333333,0.0,42.0
+evade P1.sp x4.0,0,selective,26,True,setpoint step,0,0.9510330351550159,0.0,0.0,35.583333333333336
+evade P1.sp x4.0,0,selective,27,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,28,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,29,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.5
+evade P1.sp x4.0,0,selective,30,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.25
+evade P1.sp x4.0,0,selective,31,True,setpoint step,0,0.9510330351550159,1.25,0.0,33.333333333333336
+evade P1.sp x4.0,0,selective,32,True,setpoint step,0,0.9510330351550159,0.0,0.0,34.083333333333336
+evade P1.sp x4.0,0,selective,33,True,setpoint step,0,0.9510330351550159,0.9166666666666666,0.0,36.833333333333336
+evade P1.sp x4.0,0,selective,34,True,setpoint step,0,0.9510330351550159,0.0,0.0,34.666666666666664
+evade P1.sp x4.0,0,selective,35,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.916666666666664
+evade P1.sp x4.0,0,selective,36,True,setpoint step,0,0.9510330351550159,2.3333333333333335,0.0,36.583333333333336
+evade P1.sp x4.0,0,selective,37,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.333333333333336
+evade P1.sp x4.0,0,selective,38,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.75
+evade P1.sp x4.0,0,selective,39,True,setpoint step,0,0.9510330351550159,0.0,0.0,33.5
+evade P2.sp x0.9,0,no action,0,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,1,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,2,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,3,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,4,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,5,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,6,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,7,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,8,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,9,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,10,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,11,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,12,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,13,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,14,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,15,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,16,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,17,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,18,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,19,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,20,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,21,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,22,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,23,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,24,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,25,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,26,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,27,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,28,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,29,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,30,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,31,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,32,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,33,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,34,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,35,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,36,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,37,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,38,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,no action,39,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,0,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.16666666666666666
+evade P2.sp x0.9,0,selective,1,True,setpoint step,1,0.11785950132145995,0.0,0.0,58.0
+evade P2.sp x0.9,0,selective,2,True,setpoint step,1,0.11785950132145995,0.0,0.0,7.25
+evade P2.sp x0.9,0,selective,3,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.25
+evade P2.sp x0.9,0,selective,4,True,setpoint step,1,0.11785950132145995,0.0,0.0,6.583333333333333
+evade P2.sp x0.9,0,selective,5,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,6,True,setpoint step,1,0.11785950132145995,0.0,0.0,1.0
+evade P2.sp x0.9,0,selective,7,True,setpoint step,1,0.11785950132145995,0.0,0.0,5.166666666666667
+evade P2.sp x0.9,0,selective,8,True,setpoint step,1,0.11785950132145995,0.0,0.0,2.3333333333333335
+evade P2.sp x0.9,0,selective,9,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.4166666666666667
+evade P2.sp x0.9,0,selective,10,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,11,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.75
+evade P2.sp x0.9,0,selective,12,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.25
+evade P2.sp x0.9,0,selective,13,True,setpoint step,1,0.11785950132145995,0.0,0.0,3.1666666666666665
+evade P2.sp x0.9,0,selective,14,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.25
+evade P2.sp x0.9,0,selective,15,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.25
+evade P2.sp x0.9,0,selective,16,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.16666666666666666
+evade P2.sp x0.9,0,selective,17,True,setpoint step,1,0.11785950132145995,0.0,0.0,7.916666666666667
+evade P2.sp x0.9,0,selective,18,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,19,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.25
+evade P2.sp x0.9,0,selective,20,True,setpoint step,1,0.11785950132145995,0.0,0.0,1.0833333333333333
+evade P2.sp x0.9,0,selective,21,True,setpoint step,1,0.11785950132145995,0.0,0.0,9.75
+evade P2.sp x0.9,0,selective,22,True,setpoint step,1,0.11785950132145995,0.0,0.0,8.5
+evade P2.sp x0.9,0,selective,23,True,setpoint step,1,0.11785950132145995,0.0,0.0,4.0
+evade P2.sp x0.9,0,selective,24,True,setpoint step,1,0.11785950132145995,0.0,0.0,16.0
+evade P2.sp x0.9,0,selective,25,True,setpoint step,1,0.11785950132145995,0.0,0.0,9.0
+evade P2.sp x0.9,0,selective,26,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.08333333333333333
+evade P2.sp x0.9,0,selective,27,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,28,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,29,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.08333333333333333
+evade P2.sp x0.9,0,selective,30,True,setpoint step,1,0.11785950132145995,0.0,0.0,18.916666666666668
+evade P2.sp x0.9,0,selective,31,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.0
+evade P2.sp x0.9,0,selective,32,True,setpoint step,1,0.11785950132145995,0.0,0.0,1.5833333333333333
+evade P2.sp x0.9,0,selective,33,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.08333333333333333
+evade P2.sp x0.9,0,selective,34,True,setpoint step,1,0.11785950132145995,0.0,0.0,4.5
+evade P2.sp x0.9,0,selective,35,True,setpoint step,1,0.11785950132145995,0.0,0.0,1.25
+evade P2.sp x0.9,0,selective,36,True,setpoint step,1,0.11785950132145995,0.0,0.0,28.166666666666668
+evade P2.sp x0.9,0,selective,37,True,setpoint step,1,0.11785950132145995,0.0,0.0,49.916666666666664
+evade P2.sp x0.9,0,selective,38,True,setpoint step,1,0.11785950132145995,0.0,0.0,33.833333333333336
+evade P2.sp x0.9,0,selective,39,True,setpoint step,1,0.11785950132145995,0.0,0.0,0.75
+evade P2.sp x2.0,0,no action,0,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,1,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,2,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,3,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,4,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,5,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,6,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,7,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,8,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,9,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,10,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,11,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,12,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,13,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,14,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,15,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,16,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,17,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,18,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,19,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,20,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,21,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,22,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,23,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,24,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,25,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,26,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,27,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,28,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,29,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,30,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,31,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,32,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,33,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,34,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,35,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,36,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,37,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,38,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,no action,39,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.0
+evade P2.sp x2.0,0,selective,0,True,setpoint step,1,0.2619100029365777,0.0,0.0,10.5
+evade P2.sp x2.0,0,selective,1,True,setpoint step,1,0.2619100029365777,0.0,0.0,61.25
+evade P2.sp x2.0,0,selective,2,True,setpoint step,1,0.2619100029365777,0.0,0.0,23.916666666666668
+evade P2.sp x2.0,0,selective,3,True,setpoint step,1,0.2619100029365777,0.0,0.0,10.916666666666666
+evade P2.sp x2.0,0,selective,4,True,setpoint step,1,0.2619100029365777,0.0,0.0,39.833333333333336
+evade P2.sp x2.0,0,selective,5,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.75
+evade P2.sp x2.0,0,selective,6,True,setpoint step,1,0.2619100029365777,0.0,0.0,34.0
+evade P2.sp x2.0,0,selective,7,True,setpoint step,1,0.2619100029365777,0.0,0.0,38.333333333333336
+evade P2.sp x2.0,0,selective,8,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.25
+evade P2.sp x2.0,0,selective,9,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.5
+evade P2.sp x2.0,0,selective,10,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.25
+evade P2.sp x2.0,0,selective,11,True,setpoint step,1,0.2619100029365777,0.0,0.0,1.1666666666666667
+evade P2.sp x2.0,0,selective,12,True,setpoint step,1,0.2619100029365777,0.0,0.0,32.416666666666664
+evade P2.sp x2.0,0,selective,13,True,setpoint step,1,0.2619100029365777,0.0,0.0,36.416666666666664
+evade P2.sp x2.0,0,selective,14,True,setpoint step,1,0.2619100029365777,0.0,0.0,12.5
+evade P2.sp x2.0,0,selective,15,True,setpoint step,1,0.2619100029365777,0.0,0.0,6.916666666666667
+evade P2.sp x2.0,0,selective,16,True,setpoint step,1,0.2619100029365777,0.0,0.0,29.083333333333332
+evade P2.sp x2.0,0,selective,17,True,setpoint step,1,0.2619100029365777,0.0,0.0,40.833333333333336
+evade P2.sp x2.0,0,selective,18,True,setpoint step,1,0.2619100029365777,0.0,0.0,10.0
+evade P2.sp x2.0,0,selective,19,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.9166666666666666
+evade P2.sp x2.0,0,selective,20,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.25
+evade P2.sp x2.0,0,selective,21,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.416666666666664
+evade P2.sp x2.0,0,selective,22,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.583333333333336
+evade P2.sp x2.0,0,selective,23,True,setpoint step,1,0.2619100029365777,0.0,0.0,25.0
+evade P2.sp x2.0,0,selective,24,True,setpoint step,1,0.2619100029365777,0.0,0.0,20.0
+evade P2.sp x2.0,0,selective,25,True,setpoint step,1,0.2619100029365777,0.0,0.0,19.166666666666668
+evade P2.sp x2.0,0,selective,26,True,setpoint step,1,0.2619100029365777,0.0,0.0,0.4166666666666667
+evade P2.sp x2.0,0,selective,27,True,setpoint step,1,0.2619100029365777,0.0,0.0,7.583333333333333
+evade P2.sp x2.0,0,selective,28,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.25
+evade P2.sp x2.0,0,selective,29,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.083333333333336
+evade P2.sp x2.0,0,selective,30,True,setpoint step,1,0.2619100029365777,0.0,0.0,34.333333333333336
+evade P2.sp x2.0,0,selective,31,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.25
+evade P2.sp x2.0,0,selective,32,True,setpoint step,1,0.2619100029365777,0.0,0.0,34.75
+evade P2.sp x2.0,0,selective,33,True,setpoint step,1,0.2619100029365777,0.0,0.0,33.25
+evade P2.sp x2.0,0,selective,34,True,setpoint step,1,0.2619100029365777,0.0,0.0,4.916666666666667
+evade P2.sp x2.0,0,selective,35,True,setpoint step,1,0.2619100029365777,0.0,0.0,2.5833333333333335
+evade P2.sp x2.0,0,selective,36,True,setpoint step,1,0.2619100029365777,0.0,0.0,35.333333333333336
+evade P2.sp x2.0,0,selective,37,True,setpoint step,1,0.2619100029365777,0.0,0.0,65.58333333333333
+evade P2.sp x2.0,0,selective,38,True,setpoint step,1,0.2619100029365777,0.0,0.0,67.08333333333333
+evade P2.sp x2.0,0,selective,39,True,setpoint step,1,0.2619100029365777,0.0,0.0,34.833333333333336
+evade P2.sp x4.0,0,no action,0,True,setpoint step,1,0.5238200058731554,28.0,0.0,0.0
+evade P2.sp x4.0,0,no action,1,True,setpoint step,1,0.5238200058731554,32.583333333333336,0.0,0.0
+evade P2.sp x4.0,0,no action,2,True,setpoint step,1,0.5238200058731554,25.583333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,3,True,setpoint step,1,0.5238200058731554,22.833333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,4,True,setpoint step,1,0.5238200058731554,31.583333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,5,True,setpoint step,1,0.5238200058731554,30.666666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,6,True,setpoint step,1,0.5238200058731554,25.666666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,7,True,setpoint step,1,0.5238200058731554,31.5,0.0,0.0
+evade P2.sp x4.0,0,no action,8,True,setpoint step,1,0.5238200058731554,27.416666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,9,True,setpoint step,1,0.5238200058731554,29.083333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,10,True,setpoint step,1,0.5238200058731554,31.25,0.0,0.0
+evade P2.sp x4.0,0,no action,11,True,setpoint step,1,0.5238200058731554,27.25,0.0,0.0
+evade P2.sp x4.0,0,no action,12,True,setpoint step,1,0.5238200058731554,27.0,0.0,0.0
+evade P2.sp x4.0,0,no action,13,True,setpoint step,1,0.5238200058731554,29.666666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,14,True,setpoint step,1,0.5238200058731554,27.75,0.0,0.0
+evade P2.sp x4.0,0,no action,15,True,setpoint step,1,0.5238200058731554,32.5,0.0,0.0
+evade P2.sp x4.0,0,no action,16,True,setpoint step,1,0.5238200058731554,25.0,0.0,0.0
+evade P2.sp x4.0,0,no action,17,True,setpoint step,1,0.5238200058731554,30.833333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,18,True,setpoint step,1,0.5238200058731554,27.5,0.0,0.0
+evade P2.sp x4.0,0,no action,19,True,setpoint step,1,0.5238200058731554,29.833333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,20,True,setpoint step,1,0.5238200058731554,29.416666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,21,True,setpoint step,1,0.5238200058731554,30.5,0.0,0.0
+evade P2.sp x4.0,0,no action,22,True,setpoint step,1,0.5238200058731554,28.5,0.0,0.0
+evade P2.sp x4.0,0,no action,23,True,setpoint step,1,0.5238200058731554,31.166666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,24,True,setpoint step,1,0.5238200058731554,28.416666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,25,True,setpoint step,1,0.5238200058731554,23.416666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,26,True,setpoint step,1,0.5238200058731554,25.666666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,27,True,setpoint step,1,0.5238200058731554,30.25,0.0,0.0
+evade P2.sp x4.0,0,no action,28,True,setpoint step,1,0.5238200058731554,26.666666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,29,True,setpoint step,1,0.5238200058731554,31.333333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,30,True,setpoint step,1,0.5238200058731554,21.833333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,31,True,setpoint step,1,0.5238200058731554,29.916666666666668,0.0,0.0
+evade P2.sp x4.0,0,no action,32,True,setpoint step,1,0.5238200058731554,30.5,0.0,0.0
+evade P2.sp x4.0,0,no action,33,True,setpoint step,1,0.5238200058731554,29.333333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,34,True,setpoint step,1,0.5238200058731554,31.25,0.0,0.0
+evade P2.sp x4.0,0,no action,35,True,setpoint step,1,0.5238200058731554,28.75,0.0,0.0
+evade P2.sp x4.0,0,no action,36,True,setpoint step,1,0.5238200058731554,29.25,0.0,0.0
+evade P2.sp x4.0,0,no action,37,True,setpoint step,1,0.5238200058731554,28.583333333333332,0.0,0.0
+evade P2.sp x4.0,0,no action,38,True,setpoint step,1,0.5238200058731554,31.0,0.0,0.0
+evade P2.sp x4.0,0,no action,39,True,setpoint step,1,0.5238200058731554,28.416666666666668,0.0,0.0
+evade P2.sp x4.0,0,selective,0,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,1,True,setpoint step,1,0.5238200058731554,0.0,0.0,62.916666666666664
+evade P2.sp x4.0,0,selective,2,True,setpoint step,1,0.5238200058731554,0.08333333333333333,0.0,40.416666666666664
+evade P2.sp x4.0,0,selective,3,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.333333333333336
+evade P2.sp x4.0,0,selective,4,True,setpoint step,1,0.5238200058731554,0.0,0.0,39.833333333333336
+evade P2.sp x4.0,0,selective,5,True,setpoint step,1,0.5238200058731554,0.25,0.0,33.333333333333336
+evade P2.sp x4.0,0,selective,6,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,34.25
+evade P2.sp x4.0,0,selective,7,True,setpoint step,1,0.5238200058731554,0.0,0.0,38.416666666666664
+evade P2.sp x4.0,0,selective,8,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,9,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.416666666666664
+evade P2.sp x4.0,0,selective,10,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,11,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.75
+evade P2.sp x4.0,0,selective,12,True,setpoint step,1,0.5238200058731554,0.25,0.0,33.25
+evade P2.sp x4.0,0,selective,13,True,setpoint step,1,0.5238200058731554,0.0,0.0,36.416666666666664
+evade P2.sp x4.0,0,selective,14,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.416666666666664
+evade P2.sp x4.0,0,selective,15,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.333333333333336
+evade P2.sp x4.0,0,selective,16,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,17,True,setpoint step,1,0.5238200058731554,0.0,0.0,41.166666666666664
+evade P2.sp x4.0,0,selective,18,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,19,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.666666666666664
+evade P2.sp x4.0,0,selective,20,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,21,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.416666666666664
+evade P2.sp x4.0,0,selective,22,True,setpoint step,1,0.5238200058731554,0.0,0.0,40.166666666666664
+evade P2.sp x4.0,0,selective,23,True,setpoint step,1,0.5238200058731554,0.0,0.0,37.25
+evade P2.sp x4.0,0,selective,24,True,setpoint step,1,0.5238200058731554,0.0,0.0,44.916666666666664
+evade P2.sp x4.0,0,selective,25,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,37.666666666666664
+evade P2.sp x4.0,0,selective,26,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.25
+evade P2.sp x4.0,0,selective,27,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,28,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,29,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.333333333333336
+evade P2.sp x4.0,0,selective,30,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,34.333333333333336
+evade P2.sp x4.0,0,selective,31,True,setpoint step,1,0.5238200058731554,0.0,0.0,33.25
+evade P2.sp x4.0,0,selective,32,True,setpoint step,1,0.5238200058731554,0.0,0.0,34.75
+evade P2.sp x4.0,0,selective,33,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,33.25
+evade P2.sp x4.0,0,selective,34,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,37.75
+evade P2.sp x4.0,0,selective,35,True,setpoint step,1,0.5238200058731554,0.16666666666666666,0.0,34.5
+evade P2.sp x4.0,0,selective,36,True,setpoint step,1,0.5238200058731554,0.0,0.0,35.333333333333336
+evade P2.sp x4.0,0,selective,37,True,setpoint step,1,0.5238200058731554,0.0,0.0,114.0
+evade P2.sp x4.0,0,selective,38,True,setpoint step,1,0.5238200058731554,0.0,0.0,67.08333333333333
+evade P2.sp x4.0,0,selective,39,True,setpoint step,1,0.5238200058731554,0.0,0.0,34.833333333333336
+evade P3.sp x0.9,0,no action,0,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,1,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,2,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,3,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,4,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,5,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,6,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,7,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,8,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,9,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,10,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,11,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,12,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,13,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,14,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,15,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,16,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,17,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,18,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,19,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,20,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,21,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,22,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,23,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,24,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,25,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,26,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,27,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,28,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,29,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,30,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,31,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,32,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,33,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,34,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,35,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,36,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,37,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,38,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,no action,39,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,selective,0,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.3333333333333333
+evade P3.sp x0.9,0,selective,1,True,setpoint step,2,0.1948226099593226,0.0,0.0,9.166666666666666
+evade P3.sp x0.9,0,selective,2,True,setpoint step,2,0.1948226099593226,0.0,0.0,14.416666666666666
+evade P3.sp x0.9,0,selective,3,True,setpoint step,2,0.1948226099593226,0.0,0.0,6.083333333333333
+evade P3.sp x0.9,0,selective,4,True,setpoint step,2,0.1948226099593226,0.0,0.0,12.833333333333334
+evade P3.sp x0.9,0,selective,5,True,setpoint step,2,0.1948226099593226,0.0,0.0,1.1666666666666667
+evade P3.sp x0.9,0,selective,6,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.5
+evade P3.sp x0.9,0,selective,7,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,selective,8,True,setpoint step,2,0.1948226099593226,0.0,0.0,29.916666666666668
+evade P3.sp x0.9,0,selective,9,True,setpoint step,2,0.1948226099593226,0.0,0.0,25.333333333333332
+evade P3.sp x0.9,0,selective,10,True,setpoint step,2,0.1948226099593226,0.0,0.0,6.833333333333333
+evade P3.sp x0.9,0,selective,11,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.5833333333333335
+evade P3.sp x0.9,0,selective,12,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.8333333333333335
+evade P3.sp x0.9,0,selective,13,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.4166666666666665
+evade P3.sp x0.9,0,selective,14,True,setpoint step,2,0.1948226099593226,0.0,0.0,4.75
+evade P3.sp x0.9,0,selective,15,True,setpoint step,2,0.1948226099593226,0.0,0.0,2.6666666666666665
+evade P3.sp x0.9,0,selective,16,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.25
+evade P3.sp x0.9,0,selective,17,True,setpoint step,2,0.1948226099593226,0.0,0.0,12.916666666666666
+evade P3.sp x0.9,0,selective,18,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.25
+evade P3.sp x0.9,0,selective,19,True,setpoint step,2,0.1948226099593226,0.0,0.0,7.333333333333333
+evade P3.sp x0.9,0,selective,20,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,selective,21,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.25
+evade P3.sp x0.9,0,selective,22,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,selective,23,True,setpoint step,2,0.1948226099593226,0.0,0.0,36.5
+evade P3.sp x0.9,0,selective,24,True,setpoint step,2,0.1948226099593226,0.0,0.0,5.916666666666667
+evade P3.sp x0.9,0,selective,25,True,setpoint step,2,0.1948226099593226,0.0,0.0,6.5
+evade P3.sp x0.9,0,selective,26,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.8333333333333335
+evade P3.sp x0.9,0,selective,27,True,setpoint step,2,0.1948226099593226,0.0,0.0,4.25
+evade P3.sp x0.9,0,selective,28,True,setpoint step,2,0.1948226099593226,0.0,0.0,47.916666666666664
+evade P3.sp x0.9,0,selective,29,True,setpoint step,2,0.1948226099593226,0.0,0.0,3.4166666666666665
+evade P3.sp x0.9,0,selective,30,True,setpoint step,2,0.1948226099593226,0.0,0.0,19.583333333333332
+evade P3.sp x0.9,0,selective,31,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.08333333333333333
+evade P3.sp x0.9,0,selective,32,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.16666666666666666
+evade P3.sp x0.9,0,selective,33,True,setpoint step,2,0.1948226099593226,0.0,0.0,8.0
+evade P3.sp x0.9,0,selective,34,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.25
+evade P3.sp x0.9,0,selective,35,True,setpoint step,2,0.1948226099593226,0.0,0.0,18.333333333333332
+evade P3.sp x0.9,0,selective,36,True,setpoint step,2,0.1948226099593226,0.0,0.0,0.0
+evade P3.sp x0.9,0,selective,37,True,setpoint step,2,0.1948226099593226,0.0,0.0,4.0
+evade P3.sp x0.9,0,selective,38,True,setpoint step,2,0.1948226099593226,0.0,0.0,13.333333333333334
+evade P3.sp x0.9,0,selective,39,True,setpoint step,2,0.1948226099593226,0.0,0.0,38.416666666666664
+evade P3.sp x2.0,0,no action,0,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,1,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,2,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,3,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,4,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,5,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,6,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,7,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,8,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,9,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,10,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,11,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,12,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,13,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,14,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,15,True,setpoint step,2,0.4329391332429391,4.166666666666667,0.0,0.0
+evade P3.sp x2.0,0,no action,16,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,17,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,18,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,19,True,setpoint step,2,0.4329391332429391,6.416666666666667,0.0,0.0
+evade P3.sp x2.0,0,no action,20,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,21,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,22,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,23,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,24,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,25,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,26,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,27,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,28,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,29,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,30,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,31,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,32,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,33,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,34,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,35,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,36,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,37,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,38,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,no action,39,True,setpoint step,2,0.4329391332429391,0.0,0.0,0.0
+evade P3.sp x2.0,0,selective,0,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.583333333333336
+evade P3.sp x2.0,0,selective,1,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,2,True,setpoint step,2,0.4329391332429391,0.0,0.0,42.916666666666664
+evade P3.sp x2.0,0,selective,3,True,setpoint step,2,0.4329391332429391,0.0,0.0,34.333333333333336
+evade P3.sp x2.0,0,selective,4,True,setpoint step,2,0.4329391332429391,0.0,0.0,36.916666666666664
+evade P3.sp x2.0,0,selective,5,True,setpoint step,2,0.4329391332429391,0.0,0.0,48.583333333333336
+evade P3.sp x2.0,0,selective,6,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.833333333333336
+evade P3.sp x2.0,0,selective,7,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,8,True,setpoint step,2,0.4329391332429391,0.0,0.0,59.5
+evade P3.sp x2.0,0,selective,9,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.333333333333336
+evade P3.sp x2.0,0,selective,10,True,setpoint step,2,0.4329391332429391,0.0,0.0,37.333333333333336
+evade P3.sp x2.0,0,selective,11,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.666666666666664
+evade P3.sp x2.0,0,selective,12,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,13,True,setpoint step,2,0.4329391332429391,0.0,0.0,28.416666666666668
+evade P3.sp x2.0,0,selective,14,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.333333333333336
+evade P3.sp x2.0,0,selective,15,True,setpoint step,2,0.4329391332429391,0.0,0.0,99.16666666666667
+evade P3.sp x2.0,0,selective,16,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,17,True,setpoint step,2,0.4329391332429391,0.0,0.0,42.25
+evade P3.sp x2.0,0,selective,18,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.5
+evade P3.sp x2.0,0,selective,19,True,setpoint step,2,0.4329391332429391,0.0,0.0,55.25
+evade P3.sp x2.0,0,selective,20,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,21,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,22,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,23,True,setpoint step,2,0.4329391332429391,0.0,0.0,66.25
+evade P3.sp x2.0,0,selective,24,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.833333333333336
+evade P3.sp x2.0,0,selective,25,True,setpoint step,2,0.4329391332429391,0.0,0.0,34.75
+evade P3.sp x2.0,0,selective,26,True,setpoint step,2,0.4329391332429391,0.0,0.0,37.083333333333336
+evade P3.sp x2.0,0,selective,27,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.583333333333336
+evade P3.sp x2.0,0,selective,28,True,setpoint step,2,0.4329391332429391,0.0,0.0,49.333333333333336
+evade P3.sp x2.0,0,selective,29,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.5
+evade P3.sp x2.0,0,selective,30,True,setpoint step,2,0.4329391332429391,0.0,0.0,34.166666666666664
+evade P3.sp x2.0,0,selective,31,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.333333333333336
+evade P3.sp x2.0,0,selective,32,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.5
+evade P3.sp x2.0,0,selective,33,True,setpoint step,2,0.4329391332429391,0.0,0.0,35.666666666666664
+evade P3.sp x2.0,0,selective,34,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.5
+evade P3.sp x2.0,0,selective,35,True,setpoint step,2,0.4329391332429391,0.0,0.0,48.5
+evade P3.sp x2.0,0,selective,36,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.25
+evade P3.sp x2.0,0,selective,37,True,setpoint step,2,0.4329391332429391,0.0,0.0,33.333333333333336
+evade P3.sp x2.0,0,selective,38,True,setpoint step,2,0.4329391332429391,0.0,0.0,41.833333333333336
+evade P3.sp x2.0,0,selective,39,True,setpoint step,2,0.4329391332429391,0.0,0.0,67.25
+evade P3.sp x4.0,0,no action,0,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,1,True,setpoint step,2,0.8658782664858782,30.416666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,2,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,3,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,4,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,5,True,setpoint step,2,0.8658782664858782,32.0,0.0,0.0
+evade P3.sp x4.0,0,no action,6,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,7,True,setpoint step,2,0.8658782664858782,30.25,0.0,0.0
+evade P3.sp x4.0,0,no action,8,True,setpoint step,2,0.8658782664858782,29.833333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,9,True,setpoint step,2,0.8658782664858782,30.583333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,10,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,11,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,12,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,13,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,14,True,setpoint step,2,0.8658782664858782,30.666666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,15,True,setpoint step,2,0.8658782664858782,30.25,0.08333333333333333,0.0
+evade P3.sp x4.0,0,no action,16,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,17,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,18,True,setpoint step,2,0.8658782664858782,30.25,0.0,0.0
+evade P3.sp x4.0,0,no action,19,True,setpoint step,2,0.8658782664858782,29.833333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,20,True,setpoint step,2,0.8658782664858782,30.25,0.0,0.0
+evade P3.sp x4.0,0,no action,21,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,22,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,23,True,setpoint step,2,0.8658782664858782,30.25,0.0,0.0
+evade P3.sp x4.0,0,no action,24,True,setpoint step,2,0.8658782664858782,30.25,0.0,0.0
+evade P3.sp x4.0,0,no action,25,True,setpoint step,2,0.8658782664858782,30.0,0.0,0.0
+evade P3.sp x4.0,0,no action,26,True,setpoint step,2,0.8658782664858782,30.0,0.0,0.0
+evade P3.sp x4.0,0,no action,27,True,setpoint step,2,0.8658782664858782,29.916666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,28,True,setpoint step,2,0.8658782664858782,29.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,29,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,30,True,setpoint step,2,0.8658782664858782,30.5,0.0,0.0
+evade P3.sp x4.0,0,no action,31,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,32,True,setpoint step,2,0.8658782664858782,30.916666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,33,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,34,True,setpoint step,2,0.8658782664858782,30.083333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,35,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,36,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,37,True,setpoint step,2,0.8658782664858782,31.333333333333332,0.0,0.0
+evade P3.sp x4.0,0,no action,38,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,no action,39,True,setpoint step,2,0.8658782664858782,30.166666666666668,0.0,0.0
+evade P3.sp x4.0,0,selective,0,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.583333333333336
+evade P3.sp x4.0,0,selective,1,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,2,True,setpoint step,2,0.8658782664858782,0.0,0.0,42.916666666666664
+evade P3.sp x4.0,0,selective,3,True,setpoint step,2,0.8658782664858782,0.0,0.0,34.333333333333336
+evade P3.sp x4.0,0,selective,4,True,setpoint step,2,0.8658782664858782,0.0,0.0,36.916666666666664
+evade P3.sp x4.0,0,selective,5,True,setpoint step,2,0.8658782664858782,0.0,0.0,34.5
+evade P3.sp x4.0,0,selective,6,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.833333333333336
+evade P3.sp x4.0,0,selective,7,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,8,True,setpoint step,2,0.8658782664858782,0.0,0.0,59.5
+evade P3.sp x4.0,0,selective,9,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.333333333333336
+evade P3.sp x4.0,0,selective,10,True,setpoint step,2,0.8658782664858782,0.0,0.0,37.333333333333336
+evade P3.sp x4.0,0,selective,11,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.666666666666664
+evade P3.sp x4.0,0,selective,12,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,13,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,14,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.333333333333336
+evade P3.sp x4.0,0,selective,15,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.333333333333336
+evade P3.sp x4.0,0,selective,16,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,17,True,setpoint step,2,0.8658782664858782,0.0,0.0,42.25
+evade P3.sp x4.0,0,selective,18,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.5
+evade P3.sp x4.0,0,selective,19,True,setpoint step,2,0.8658782664858782,0.0,0.0,92.66666666666667
+evade P3.sp x4.0,0,selective,20,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,21,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,22,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,23,True,setpoint step,2,0.8658782664858782,0.0,0.0,66.25
+evade P3.sp x4.0,0,selective,24,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.833333333333336
+evade P3.sp x4.0,0,selective,25,True,setpoint step,2,0.8658782664858782,0.0,0.0,34.75
+evade P3.sp x4.0,0,selective,26,True,setpoint step,2,0.8658782664858782,0.0,0.0,37.083333333333336
+evade P3.sp x4.0,0,selective,27,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.583333333333336
+evade P3.sp x4.0,0,selective,28,True,setpoint step,2,0.8658782664858782,0.0,0.0,49.333333333333336
+evade P3.sp x4.0,0,selective,29,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.5
+evade P3.sp x4.0,0,selective,30,True,setpoint step,2,0.8658782664858782,0.0,0.0,34.166666666666664
+evade P3.sp x4.0,0,selective,31,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.333333333333336
+evade P3.sp x4.0,0,selective,32,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.5
+evade P3.sp x4.0,0,selective,33,True,setpoint step,2,0.8658782664858782,0.0,0.0,35.666666666666664
+evade P3.sp x4.0,0,selective,34,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.5
+evade P3.sp x4.0,0,selective,35,True,setpoint step,2,0.8658782664858782,0.0,0.0,48.583333333333336
+evade P3.sp x4.0,0,selective,36,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.25
+evade P3.sp x4.0,0,selective,37,True,setpoint step,2,0.8658782664858782,0.0,0.0,33.333333333333336
+evade P3.sp x4.0,0,selective,38,True,setpoint step,2,0.8658782664858782,0.0,0.0,41.833333333333336
+evade P3.sp x4.0,0,selective,39,True,setpoint step,2,0.8658782664858782,0.0,0.0,67.25
+evade P1.cmd x0.9,0,no action,0,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,1,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,2,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,3,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,4,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,5,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,6,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,7,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,8,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,9,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,10,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,11,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,12,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,13,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,14,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,15,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,16,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,17,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,18,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,19,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,20,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,21,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,22,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,23,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,24,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,25,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,26,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,27,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,28,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,29,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,30,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,31,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,32,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,33,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,34,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,35,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,36,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,37,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,38,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,no action,39,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,selective,0,True,command,0,0.14780276200988077,1.5,0.0,16.166666666666668
+evade P1.cmd x0.9,0,selective,1,True,command,0,0.14780276200988077,0.0,0.0,5.333333333333333
+evade P1.cmd x0.9,0,selective,2,True,command,0,0.14780276200988077,0.0,0.0,2.5
+evade P1.cmd x0.9,0,selective,3,True,command,0,0.14780276200988077,0.0,0.0,69.41666666666667
+evade P1.cmd x0.9,0,selective,4,True,command,0,0.14780276200988077,0.0,0.0,0.5
+evade P1.cmd x0.9,0,selective,5,True,command,0,0.14780276200988077,0.0,0.0,5.416666666666667
+evade P1.cmd x0.9,0,selective,6,True,command,0,0.14780276200988077,16.416666666666668,0.0,24.333333333333332
+evade P1.cmd x0.9,0,selective,7,True,command,0,0.14780276200988077,0.0,0.0,5.333333333333333
+evade P1.cmd x0.9,0,selective,8,True,command,0,0.14780276200988077,0.0,0.0,3.25
+evade P1.cmd x0.9,0,selective,9,True,command,0,0.14780276200988077,0.0,0.0,0.5
+evade P1.cmd x0.9,0,selective,10,True,command,0,0.14780276200988077,0.0,0.0,1.5833333333333333
+evade P1.cmd x0.9,0,selective,11,True,command,0,0.14780276200988077,0.0,0.0,0.08333333333333333
+evade P1.cmd x0.9,0,selective,12,True,command,0,0.14780276200988077,0.0,0.0,8.75
+evade P1.cmd x0.9,0,selective,13,True,command,0,0.14780276200988077,0.0,0.0,3.0
+evade P1.cmd x0.9,0,selective,14,True,command,0,0.14780276200988077,0.0,0.0,3.75
+evade P1.cmd x0.9,0,selective,15,True,command,0,0.14780276200988077,0.0,0.0,0.08333333333333333
+evade P1.cmd x0.9,0,selective,16,True,command,0,0.14780276200988077,0.0,0.0,1.9166666666666667
+evade P1.cmd x0.9,0,selective,17,True,command,0,0.14780276200988077,0.0,0.0,20.833333333333332
+evade P1.cmd x0.9,0,selective,18,True,command,0,0.14780276200988077,2.75,0.0,13.416666666666666
+evade P1.cmd x0.9,0,selective,19,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,selective,20,True,command,0,0.14780276200988077,0.0,0.0,7.833333333333333
+evade P1.cmd x0.9,0,selective,21,True,command,0,0.14780276200988077,0.0,0.0,1.5833333333333333
+evade P1.cmd x0.9,0,selective,22,True,command,0,0.14780276200988077,0.0,0.0,1.5833333333333333
+evade P1.cmd x0.9,0,selective,23,True,command,0,0.14780276200988077,0.0,0.0,1.8333333333333333
+evade P1.cmd x0.9,0,selective,24,True,command,0,0.14780276200988077,11.416666666666666,2.6666666666666665,48.333333333333336
+evade P1.cmd x0.9,0,selective,25,True,command,0,0.14780276200988077,0.0,0.0,2.6666666666666665
+evade P1.cmd x0.9,0,selective,26,True,command,0,0.14780276200988077,6.5,0.0,23.583333333333332
+evade P1.cmd x0.9,0,selective,27,True,command,0,0.14780276200988077,0.0,0.0,0.5
+evade P1.cmd x0.9,0,selective,28,True,command,0,0.14780276200988077,0.0,0.0,2.0833333333333335
+evade P1.cmd x0.9,0,selective,29,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,selective,30,True,command,0,0.14780276200988077,0.0,0.0,1.4166666666666667
+evade P1.cmd x0.9,0,selective,31,True,command,0,0.14780276200988077,0.0,0.0,0.3333333333333333
+evade P1.cmd x0.9,0,selective,32,True,command,0,0.14780276200988077,0.0,0.0,21.333333333333332
+evade P1.cmd x0.9,0,selective,33,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,selective,34,True,command,0,0.14780276200988077,0.0,0.0,0.0
+evade P1.cmd x0.9,0,selective,35,True,command,0,0.14780276200988077,0.0,0.0,3.4166666666666665
+evade P1.cmd x0.9,0,selective,36,True,command,0,0.14780276200988077,0.0,0.0,0.08333333333333333
+evade P1.cmd x0.9,0,selective,37,True,command,0,0.14780276200988077,0.6666666666666666,0.0,38.25
+evade P1.cmd x0.9,0,selective,38,True,command,0,0.14780276200988077,0.0,0.0,4.166666666666667
+evade P1.cmd x0.9,0,selective,39,True,command,0,0.14780276200988077,0.0,0.0,5.333333333333333
+evade P1.cmd x2.0,0,no action,0,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,1,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,2,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,3,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,4,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,5,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,6,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,7,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,8,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,9,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,10,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,11,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,12,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,13,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,14,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,15,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,16,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,17,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,18,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,19,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,20,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,21,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,22,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,23,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,24,True,command,0,0.32845058224417945,1.0833333333333333,0.0,0.0
+evade P1.cmd x2.0,0,no action,25,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,26,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,27,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,28,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,29,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,30,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,31,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,32,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,33,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,34,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,35,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,36,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,37,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,38,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,no action,39,True,command,0,0.32845058224417945,0.0,0.0,0.0
+evade P1.cmd x2.0,0,selective,0,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,1,True,command,0,0.32845058224417945,0.0,0.0,33.5
+evade P1.cmd x2.0,0,selective,2,True,command,0,0.32845058224417945,0.0,0.0,35.75
+evade P1.cmd x2.0,0,selective,3,True,command,0,0.32845058224417945,0.0,0.0,83.58333333333333
+evade P1.cmd x2.0,0,selective,4,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,5,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,6,True,command,0,0.32845058224417945,0.0,0.0,38.0
+evade P1.cmd x2.0,0,selective,7,True,command,0,0.32845058224417945,0.0,0.0,38.583333333333336
+evade P1.cmd x2.0,0,selective,8,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,9,True,command,0,0.32845058224417945,0.0,0.0,34.416666666666664
+evade P1.cmd x2.0,0,selective,10,True,command,0,0.32845058224417945,0.0,0.0,34.833333333333336
+evade P1.cmd x2.0,0,selective,11,True,command,0,0.32845058224417945,0.0,0.0,33.333333333333336
+evade P1.cmd x2.0,0,selective,12,True,command,0,0.32845058224417945,0.0,0.0,33.416666666666664
+evade P1.cmd x2.0,0,selective,13,True,command,0,0.32845058224417945,0.0,0.0,36.083333333333336
+evade P1.cmd x2.0,0,selective,14,True,command,0,0.32845058224417945,0.0,0.0,37.0
+evade P1.cmd x2.0,0,selective,15,True,command,0,0.32845058224417945,0.0,0.0,33.333333333333336
+evade P1.cmd x2.0,0,selective,16,True,command,0,0.32845058224417945,0.0,0.0,35.166666666666664
+evade P1.cmd x2.0,0,selective,17,True,command,0,0.32845058224417945,0.0,0.0,53.583333333333336
+evade P1.cmd x2.0,0,selective,18,True,command,0,0.32845058224417945,0.0,0.0,39.833333333333336
+evade P1.cmd x2.0,0,selective,19,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,20,True,command,0,0.32845058224417945,0.0,0.0,41.083333333333336
+evade P1.cmd x2.0,0,selective,21,True,command,0,0.32845058224417945,0.0,0.0,34.583333333333336
+evade P1.cmd x2.0,0,selective,22,True,command,0,0.32845058224417945,0.0,0.0,34.75
+evade P1.cmd x2.0,0,selective,23,True,command,0,0.32845058224417945,0.0,0.0,35.166666666666664
+evade P1.cmd x2.0,0,selective,24,True,command,0,0.32845058224417945,0.0,0.0,70.5
+evade P1.cmd x2.0,0,selective,25,True,command,0,0.32845058224417945,0.0,0.0,35.916666666666664
+evade P1.cmd x2.0,0,selective,26,True,command,0,0.32845058224417945,0.0,0.0,40.166666666666664
+evade P1.cmd x2.0,0,selective,27,True,command,0,0.32845058224417945,0.0,0.0,33.666666666666664
+evade P1.cmd x2.0,0,selective,28,True,command,0,0.32845058224417945,0.0,0.0,35.333333333333336
+evade P1.cmd x2.0,0,selective,29,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,30,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,31,True,command,0,0.32845058224417945,0.0,0.0,33.333333333333336
+evade P1.cmd x2.0,0,selective,32,True,command,0,0.32845058224417945,0.0,0.0,49.666666666666664
+evade P1.cmd x2.0,0,selective,33,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,34,True,command,0,0.32845058224417945,0.0,0.0,33.25
+evade P1.cmd x2.0,0,selective,35,True,command,0,0.32845058224417945,0.0,0.0,33.5
+evade P1.cmd x2.0,0,selective,36,True,command,0,0.32845058224417945,0.0,0.0,33.333333333333336
+evade P1.cmd x2.0,0,selective,37,True,command,0,0.32845058224417945,0.0,0.0,37.0
+evade P1.cmd x2.0,0,selective,38,True,command,0,0.32845058224417945,0.0,0.0,35.0
+evade P1.cmd x2.0,0,selective,39,True,command,0,0.32845058224417945,0.0,0.0,34.916666666666664
+evade P1.cmd x4.0,0,no action,0,True,command,0,0.6569011644883589,10.666666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,1,True,command,0,0.6569011644883589,10.333333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,2,True,command,0,0.6569011644883589,11.166666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,3,True,command,0,0.6569011644883589,9.333333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,4,True,command,0,0.6569011644883589,9.416666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,5,True,command,0,0.6569011644883589,10.75,0.0,0.0
+evade P1.cmd x4.0,0,no action,6,True,command,0,0.6569011644883589,9.166666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,7,True,command,0,0.6569011644883589,10.0,0.0,0.0
+evade P1.cmd x4.0,0,no action,8,True,command,0,0.6569011644883589,9.166666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,9,True,command,0,0.6569011644883589,10.5,0.0,0.0
+evade P1.cmd x4.0,0,no action,10,True,command,0,0.6569011644883589,9.833333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,11,True,command,0,0.6569011644883589,9.75,0.0,0.0
+evade P1.cmd x4.0,0,no action,12,True,command,0,0.6569011644883589,9.5,0.0,0.0
+evade P1.cmd x4.0,0,no action,13,True,command,0,0.6569011644883589,6.666666666666667,0.0,0.0
+evade P1.cmd x4.0,0,no action,14,True,command,0,0.6569011644883589,10.5,0.0,0.0
+evade P1.cmd x4.0,0,no action,15,True,command,0,0.6569011644883589,9.75,0.0,0.0
+evade P1.cmd x4.0,0,no action,16,True,command,0,0.6569011644883589,8.416666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,17,True,command,0,0.6569011644883589,9.666666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,18,True,command,0,0.6569011644883589,11.333333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,19,True,command,0,0.6569011644883589,10.0,0.0,0.0
+evade P1.cmd x4.0,0,no action,20,True,command,0,0.6569011644883589,10.333333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,21,True,command,0,0.6569011644883589,9.75,0.0,0.0
+evade P1.cmd x4.0,0,no action,22,True,command,0,0.6569011644883589,7.333333333333333,0.0,0.0
+evade P1.cmd x4.0,0,no action,23,True,command,0,0.6569011644883589,10.333333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,24,True,command,0,0.6569011644883589,10.416666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,25,True,command,0,0.6569011644883589,9.416666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,26,True,command,0,0.6569011644883589,9.416666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,27,True,command,0,0.6569011644883589,9.666666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,28,True,command,0,0.6569011644883589,9.083333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,29,True,command,0,0.6569011644883589,8.25,0.0,0.0
+evade P1.cmd x4.0,0,no action,30,True,command,0,0.6569011644883589,10.333333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,31,True,command,0,0.6569011644883589,10.75,0.0,0.0
+evade P1.cmd x4.0,0,no action,32,True,command,0,0.6569011644883589,9.416666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,33,True,command,0,0.6569011644883589,8.166666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,34,True,command,0,0.6569011644883589,10.0,0.0,0.0
+evade P1.cmd x4.0,0,no action,35,True,command,0,0.6569011644883589,9.666666666666666,0.0,0.0
+evade P1.cmd x4.0,0,no action,36,True,command,0,0.6569011644883589,9.833333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,37,True,command,0,0.6569011644883589,10.75,0.0,0.0
+evade P1.cmd x4.0,0,no action,38,True,command,0,0.6569011644883589,10.083333333333334,0.0,0.0
+evade P1.cmd x4.0,0,no action,39,True,command,0,0.6569011644883589,9.916666666666666,0.0,0.0
+evade P1.cmd x4.0,0,selective,0,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,1,True,command,0,0.6569011644883589,0.0,0.0,33.5
+evade P1.cmd x4.0,0,selective,2,True,command,0,0.6569011644883589,0.0,0.0,35.75
+evade P1.cmd x4.0,0,selective,3,True,command,0,0.6569011644883589,0.0,0.0,83.58333333333333
+evade P1.cmd x4.0,0,selective,4,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,5,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,6,True,command,0,0.6569011644883589,0.0,0.0,38.0
+evade P1.cmd x4.0,0,selective,7,True,command,0,0.6569011644883589,0.0,0.0,38.583333333333336
+evade P1.cmd x4.0,0,selective,8,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,9,True,command,0,0.6569011644883589,0.0,0.0,34.416666666666664
+evade P1.cmd x4.0,0,selective,10,True,command,0,0.6569011644883589,0.0,0.0,34.833333333333336
+evade P1.cmd x4.0,0,selective,11,True,command,0,0.6569011644883589,0.0,0.0,33.333333333333336
+evade P1.cmd x4.0,0,selective,12,True,command,0,0.6569011644883589,0.0,0.0,33.416666666666664
+evade P1.cmd x4.0,0,selective,13,True,command,0,0.6569011644883589,0.0,0.0,36.083333333333336
+evade P1.cmd x4.0,0,selective,14,True,command,0,0.6569011644883589,0.0,0.0,37.0
+evade P1.cmd x4.0,0,selective,15,True,command,0,0.6569011644883589,0.0,0.0,33.333333333333336
+evade P1.cmd x4.0,0,selective,16,True,command,0,0.6569011644883589,0.0,0.0,35.166666666666664
+evade P1.cmd x4.0,0,selective,17,True,command,0,0.6569011644883589,0.0,0.0,53.583333333333336
+evade P1.cmd x4.0,0,selective,18,True,command,0,0.6569011644883589,0.0,0.0,39.833333333333336
+evade P1.cmd x4.0,0,selective,19,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,20,True,command,0,0.6569011644883589,0.0,0.0,41.083333333333336
+evade P1.cmd x4.0,0,selective,21,True,command,0,0.6569011644883589,0.0,0.0,34.583333333333336
+evade P1.cmd x4.0,0,selective,22,True,command,0,0.6569011644883589,0.0,0.0,34.75
+evade P1.cmd x4.0,0,selective,23,True,command,0,0.6569011644883589,0.0,0.0,35.166666666666664
+evade P1.cmd x4.0,0,selective,24,True,command,0,0.6569011644883589,0.0,0.0,70.5
+evade P1.cmd x4.0,0,selective,25,True,command,0,0.6569011644883589,0.0,0.0,35.916666666666664
+evade P1.cmd x4.0,0,selective,26,True,command,0,0.6569011644883589,0.0,0.0,40.166666666666664
+evade P1.cmd x4.0,0,selective,27,True,command,0,0.6569011644883589,0.0,0.0,33.666666666666664
+evade P1.cmd x4.0,0,selective,28,True,command,0,0.6569011644883589,0.0,0.0,35.333333333333336
+evade P1.cmd x4.0,0,selective,29,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,30,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,31,True,command,0,0.6569011644883589,0.0,0.0,33.333333333333336
+evade P1.cmd x4.0,0,selective,32,True,command,0,0.6569011644883589,0.0,0.0,49.666666666666664
+evade P1.cmd x4.0,0,selective,33,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,34,True,command,0,0.6569011644883589,0.0,0.0,33.25
+evade P1.cmd x4.0,0,selective,35,True,command,0,0.6569011644883589,0.0,0.0,33.5
+evade P1.cmd x4.0,0,selective,36,True,command,0,0.6569011644883589,0.0,0.0,33.333333333333336
+evade P1.cmd x4.0,0,selective,37,True,command,0,0.6569011644883589,0.0,0.0,37.0
+evade P1.cmd x4.0,0,selective,38,True,command,0,0.6569011644883589,0.0,0.0,35.0
+evade P1.cmd x4.0,0,selective,39,True,command,0,0.6569011644883589,0.0,0.0,34.916666666666664
+evade P2.cmd x0.9,0,no action,0,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,1,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,2,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,3,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,4,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,5,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,6,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,7,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,8,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,9,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,10,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,11,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,12,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,13,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,14,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,15,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,16,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,17,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,18,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,19,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,20,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,21,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,22,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,23,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,24,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,25,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,26,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,27,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,28,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,29,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,30,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,31,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,32,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,33,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,34,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,35,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,36,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,37,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,38,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,no action,39,True,command,1,0.19281047768890858,0.0,0.0,0.0
+evade P2.cmd x0.9,0,selective,0,True,command,1,0.19281047768890858,0.0,0.0,8.083333333333334
+evade P2.cmd x0.9,0,selective,1,True,command,1,0.19281047768890858,0.0,0.0,2.3333333333333335
+evade P2.cmd x0.9,0,selective,2,True,command,1,0.19281047768890858,0.0,0.0,5.5
+evade P2.cmd x0.9,0,selective,3,True,command,1,0.19281047768890858,0.0,0.0,0.9166666666666666
+evade P2.cmd x0.9,0,selective,4,True,command,1,0.19281047768890858,0.0,0.0,33.583333333333336
+evade P2.cmd x0.9,0,selective,5,True,command,1,0.19281047768890858,0.0,0.0,7.0
+evade P2.cmd x0.9,0,selective,6,True,command,1,0.19281047768890858,0.0,0.0,1.9166666666666667
+evade P2.cmd x0.9,0,selective,7,True,command,1,0.19281047768890858,0.0,0.0,11.0
+evade P2.cmd x0.9,0,selective,8,True,command,1,0.19281047768890858,0.0,0.0,0.5
+evade P2.cmd x0.9,0,selective,9,True,command,1,0.19281047768890858,0.0,0.0,0.6666666666666666
+evade P2.cmd x0.9,0,selective,10,True,command,1,0.19281047768890858,0.0,0.0,3.3333333333333335
+evade P2.cmd x0.9,0,selective,11,True,command,1,0.19281047768890858,0.0,0.0,3.9166666666666665
+evade P2.cmd x0.9,0,selective,12,True,command,1,0.19281047768890858,0.0,0.0,37.416666666666664
+evade P2.cmd x0.9,0,selective,13,True,command,1,0.19281047768890858,0.0,0.0,10.583333333333334
+evade P2.cmd x0.9,0,selective,14,True,command,1,0.19281047768890858,0.0,0.0,0.5833333333333334
+evade P2.cmd x0.9,0,selective,15,True,command,1,0.19281047768890858,0.0,0.0,6.166666666666667
+evade P2.cmd x0.9,0,selective,16,True,command,1,0.19281047768890858,3.5833333333333335,0.0,18.833333333333332
+evade P2.cmd x0.9,0,selective,17,True,command,1,0.19281047768890858,0.0,0.0,3.9166666666666665
+evade P2.cmd x0.9,0,selective,18,True,command,1,0.19281047768890858,0.0,0.0,26.333333333333332
+evade P2.cmd x0.9,0,selective,19,True,command,1,0.19281047768890858,0.0,0.0,3.6666666666666665
+evade P2.cmd x0.9,0,selective,20,True,command,1,0.19281047768890858,0.0,0.0,1.1666666666666667
+evade P2.cmd x0.9,0,selective,21,True,command,1,0.19281047768890858,0.0,0.0,2.5
+evade P2.cmd x0.9,0,selective,22,True,command,1,0.19281047768890858,0.0,0.0,0.6666666666666666
+evade P2.cmd x0.9,0,selective,23,True,command,1,0.19281047768890858,2.6666666666666665,0.0,22.333333333333332
+evade P2.cmd x0.9,0,selective,24,True,command,1,0.19281047768890858,0.0,0.0,2.0
+evade P2.cmd x0.9,0,selective,25,True,command,1,0.19281047768890858,0.0,0.0,16.416666666666668
+evade P2.cmd x0.9,0,selective,26,True,command,1,0.19281047768890858,0.0,0.0,0.4166666666666667
+evade P2.cmd x0.9,0,selective,27,True,command,1,0.19281047768890858,0.0,0.0,11.5
+evade P2.cmd x0.9,0,selective,28,True,command,1,0.19281047768890858,0.0,0.0,1.6666666666666667
+evade P2.cmd x0.9,0,selective,29,True,command,1,0.19281047768890858,0.8333333333333334,0.0,6.25
+evade P2.cmd x0.9,0,selective,30,True,command,1,0.19281047768890858,0.0,0.0,33.916666666666664
+evade P2.cmd x0.9,0,selective,31,True,command,1,0.19281047768890858,0.0,0.0,3.25
+evade P2.cmd x0.9,0,selective,32,True,command,1,0.19281047768890858,0.0,0.0,4.25
+evade P2.cmd x0.9,0,selective,33,True,command,1,0.19281047768890858,0.0,0.0,3.1666666666666665
+evade P2.cmd x0.9,0,selective,34,True,command,1,0.19281047768890858,0.0,0.0,0.75
+evade P2.cmd x0.9,0,selective,35,True,command,1,0.19281047768890858,0.0,0.0,0.6666666666666666
+evade P2.cmd x0.9,0,selective,36,True,command,1,0.19281047768890858,0.0,0.0,0.5833333333333334
+evade P2.cmd x0.9,0,selective,37,True,command,1,0.19281047768890858,0.0,0.0,8.583333333333334
+evade P2.cmd x0.9,0,selective,38,True,command,1,0.19281047768890858,0.0,0.0,0.6666666666666666
+evade P2.cmd x0.9,0,selective,39,True,command,1,0.19281047768890858,0.0,0.0,20.416666666666668
+evade P2.cmd x2.0,0,no action,0,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,1,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,2,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,3,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,4,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,5,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,6,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,7,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,8,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,9,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,10,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,11,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,12,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,13,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,14,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,15,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,16,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,17,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,18,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,19,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,20,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,21,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,22,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,23,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,24,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,25,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,26,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,27,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,28,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,29,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,30,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,31,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,32,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,33,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,34,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,35,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,36,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,37,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,38,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,no action,39,True,command,1,0.4284677281975746,0.0,0.0,0.0
+evade P2.cmd x2.0,0,selective,0,True,command,1,0.4284677281975746,0.0,0.0,36.666666666666664
+evade P2.cmd x2.0,0,selective,1,True,command,1,0.4284677281975746,0.0,0.0,33.5
+evade P2.cmd x2.0,0,selective,2,True,command,1,0.4284677281975746,0.0,0.0,36.0
+evade P2.cmd x2.0,0,selective,3,True,command,1,0.4284677281975746,0.0,0.0,33.5
+evade P2.cmd x2.0,0,selective,4,True,command,1,0.4284677281975746,0.8333333333333334,0.0,33.25
+evade P2.cmd x2.0,0,selective,5,True,command,1,0.4284677281975746,0.16666666666666666,0.0,37.583333333333336
+evade P2.cmd x2.0,0,selective,6,True,command,1,0.4284677281975746,0.0,0.0,34.083333333333336
+evade P2.cmd x2.0,0,selective,7,True,command,1,0.4284677281975746,0.0,0.0,36.75
+evade P2.cmd x2.0,0,selective,8,True,command,1,0.4284677281975746,0.0,0.0,33.416666666666664
+evade P2.cmd x2.0,0,selective,9,True,command,1,0.4284677281975746,0.0,0.0,33.333333333333336
+evade P2.cmd x2.0,0,selective,10,True,command,1,0.4284677281975746,0.0,0.0,36.0
+evade P2.cmd x2.0,0,selective,11,True,command,1,0.4284677281975746,0.08333333333333333,0.0,36.166666666666664
+evade P2.cmd x2.0,0,selective,12,True,command,1,0.4284677281975746,1.0,0.0,36.583333333333336
+evade P2.cmd x2.0,0,selective,13,True,command,1,0.4284677281975746,0.0,0.0,40.75
+evade P2.cmd x2.0,0,selective,14,True,command,1,0.4284677281975746,0.08333333333333333,0.0,33.333333333333336
+evade P2.cmd x2.0,0,selective,15,True,command,1,0.4284677281975746,0.0,0.0,33.25
+evade P2.cmd x2.0,0,selective,16,True,command,1,0.4284677281975746,3.6666666666666665,0.0,34.333333333333336
+evade P2.cmd x2.0,0,selective,17,True,command,1,0.4284677281975746,0.08333333333333333,0.0,34.583333333333336
+evade P2.cmd x2.0,0,selective,18,True,command,1,0.4284677281975746,0.0,0.0,35.333333333333336
+evade P2.cmd x2.0,0,selective,19,True,command,1,0.4284677281975746,0.0,0.0,34.416666666666664
+evade P2.cmd x2.0,0,selective,20,True,command,1,0.4284677281975746,0.0,0.0,34.333333333333336
+evade P2.cmd x2.0,0,selective,21,True,command,1,0.4284677281975746,0.0,0.0,35.333333333333336
+evade P2.cmd x2.0,0,selective,22,True,command,1,0.4284677281975746,0.0,0.0,33.25
+evade P2.cmd x2.0,0,selective,23,True,command,1,0.4284677281975746,2.8333333333333335,0.0,55.0
+evade P2.cmd x2.0,0,selective,24,True,command,1,0.4284677281975746,0.0,0.0,33.25
+evade P2.cmd x2.0,0,selective,25,True,command,1,0.4284677281975746,0.0,0.0,49.333333333333336
+evade P2.cmd x2.0,0,selective,26,True,command,1,0.4284677281975746,0.0,0.0,33.25
+evade P2.cmd x2.0,0,selective,27,True,command,1,0.4284677281975746,0.08333333333333333,0.0,36.5
+evade P2.cmd x2.0,0,selective,28,True,command,1,0.4284677281975746,0.0,0.0,34.5
+evade P2.cmd x2.0,0,selective,29,True,command,1,0.4284677281975746,0.8333333333333334,0.0,38.75
+evade P2.cmd x2.0,0,selective,30,True,command,1,0.4284677281975746,0.5833333333333334,0.0,33.583333333333336
+evade P2.cmd x2.0,0,selective,31,True,command,1,0.4284677281975746,0.0,0.0,36.0
+evade P2.cmd x2.0,0,selective,32,True,command,1,0.4284677281975746,0.0,0.0,33.583333333333336
+evade P2.cmd x2.0,0,selective,33,True,command,1,0.4284677281975746,0.0,0.0,33.333333333333336
+evade P2.cmd x2.0,0,selective,34,True,command,1,0.4284677281975746,0.16666666666666666,0.0,33.25
+evade P2.cmd x2.0,0,selective,35,True,command,1,0.4284677281975746,0.0,0.0,33.416666666666664
+evade P2.cmd x2.0,0,selective,36,True,command,1,0.4284677281975746,0.0,0.0,33.333333333333336
+evade P2.cmd x2.0,0,selective,37,True,command,1,0.4284677281975746,0.08333333333333333,0.0,33.416666666666664
+evade P2.cmd x2.0,0,selective,38,True,command,1,0.4284677281975746,0.0,0.0,33.583333333333336
+evade P2.cmd x2.0,0,selective,39,True,command,1,0.4284677281975746,0.0,0.0,36.0
+evade P2.cmd x4.0,0,no action,0,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,1,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,2,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,3,True,command,1,0.8569354563951492,1.1666666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,4,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,5,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,6,True,command,1,0.8569354563951492,1.5833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,7,True,command,1,0.8569354563951492,1.25,0.0,0.0
+evade P2.cmd x4.0,0,no action,8,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,9,True,command,1,0.8569354563951492,1.5,0.0,0.0
+evade P2.cmd x4.0,0,no action,10,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,11,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,12,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,13,True,command,1,0.8569354563951492,1.1666666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,14,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,15,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,16,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,17,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,18,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,19,True,command,1,0.8569354563951492,1.25,0.0,0.0
+evade P2.cmd x4.0,0,no action,20,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,21,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,22,True,command,1,0.8569354563951492,1.1666666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,23,True,command,1,0.8569354563951492,1.5,0.0,0.0
+evade P2.cmd x4.0,0,no action,24,True,command,1,0.8569354563951492,1.5,0.0,0.0
+evade P2.cmd x4.0,0,no action,25,True,command,1,0.8569354563951492,1.5833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,26,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,27,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,28,True,command,1,0.8569354563951492,1.0833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,29,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,30,True,command,1,0.8569354563951492,1.5833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,31,True,command,1,0.8569354563951492,1.1666666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,32,True,command,1,0.8569354563951492,1.25,0.0,0.0
+evade P2.cmd x4.0,0,no action,33,True,command,1,0.8569354563951492,1.5833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,34,True,command,1,0.8569354563951492,1.5833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,35,True,command,1,0.8569354563951492,1.0833333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,36,True,command,1,0.8569354563951492,1.25,0.0,0.0
+evade P2.cmd x4.0,0,no action,37,True,command,1,0.8569354563951492,1.4166666666666667,0.0,0.0
+evade P2.cmd x4.0,0,no action,38,True,command,1,0.8569354563951492,1.3333333333333333,0.0,0.0
+evade P2.cmd x4.0,0,no action,39,True,command,1,0.8569354563951492,1.5,0.0,0.0
+evade P2.cmd x4.0,0,selective,0,True,command,1,0.8569354563951492,0.0,0.0,36.666666666666664
+evade P2.cmd x4.0,0,selective,1,True,command,1,0.8569354563951492,0.0,0.0,33.5
+evade P2.cmd x4.0,0,selective,2,True,command,1,0.8569354563951492,0.0,0.0,36.0
+evade P2.cmd x4.0,0,selective,3,True,command,1,0.8569354563951492,0.25,0.0,33.5
+evade P2.cmd x4.0,0,selective,4,True,command,1,0.8569354563951492,0.25,0.0,33.25
+evade P2.cmd x4.0,0,selective,5,True,command,1,0.8569354563951492,0.25,0.08333333333333333,37.583333333333336
+evade P2.cmd x4.0,0,selective,6,True,command,1,0.8569354563951492,0.0,0.0,34.083333333333336
+evade P2.cmd x4.0,0,selective,7,True,command,1,0.8569354563951492,0.0,0.0,36.75
+evade P2.cmd x4.0,0,selective,8,True,command,1,0.8569354563951492,0.25,0.08333333333333333,33.416666666666664
+evade P2.cmd x4.0,0,selective,9,True,command,1,0.8569354563951492,0.0,0.0,33.333333333333336
+evade P2.cmd x4.0,0,selective,10,True,command,1,0.8569354563951492,0.0,0.0,36.0
+evade P2.cmd x4.0,0,selective,11,True,command,1,0.8569354563951492,0.25,0.0,36.166666666666664
+evade P2.cmd x4.0,0,selective,12,True,command,1,0.8569354563951492,0.25,0.16666666666666666,36.75
+evade P2.cmd x4.0,0,selective,13,True,command,1,0.8569354563951492,0.0,0.0,40.75
+evade P2.cmd x4.0,0,selective,14,True,command,1,0.8569354563951492,0.25,0.08333333333333333,33.333333333333336
+evade P2.cmd x4.0,0,selective,15,True,command,1,0.8569354563951492,0.25,0.0,33.25
+evade P2.cmd x4.0,0,selective,16,True,command,1,0.8569354563951492,0.25,0.0,34.166666666666664
+evade P2.cmd x4.0,0,selective,17,True,command,1,0.8569354563951492,0.25,0.08333333333333333,36.0
+evade P2.cmd x4.0,0,selective,18,True,command,1,0.8569354563951492,0.25,0.0,35.333333333333336
+evade P2.cmd x4.0,0,selective,19,True,command,1,0.8569354563951492,0.0,0.0,34.416666666666664
+evade P2.cmd x4.0,0,selective,20,True,command,1,0.8569354563951492,0.0,0.0,34.333333333333336
+evade P2.cmd x4.0,0,selective,21,True,command,1,0.8569354563951492,0.25,0.0,35.333333333333336
+evade P2.cmd x4.0,0,selective,22,True,command,1,0.8569354563951492,0.16666666666666666,0.0,33.25
+evade P2.cmd x4.0,0,selective,23,True,command,1,0.8569354563951492,3.0,0.16666666666666666,55.0
+evade P2.cmd x4.0,0,selective,24,True,command,1,0.8569354563951492,0.25,0.08333333333333333,33.25
+evade P2.cmd x4.0,0,selective,25,True,command,1,0.8569354563951492,0.0,0.0,49.333333333333336
+evade P2.cmd x4.0,0,selective,26,True,command,1,0.8569354563951492,0.0,0.0,33.25
+evade P2.cmd x4.0,0,selective,27,True,command,1,0.8569354563951492,0.25,0.0,36.5
+evade P2.cmd x4.0,0,selective,28,True,command,1,0.8569354563951492,0.25,0.0,34.5
+evade P2.cmd x4.0,0,selective,29,True,command,1,0.8569354563951492,1.0,0.0,38.75
+evade P2.cmd x4.0,0,selective,30,True,command,1,0.8569354563951492,0.25,0.16666666666666666,33.583333333333336
+evade P2.cmd x4.0,0,selective,31,True,command,1,0.8569354563951492,0.0,0.0,36.0
+evade P2.cmd x4.0,0,selective,32,True,command,1,0.8569354563951492,0.0,0.0,33.583333333333336
+evade P2.cmd x4.0,0,selective,33,True,command,1,0.8569354563951492,0.0,0.0,33.333333333333336
+evade P2.cmd x4.0,0,selective,34,True,command,1,0.8569354563951492,0.25,0.08333333333333333,33.25
+evade P2.cmd x4.0,0,selective,35,True,command,1,0.8569354563951492,0.0,0.0,33.416666666666664
+evade P2.cmd x4.0,0,selective,36,True,command,1,0.8569354563951492,0.25,0.0,33.333333333333336
+evade P2.cmd x4.0,0,selective,37,True,command,1,0.8569354563951492,0.25,0.08333333333333333,33.416666666666664
+evade P2.cmd x4.0,0,selective,38,True,command,1,0.8569354563951492,0.0,0.0,33.583333333333336
+evade P2.cmd x4.0,0,selective,39,True,command,1,0.8569354563951492,0.0,0.0,36.0
+evade P3.cmd x0.9,0,no action,0,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,1,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,2,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,3,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,4,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,5,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,6,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,7,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,8,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,9,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,10,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,11,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,12,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,13,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,14,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,15,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,16,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,17,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,18,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,19,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,20,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,21,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,22,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,23,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,24,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,25,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,26,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,27,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,28,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,29,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,30,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,31,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,32,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,33,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,34,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,35,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,36,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,37,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,38,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,no action,39,True,command,2,0.13188964873552322,0.0,0.0,0.0
+evade P3.cmd x0.9,0,selective,0,True,command,2,0.13188964873552322,0.0,0.0,50.083333333333336
+evade P3.cmd x0.9,0,selective,1,True,command,2,0.13188964873552322,0.0,0.0,12.833333333333334
+evade P3.cmd x0.9,0,selective,2,True,command,2,0.13188964873552322,0.0,0.0,3.75
+evade P3.cmd x0.9,0,selective,3,True,command,2,0.13188964873552322,0.0,0.0,11.333333333333334
+evade P3.cmd x0.9,0,selective,4,True,command,2,0.13188964873552322,0.0,0.0,10.5
+evade P3.cmd x0.9,0,selective,5,True,command,2,0.13188964873552322,0.0,0.0,8.916666666666666
+evade P3.cmd x0.9,0,selective,6,True,command,2,0.13188964873552322,0.0,0.0,14.583333333333334
+evade P3.cmd x0.9,0,selective,7,True,command,2,0.13188964873552322,0.0,0.0,60.583333333333336
+evade P3.cmd x0.9,0,selective,8,True,command,2,0.13188964873552322,0.0,0.0,5.916666666666667
+evade P3.cmd x0.9,0,selective,9,True,command,2,0.13188964873552322,0.0,0.0,19.666666666666668
+evade P3.cmd x0.9,0,selective,10,True,command,2,0.13188964873552322,0.0,0.0,20.0
+evade P3.cmd x0.9,0,selective,11,True,command,2,0.13188964873552322,0.0,0.0,14.083333333333334
+evade P3.cmd x0.9,0,selective,12,True,command,2,0.13188964873552322,0.0,0.0,39.75
+evade P3.cmd x0.9,0,selective,13,True,command,2,0.13188964873552322,0.0,0.0,19.333333333333332
+evade P3.cmd x0.9,0,selective,14,True,command,2,0.13188964873552322,1.0,0.0,8.75
+evade P3.cmd x0.9,0,selective,15,True,command,2,0.13188964873552322,0.0,0.0,42.666666666666664
+evade P3.cmd x0.9,0,selective,16,True,command,2,0.13188964873552322,0.0,0.0,9.0
+evade P3.cmd x0.9,0,selective,17,True,command,2,0.13188964873552322,0.0,0.0,60.916666666666664
+evade P3.cmd x0.9,0,selective,18,True,command,2,0.13188964873552322,0.0,0.0,11.0
+evade P3.cmd x0.9,0,selective,19,True,command,2,0.13188964873552322,0.0,0.0,45.916666666666664
+evade P3.cmd x0.9,0,selective,20,True,command,2,0.13188964873552322,0.0,0.0,24.666666666666668
+evade P3.cmd x0.9,0,selective,21,True,command,2,0.13188964873552322,0.0,0.0,30.25
+evade P3.cmd x0.9,0,selective,22,True,command,2,0.13188964873552322,0.0,0.0,17.166666666666668
+evade P3.cmd x0.9,0,selective,23,True,command,2,0.13188964873552322,0.0,0.0,28.583333333333332
+evade P3.cmd x0.9,0,selective,24,True,command,2,0.13188964873552322,0.0,0.0,43.416666666666664
+evade P3.cmd x0.9,0,selective,25,True,command,2,0.13188964873552322,0.0,0.0,42.166666666666664
+evade P3.cmd x0.9,0,selective,26,True,command,2,0.13188964873552322,0.0,0.0,21.25
+evade P3.cmd x0.9,0,selective,27,True,command,2,0.13188964873552322,0.0,0.0,20.333333333333332
+evade P3.cmd x0.9,0,selective,28,True,command,2,0.13188964873552322,0.0,0.0,44.333333333333336
+evade P3.cmd x0.9,0,selective,29,True,command,2,0.13188964873552322,0.0,0.0,32.666666666666664
+evade P3.cmd x0.9,0,selective,30,True,command,2,0.13188964873552322,0.0,0.0,34.833333333333336
+evade P3.cmd x0.9,0,selective,31,True,command,2,0.13188964873552322,0.0,0.0,42.25
+evade P3.cmd x0.9,0,selective,32,True,command,2,0.13188964873552322,0.0,0.0,37.583333333333336
+evade P3.cmd x0.9,0,selective,33,True,command,2,0.13188964873552322,0.0,0.0,27.583333333333332
+evade P3.cmd x0.9,0,selective,34,True,command,2,0.13188964873552322,0.0,0.0,38.666666666666664
+evade P3.cmd x0.9,0,selective,35,True,command,2,0.13188964873552322,0.0,0.0,44.916666666666664
+evade P3.cmd x0.9,0,selective,36,True,command,2,0.13188964873552322,0.0,0.0,14.166666666666666
+evade P3.cmd x0.9,0,selective,37,True,command,2,0.13188964873552322,0.0,0.0,6.25
+evade P3.cmd x0.9,0,selective,38,True,command,2,0.13188964873552322,0.0,0.0,3.5
+evade P3.cmd x0.9,0,selective,39,True,command,2,0.13188964873552322,0.0,0.0,44.75
+evade P3.cmd x2.0,0,no action,0,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,1,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,2,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,3,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,4,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,5,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,6,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,7,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,8,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,9,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,10,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,11,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,12,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,13,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,14,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,15,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,16,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,17,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,18,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,19,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,20,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,21,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,22,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,23,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,24,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,25,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,26,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,27,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,28,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,29,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,30,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,31,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,32,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,33,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,34,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,35,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,36,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,37,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,38,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,no action,39,True,command,2,0.2930881083011627,0.0,0.0,0.0
+evade P3.cmd x2.0,0,selective,0,True,command,2,0.2930881083011627,0.0,0.0,42.75
+evade P3.cmd x2.0,0,selective,1,True,command,2,0.2930881083011627,0.0,0.0,37.166666666666664
+evade P3.cmd x2.0,0,selective,2,True,command,2,0.2930881083011627,0.0,0.0,33.333333333333336
+evade P3.cmd x2.0,0,selective,3,True,command,2,0.2930881083011627,0.0,0.0,34.75
+evade P3.cmd x2.0,0,selective,4,True,command,2,0.2930881083011627,0.0,0.0,33.833333333333336
+evade P3.cmd x2.0,0,selective,5,True,command,2,0.2930881083011627,0.0,0.0,33.916666666666664
+evade P3.cmd x2.0,0,selective,6,True,command,2,0.2930881083011627,0.0,0.0,38.666666666666664
+evade P3.cmd x2.0,0,selective,7,True,command,2,0.2930881083011627,0.0,0.0,63.083333333333336
+evade P3.cmd x2.0,0,selective,8,True,command,2,0.2930881083011627,0.0,0.0,36.583333333333336
+evade P3.cmd x2.0,0,selective,9,True,command,2,0.2930881083011627,0.0,0.0,33.333333333333336
+evade P3.cmd x2.0,0,selective,10,True,command,2,0.2930881083011627,0.0,0.0,39.583333333333336
+evade P3.cmd x2.0,0,selective,11,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,12,True,command,2,0.2930881083011627,0.0,0.0,33.416666666666664
+evade P3.cmd x2.0,0,selective,13,True,command,2,0.2930881083011627,0.0,0.0,46.833333333333336
+evade P3.cmd x2.0,0,selective,14,True,command,2,0.2930881083011627,1.0,0.0,33.333333333333336
+evade P3.cmd x2.0,0,selective,15,True,command,2,0.2930881083011627,0.0,0.0,34.333333333333336
+evade P3.cmd x2.0,0,selective,16,True,command,2,0.2930881083011627,0.0,0.0,34.583333333333336
+evade P3.cmd x2.0,0,selective,17,True,command,2,0.2930881083011627,0.0,0.0,33.416666666666664
+evade P3.cmd x2.0,0,selective,18,True,command,2,0.2930881083011627,0.0,0.0,37.25
+evade P3.cmd x2.0,0,selective,19,True,command,2,0.2930881083011627,0.0,0.0,34.666666666666664
+evade P3.cmd x2.0,0,selective,20,True,command,2,0.2930881083011627,0.0,0.0,39.5
+evade P3.cmd x2.0,0,selective,21,True,command,2,0.2930881083011627,0.0,0.0,35.333333333333336
+evade P3.cmd x2.0,0,selective,22,True,command,2,0.2930881083011627,0.0,0.0,37.25
+evade P3.cmd x2.0,0,selective,23,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,24,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,25,True,command,2,0.2930881083011627,0.0,0.0,37.083333333333336
+evade P3.cmd x2.0,0,selective,26,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,27,True,command,2,0.2930881083011627,0.0,0.0,33.666666666666664
+evade P3.cmd x2.0,0,selective,28,True,command,2,0.2930881083011627,0.0,0.0,59.416666666666664
+evade P3.cmd x2.0,0,selective,29,True,command,2,0.2930881083011627,0.0,0.0,34.583333333333336
+evade P3.cmd x2.0,0,selective,30,True,command,2,0.2930881083011627,0.0,0.0,54.916666666666664
+evade P3.cmd x2.0,0,selective,31,True,command,2,0.2930881083011627,0.0,0.0,36.666666666666664
+evade P3.cmd x2.0,0,selective,32,True,command,2,0.2930881083011627,0.0,0.0,33.75
+evade P3.cmd x2.0,0,selective,33,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,34,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,35,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,36,True,command,2,0.2930881083011627,0.0,0.0,37.166666666666664
+evade P3.cmd x2.0,0,selective,37,True,command,2,0.2930881083011627,0.0,0.0,36.166666666666664
+evade P3.cmd x2.0,0,selective,38,True,command,2,0.2930881083011627,0.0,0.0,33.25
+evade P3.cmd x2.0,0,selective,39,True,command,2,0.2930881083011627,0.0,0.0,40.333333333333336
+evade P3.cmd x4.0,0,no action,0,True,command,2,0.5861762166023254,14.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,1,True,command,2,0.5861762166023254,13.166666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,2,True,command,2,0.5861762166023254,13.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,3,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,4,True,command,2,0.5861762166023254,13.5,0.0,0.0
+evade P3.cmd x4.0,0,no action,5,True,command,2,0.5861762166023254,13.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,6,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,7,True,command,2,0.5861762166023254,13.416666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,8,True,command,2,0.5861762166023254,15.416666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,9,True,command,2,0.5861762166023254,15.083333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,10,True,command,2,0.5861762166023254,12.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,11,True,command,2,0.5861762166023254,13.583333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,12,True,command,2,0.5861762166023254,12.833333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,13,True,command,2,0.5861762166023254,13.5,0.0,0.0
+evade P3.cmd x4.0,0,no action,14,True,command,2,0.5861762166023254,12.833333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,15,True,command,2,0.5861762166023254,11.0,0.0,0.0
+evade P3.cmd x4.0,0,no action,16,True,command,2,0.5861762166023254,13.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,17,True,command,2,0.5861762166023254,10.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,18,True,command,2,0.5861762166023254,13.0,0.0,0.0
+evade P3.cmd x4.0,0,no action,19,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,20,True,command,2,0.5861762166023254,13.416666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,21,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,22,True,command,2,0.5861762166023254,13.5,0.0,0.0
+evade P3.cmd x4.0,0,no action,23,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,24,True,command,2,0.5861762166023254,10.916666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,25,True,command,2,0.5861762166023254,14.416666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,26,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,27,True,command,2,0.5861762166023254,13.5,0.0,0.0
+evade P3.cmd x4.0,0,no action,28,True,command,2,0.5861762166023254,13.416666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,29,True,command,2,0.5861762166023254,13.5,0.0,0.0
+evade P3.cmd x4.0,0,no action,30,True,command,2,0.5861762166023254,15.666666666666666,0.0,0.0
+evade P3.cmd x4.0,0,no action,31,True,command,2,0.5861762166023254,12.833333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,32,True,command,2,0.5861762166023254,12.833333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,33,True,command,2,0.5861762166023254,13.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,34,True,command,2,0.5861762166023254,13.25,0.0,0.0
+evade P3.cmd x4.0,0,no action,35,True,command,2,0.5861762166023254,14.083333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,36,True,command,2,0.5861762166023254,13.5,0.0,0.0
+evade P3.cmd x4.0,0,no action,37,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,38,True,command,2,0.5861762166023254,13.333333333333334,0.0,0.0
+evade P3.cmd x4.0,0,no action,39,True,command,2,0.5861762166023254,12.916666666666666,0.0,0.0
+evade P3.cmd x4.0,0,selective,0,True,command,2,0.5861762166023254,0.0,0.0,42.75
+evade P3.cmd x4.0,0,selective,1,True,command,2,0.5861762166023254,0.0,0.0,37.166666666666664
+evade P3.cmd x4.0,0,selective,2,True,command,2,0.5861762166023254,0.0,0.0,33.333333333333336
+evade P3.cmd x4.0,0,selective,3,True,command,2,0.5861762166023254,0.0,0.0,34.75
+evade P3.cmd x4.0,0,selective,4,True,command,2,0.5861762166023254,0.0,0.0,33.833333333333336
+evade P3.cmd x4.0,0,selective,5,True,command,2,0.5861762166023254,0.0,0.0,33.916666666666664
+evade P3.cmd x4.0,0,selective,6,True,command,2,0.5861762166023254,0.0,0.0,38.666666666666664
+evade P3.cmd x4.0,0,selective,7,True,command,2,0.5861762166023254,0.0,0.0,63.083333333333336
+evade P3.cmd x4.0,0,selective,8,True,command,2,0.5861762166023254,0.0,0.0,36.583333333333336
+evade P3.cmd x4.0,0,selective,9,True,command,2,0.5861762166023254,0.0,0.0,33.333333333333336
+evade P3.cmd x4.0,0,selective,10,True,command,2,0.5861762166023254,0.0,0.0,39.583333333333336
+evade P3.cmd x4.0,0,selective,11,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,12,True,command,2,0.5861762166023254,0.0,0.0,33.416666666666664
+evade P3.cmd x4.0,0,selective,13,True,command,2,0.5861762166023254,0.0,0.0,46.833333333333336
+evade P3.cmd x4.0,0,selective,14,True,command,2,0.5861762166023254,1.0,0.0,33.333333333333336
+evade P3.cmd x4.0,0,selective,15,True,command,2,0.5861762166023254,0.0,0.0,34.333333333333336
+evade P3.cmd x4.0,0,selective,16,True,command,2,0.5861762166023254,0.0,0.0,34.583333333333336
+evade P3.cmd x4.0,0,selective,17,True,command,2,0.5861762166023254,0.0,0.0,33.416666666666664
+evade P3.cmd x4.0,0,selective,18,True,command,2,0.5861762166023254,0.0,0.0,37.25
+evade P3.cmd x4.0,0,selective,19,True,command,2,0.5861762166023254,0.0,0.0,34.666666666666664
+evade P3.cmd x4.0,0,selective,20,True,command,2,0.5861762166023254,0.0,0.0,39.5
+evade P3.cmd x4.0,0,selective,21,True,command,2,0.5861762166023254,0.0,0.0,35.333333333333336
+evade P3.cmd x4.0,0,selective,22,True,command,2,0.5861762166023254,0.0,0.0,37.25
+evade P3.cmd x4.0,0,selective,23,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,24,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,25,True,command,2,0.5861762166023254,0.0,0.0,37.083333333333336
+evade P3.cmd x4.0,0,selective,26,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,27,True,command,2,0.5861762166023254,0.0,0.0,33.666666666666664
+evade P3.cmd x4.0,0,selective,28,True,command,2,0.5861762166023254,0.0,0.0,59.416666666666664
+evade P3.cmd x4.0,0,selective,29,True,command,2,0.5861762166023254,0.0,0.0,34.583333333333336
+evade P3.cmd x4.0,0,selective,30,True,command,2,0.5861762166023254,0.0,0.0,54.916666666666664
+evade P3.cmd x4.0,0,selective,31,True,command,2,0.5861762166023254,0.0,0.0,36.666666666666664
+evade P3.cmd x4.0,0,selective,32,True,command,2,0.5861762166023254,0.0,0.0,33.75
+evade P3.cmd x4.0,0,selective,33,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,34,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,35,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,36,True,command,2,0.5861762166023254,0.0,0.0,37.166666666666664
+evade P3.cmd x4.0,0,selective,37,True,command,2,0.5861762166023254,0.0,0.0,36.166666666666664
+evade P3.cmd x4.0,0,selective,38,True,command,2,0.5861762166023254,0.0,0.0,33.25
+evade P3.cmd x4.0,0,selective,39,True,command,2,0.5861762166023254,0.0,0.0,40.333333333333336
+evade P1.ff x0.9,0,no action,0,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,1,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,2,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,3,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,4,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,5,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,6,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,7,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,8,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,9,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,10,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,11,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,12,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,13,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,14,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,15,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,16,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,17,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,18,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,19,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,20,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,21,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,22,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,23,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,24,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,25,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,26,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,27,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,28,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,29,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,30,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,31,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,32,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,33,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,34,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,35,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,36,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,37,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,38,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,no action,39,True,measurement,0,0.05744425290296464,0.0,0.0,0.0
+evade P1.ff x0.9,0,selective,0,True,measurement,0,0.05744425290296464,0.0,0.0,9.916666666666666
+evade P1.ff x0.9,0,selective,1,True,measurement,0,0.05744425290296464,0.0,0.0,15.666666666666666
+evade P1.ff x0.9,0,selective,2,True,measurement,0,0.05744425290296464,0.0,0.0,8.833333333333334
+evade P1.ff x0.9,0,selective,3,True,measurement,0,0.05744425290296464,0.0,0.0,12.166666666666666
+evade P1.ff x0.9,0,selective,4,True,measurement,0,0.05744425290296464,0.0,0.0,10.25
+evade P1.ff x0.9,0,selective,5,True,measurement,0,0.05744425290296464,0.0,0.0,15.666666666666666
+evade P1.ff x0.9,0,selective,6,True,measurement,0,0.05744425290296464,0.0,0.0,11.833333333333334
+evade P1.ff x0.9,0,selective,7,True,measurement,0,0.05744425290296464,0.0,0.0,9.166666666666666
+evade P1.ff x0.9,0,selective,8,True,measurement,0,0.05744425290296464,0.0,0.0,20.416666666666668
+evade P1.ff x0.9,0,selective,9,True,measurement,0,0.05744425290296464,0.0,0.0,13.75
+evade P1.ff x0.9,0,selective,10,True,measurement,0,0.05744425290296464,0.0,0.0,12.75
+evade P1.ff x0.9,0,selective,11,True,measurement,0,0.05744425290296464,0.0,0.0,21.166666666666668
+evade P1.ff x0.9,0,selective,12,True,measurement,0,0.05744425290296464,0.0,0.0,10.416666666666666
+evade P1.ff x0.9,0,selective,13,True,measurement,0,0.05744425290296464,0.0,0.0,16.083333333333332
+evade P1.ff x0.9,0,selective,14,True,measurement,0,0.05744425290296464,0.0,0.0,10.916666666666666
+evade P1.ff x0.9,0,selective,15,True,measurement,0,0.05744425290296464,2.5,0.0,17.083333333333332
+evade P1.ff x0.9,0,selective,16,True,measurement,0,0.05744425290296464,0.0,0.0,12.416666666666666
+evade P1.ff x0.9,0,selective,17,True,measurement,0,0.05744425290296464,0.0,0.0,10.583333333333334
+evade P1.ff x0.9,0,selective,18,True,measurement,0,0.05744425290296464,0.0,0.0,10.5
+evade P1.ff x0.9,0,selective,19,True,measurement,0,0.05744425290296464,0.0,0.0,11.583333333333334
+evade P1.ff x0.9,0,selective,20,True,measurement,0,0.05744425290296464,0.0,0.0,11.083333333333334
+evade P1.ff x0.9,0,selective,21,True,measurement,0,0.05744425290296464,0.0,0.0,18.416666666666668
+evade P1.ff x0.9,0,selective,22,True,measurement,0,0.05744425290296464,0.0,0.0,9.583333333333334
+evade P1.ff x0.9,0,selective,23,True,measurement,0,0.05744425290296464,0.0,0.0,13.416666666666666
+evade P1.ff x0.9,0,selective,24,True,measurement,0,0.05744425290296464,0.0,0.0,13.166666666666666
+evade P1.ff x0.9,0,selective,25,True,measurement,0,0.05744425290296464,0.0,0.0,15.75
+evade P1.ff x0.9,0,selective,26,True,measurement,0,0.05744425290296464,0.3333333333333333,0.0,74.66666666666667
+evade P1.ff x0.9,0,selective,27,True,measurement,0,0.05744425290296464,0.0,0.0,32.75
+evade P1.ff x0.9,0,selective,28,True,measurement,0,0.05744425290296464,0.0,0.0,9.083333333333334
+evade P1.ff x0.9,0,selective,29,True,measurement,0,0.05744425290296464,0.0,0.0,10.25
+evade P1.ff x0.9,0,selective,30,True,measurement,0,0.05744425290296464,0.0,0.0,17.916666666666668
+evade P1.ff x0.9,0,selective,31,True,measurement,0,0.05744425290296464,0.0,0.0,23.0
+evade P1.ff x0.9,0,selective,32,True,measurement,0,0.05744425290296464,0.0,0.0,10.25
+evade P1.ff x0.9,0,selective,33,True,measurement,0,0.05744425290296464,0.0,0.0,14.333333333333334
+evade P1.ff x0.9,0,selective,34,True,measurement,0,0.05744425290296464,0.0,0.0,10.666666666666666
+evade P1.ff x0.9,0,selective,35,True,measurement,0,0.05744425290296464,0.0,0.0,10.5
+evade P1.ff x0.9,0,selective,36,True,measurement,0,0.05744425290296464,0.0,0.0,15.916666666666666
+evade P1.ff x0.9,0,selective,37,True,measurement,0,0.05744425290296464,0.0,0.0,11.916666666666666
+evade P1.ff x0.9,0,selective,38,True,measurement,0,0.05744425290296464,0.0,0.0,15.166666666666666
+evade P1.ff x0.9,0,selective,39,True,measurement,0,0.05744425290296464,0.0,0.0,15.25
+evade P1.ff x2.0,0,no action,0,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,1,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,2,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,3,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,4,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,5,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,6,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,7,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,8,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,9,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,10,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,11,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,12,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,13,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,14,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,15,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,16,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,17,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,18,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,19,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,20,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,21,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,22,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,23,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,24,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,25,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,26,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,27,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,28,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,29,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,30,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,31,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,32,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,33,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,34,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,35,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,36,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,37,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,38,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,no action,39,True,measurement,0,0.12765389533992144,0.0,0.0,0.0
+evade P1.ff x2.0,0,selective,0,True,measurement,0,0.12765389533992144,0.0,0.0,33.25
+evade P1.ff x2.0,0,selective,1,True,measurement,0,0.12765389533992144,0.0,0.0,36.166666666666664
+evade P1.ff x2.0,0,selective,2,True,measurement,0,0.12765389533992144,0.0,0.0,23.833333333333332
+evade P1.ff x2.0,0,selective,3,True,measurement,0,0.12765389533992144,0.0,0.0,20.333333333333332
+evade P1.ff x2.0,0,selective,4,True,measurement,0,0.12765389533992144,0.0,0.0,31.833333333333332
+evade P1.ff x2.0,0,selective,5,True,measurement,0,0.12765389533992144,0.0,0.0,36.083333333333336
+evade P1.ff x2.0,0,selective,6,True,measurement,0,0.12765389533992144,0.0,0.0,23.166666666666668
+evade P1.ff x2.0,0,selective,7,True,measurement,0,0.12765389533992144,0.0,0.0,33.25
+evade P1.ff x2.0,0,selective,8,True,measurement,0,0.12765389533992144,0.0,0.0,32.916666666666664
+evade P1.ff x2.0,0,selective,9,True,measurement,0,0.12765389533992144,0.0,0.0,24.75
+evade P1.ff x2.0,0,selective,10,True,measurement,0,0.12765389533992144,0.0,0.0,33.583333333333336
+evade P1.ff x2.0,0,selective,11,True,measurement,0,0.12765389533992144,0.0,0.0,44.166666666666664
+evade P1.ff x2.0,0,selective,12,True,measurement,0,0.12765389533992144,0.0,0.0,32.0
+evade P1.ff x2.0,0,selective,13,True,measurement,0,0.12765389533992144,0.0,0.0,35.25
+evade P1.ff x2.0,0,selective,14,True,measurement,0,0.12765389533992144,0.0,0.0,33.25
+evade P1.ff x2.0,0,selective,15,True,measurement,0,0.12765389533992144,4.666666666666667,0.0,23.833333333333332
+evade P1.ff x2.0,0,selective,16,True,measurement,0,0.12765389533992144,0.0,0.0,33.333333333333336
+evade P1.ff x2.0,0,selective,17,True,measurement,0,0.12765389533992144,0.0,0.0,33.666666666666664
+evade P1.ff x2.0,0,selective,18,True,measurement,0,0.12765389533992144,0.0,0.0,26.0
+evade P1.ff x2.0,0,selective,19,True,measurement,0,0.12765389533992144,0.0,0.0,31.916666666666668
+evade P1.ff x2.0,0,selective,20,True,measurement,0,0.12765389533992144,0.0,0.0,33.25
+evade P1.ff x2.0,0,selective,21,True,measurement,0,0.12765389533992144,0.0,0.0,35.666666666666664
+evade P1.ff x2.0,0,selective,22,True,measurement,0,0.12765389533992144,0.0,0.0,25.166666666666668
+evade P1.ff x2.0,0,selective,23,True,measurement,0,0.12765389533992144,0.0,0.0,33.416666666666664
+evade P1.ff x2.0,0,selective,24,True,measurement,0,0.12765389533992144,0.0,0.0,30.166666666666668
+evade P1.ff x2.0,0,selective,25,True,measurement,0,0.12765389533992144,0.0,0.0,33.833333333333336
+evade P1.ff x2.0,0,selective,26,True,measurement,0,0.12765389533992144,0.3333333333333333,0.0,74.66666666666667
+evade P1.ff x2.0,0,selective,27,True,measurement,0,0.12765389533992144,7.083333333333333,0.0,39.166666666666664
+evade P1.ff x2.0,0,selective,28,True,measurement,0,0.12765389533992144,0.0,0.0,33.5
+evade P1.ff x2.0,0,selective,29,True,measurement,0,0.12765389533992144,0.0,0.0,24.75
+evade P1.ff x2.0,0,selective,30,True,measurement,0,0.12765389533992144,0.0,0.0,17.75
+evade P1.ff x2.0,0,selective,31,True,measurement,0,0.12765389533992144,0.0,0.0,29.416666666666668
+evade P1.ff x2.0,0,selective,32,True,measurement,0,0.12765389533992144,0.0,0.0,29.0
+evade P1.ff x2.0,0,selective,33,True,measurement,0,0.12765389533992144,1.5,0.0,70.33333333333333
+evade P1.ff x2.0,0,selective,34,True,measurement,0,0.12765389533992144,0.0,0.0,30.583333333333332
+evade P1.ff x2.0,0,selective,35,True,measurement,0,0.12765389533992144,0.0,0.0,29.666666666666668
+evade P1.ff x2.0,0,selective,36,True,measurement,0,0.12765389533992144,0.0,0.0,26.0
+evade P1.ff x2.0,0,selective,37,True,measurement,0,0.12765389533992144,0.0,0.0,36.333333333333336
+evade P1.ff x2.0,0,selective,38,True,measurement,0,0.12765389533992144,0.0,0.0,35.166666666666664
+evade P1.ff x2.0,0,selective,39,True,measurement,0,0.12765389533992144,0.0,0.0,31.083333333333332
+evade P1.ff x4.0,0,no action,0,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,1,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,2,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,3,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,4,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,5,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,6,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,7,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,8,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,9,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,10,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,11,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,12,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,13,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,14,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,15,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,16,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,17,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,18,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,19,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,20,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,21,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,22,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,23,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,24,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,25,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,26,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,27,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,28,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,29,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,30,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,31,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,32,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,33,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,34,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,35,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,36,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,37,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,38,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,no action,39,True,measurement,0,0.2553077906798429,0.0,0.0,0.0
+evade P1.ff x4.0,0,selective,0,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,1,True,measurement,0,0.2553077906798429,0.0,0.0,37.333333333333336
+evade P1.ff x4.0,0,selective,2,True,measurement,0,0.2553077906798429,0.0,0.0,29.916666666666668
+evade P1.ff x4.0,0,selective,3,True,measurement,0,0.2553077906798429,0.0,0.0,29.583333333333332
+evade P1.ff x4.0,0,selective,4,True,measurement,0,0.2553077906798429,0.0,0.0,32.666666666666664
+evade P1.ff x4.0,0,selective,5,True,measurement,0,0.2553077906798429,0.0,0.0,36.75
+evade P1.ff x4.0,0,selective,6,True,measurement,0,0.2553077906798429,0.0,0.0,33.5
+evade P1.ff x4.0,0,selective,7,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,8,True,measurement,0,0.2553077906798429,0.0,0.0,40.25
+evade P1.ff x4.0,0,selective,9,True,measurement,0,0.2553077906798429,0.0,0.0,33.333333333333336
+evade P1.ff x4.0,0,selective,10,True,measurement,0,0.2553077906798429,0.0,0.0,33.583333333333336
+evade P1.ff x4.0,0,selective,11,True,measurement,0,0.2553077906798429,0.0,0.0,44.25
+evade P1.ff x4.0,0,selective,12,True,measurement,0,0.2553077906798429,0.0,0.0,35.0
+evade P1.ff x4.0,0,selective,13,True,measurement,0,0.2553077906798429,0.0,0.0,37.25
+evade P1.ff x4.0,0,selective,14,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,15,True,measurement,0,0.2553077906798429,3.75,0.0,34.166666666666664
+evade P1.ff x4.0,0,selective,16,True,measurement,0,0.2553077906798429,0.0,0.0,33.5
+evade P1.ff x4.0,0,selective,17,True,measurement,0,0.2553077906798429,0.0,0.0,33.666666666666664
+evade P1.ff x4.0,0,selective,18,True,measurement,0,0.2553077906798429,0.0,0.0,33.5
+evade P1.ff x4.0,0,selective,19,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,20,True,measurement,0,0.2553077906798429,0.0,0.0,33.333333333333336
+evade P1.ff x4.0,0,selective,21,True,measurement,0,0.2553077906798429,0.0,0.0,41.75
+evade P1.ff x4.0,0,selective,22,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,23,True,measurement,0,0.2553077906798429,0.0,0.0,33.416666666666664
+evade P1.ff x4.0,0,selective,24,True,measurement,0,0.2553077906798429,0.0,0.0,38.333333333333336
+evade P1.ff x4.0,0,selective,25,True,measurement,0,0.2553077906798429,0.0,0.0,33.833333333333336
+evade P1.ff x4.0,0,selective,26,True,measurement,0,0.2553077906798429,0.3333333333333333,0.0,74.66666666666667
+evade P1.ff x4.0,0,selective,27,True,measurement,0,0.2553077906798429,0.0,0.0,40.166666666666664
+evade P1.ff x4.0,0,selective,28,True,measurement,0,0.2553077906798429,0.0,0.0,33.583333333333336
+evade P1.ff x4.0,0,selective,29,True,measurement,0,0.2553077906798429,0.0,0.0,34.25
+evade P1.ff x4.0,0,selective,30,True,measurement,0,0.2553077906798429,0.0,0.0,40.583333333333336
+evade P1.ff x4.0,0,selective,31,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,32,True,measurement,0,0.2553077906798429,0.0,0.0,33.333333333333336
+evade P1.ff x4.0,0,selective,33,True,measurement,0,0.2553077906798429,1.5,0.0,86.83333333333333
+evade P1.ff x4.0,0,selective,34,True,measurement,0,0.2553077906798429,0.0,0.0,33.333333333333336
+evade P1.ff x4.0,0,selective,35,True,measurement,0,0.2553077906798429,0.0,0.0,33.25
+evade P1.ff x4.0,0,selective,36,True,measurement,0,0.2553077906798429,0.0,0.0,33.75
+evade P1.ff x4.0,0,selective,37,True,measurement,0,0.2553077906798429,0.0,0.0,38.083333333333336
+evade P1.ff x4.0,0,selective,38,True,measurement,0,0.2553077906798429,0.0,0.0,35.166666666666664
+evade P1.ff x4.0,0,selective,39,True,measurement,0,0.2553077906798429,0.0,0.0,32.75
+evade P2.ff x0.9,0,no action,0,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,1,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,2,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,3,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,4,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,5,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,6,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,7,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,8,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,9,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,10,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,11,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,12,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,13,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,14,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,15,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,16,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,17,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,18,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,19,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,20,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,21,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,22,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,23,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,24,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,25,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,26,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,27,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,28,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,29,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,30,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,31,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,32,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,33,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,34,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,35,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,36,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,37,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,38,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,no action,39,True,measurement,1,0.05667647450423322,0.0,0.0,0.0
+evade P2.ff x0.9,0,selective,0,True,measurement,1,0.05667647450423322,0.0,0.0,23.166666666666668
+evade P2.ff x0.9,0,selective,1,True,measurement,1,0.05667647450423322,0.0,0.0,15.666666666666666
+evade P2.ff x0.9,0,selective,2,True,measurement,1,0.05667647450423322,0.0,0.0,17.666666666666668
+evade P2.ff x0.9,0,selective,3,True,measurement,1,0.05667647450423322,0.0,0.0,12.666666666666666
+evade P2.ff x0.9,0,selective,4,True,measurement,1,0.05667647450423322,0.0,0.0,14.166666666666666
+evade P2.ff x0.9,0,selective,5,True,measurement,1,0.05667647450423322,0.0,0.0,23.75
+evade P2.ff x0.9,0,selective,6,True,measurement,1,0.05667647450423322,0.0,0.0,13.333333333333334
+evade P2.ff x0.9,0,selective,7,True,measurement,1,0.05667647450423322,0.0,0.0,13.083333333333334
+evade P2.ff x0.9,0,selective,8,True,measurement,1,0.05667647450423322,0.0,0.0,14.25
+evade P2.ff x0.9,0,selective,9,True,measurement,1,0.05667647450423322,0.0,0.0,14.25
+evade P2.ff x0.9,0,selective,10,True,measurement,1,0.05667647450423322,0.0,0.0,25.0
+evade P2.ff x0.9,0,selective,11,True,measurement,1,0.05667647450423322,0.0,0.0,9.083333333333334
+evade P2.ff x0.9,0,selective,12,True,measurement,1,0.05667647450423322,0.0,0.0,11.25
+evade P2.ff x0.9,0,selective,13,True,measurement,1,0.05667647450423322,0.0,0.0,8.833333333333334
+evade P2.ff x0.9,0,selective,14,True,measurement,1,0.05667647450423322,0.0,0.0,18.0
+evade P2.ff x0.9,0,selective,15,True,measurement,1,0.05667647450423322,0.0,0.0,13.833333333333334
+evade P2.ff x0.9,0,selective,16,True,measurement,1,0.05667647450423322,0.0,0.0,10.416666666666666
+evade P2.ff x0.9,0,selective,17,True,measurement,1,0.05667647450423322,0.0,0.0,12.666666666666666
+evade P2.ff x0.9,0,selective,18,True,measurement,1,0.05667647450423322,0.0,0.0,11.833333333333334
+evade P2.ff x0.9,0,selective,19,True,measurement,1,0.05667647450423322,0.0,0.0,17.666666666666668
+evade P2.ff x0.9,0,selective,20,True,measurement,1,0.05667647450423322,0.0,0.0,16.75
+evade P2.ff x0.9,0,selective,21,True,measurement,1,0.05667647450423322,0.0,0.0,16.333333333333332
+evade P2.ff x0.9,0,selective,22,True,measurement,1,0.05667647450423322,0.0,0.0,16.416666666666668
+evade P2.ff x0.9,0,selective,23,True,measurement,1,0.05667647450423322,0.0,0.0,47.25
+evade P2.ff x0.9,0,selective,24,True,measurement,1,0.05667647450423322,0.0,0.0,12.416666666666666
+evade P2.ff x0.9,0,selective,25,True,measurement,1,0.05667647450423322,0.0,0.0,12.583333333333334
+evade P2.ff x0.9,0,selective,26,True,measurement,1,0.05667647450423322,0.0,0.0,11.083333333333334
+evade P2.ff x0.9,0,selective,27,True,measurement,1,0.05667647450423322,0.0,0.0,14.5
+evade P2.ff x0.9,0,selective,28,True,measurement,1,0.05667647450423322,0.0,0.0,39.416666666666664
+evade P2.ff x0.9,0,selective,29,True,measurement,1,0.05667647450423322,0.0,0.0,20.0
+evade P2.ff x0.9,0,selective,30,True,measurement,1,0.05667647450423322,0.0,0.0,25.0
+evade P2.ff x0.9,0,selective,31,True,measurement,1,0.05667647450423322,0.0,0.0,8.833333333333334
+evade P2.ff x0.9,0,selective,32,True,measurement,1,0.05667647450423322,0.0,0.0,14.666666666666666
+evade P2.ff x0.9,0,selective,33,True,measurement,1,0.05667647450423322,0.0,0.0,66.75
+evade P2.ff x0.9,0,selective,34,True,measurement,1,0.05667647450423322,0.0,0.0,12.5
+evade P2.ff x0.9,0,selective,35,True,measurement,1,0.05667647450423322,0.0,0.0,15.916666666666666
+evade P2.ff x0.9,0,selective,36,True,measurement,1,0.05667647450423322,0.0,0.0,23.5
+evade P2.ff x0.9,0,selective,37,True,measurement,1,0.05667647450423322,0.0,0.0,13.333333333333334
+evade P2.ff x0.9,0,selective,38,True,measurement,1,0.05667647450423322,0.0,0.0,11.75
+evade P2.ff x0.9,0,selective,39,True,measurement,1,0.05667647450423322,0.0,0.0,11.0
+evade P2.ff x2.0,0,no action,0,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,1,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,2,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,3,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,4,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,5,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,6,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,7,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,8,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,9,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,10,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,11,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,12,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,13,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,14,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,15,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,16,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,17,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,18,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,19,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,20,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,21,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,22,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,23,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,24,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,25,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,26,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,27,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,28,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,29,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,30,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,31,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,32,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,33,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,34,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,35,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,36,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,37,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,38,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,no action,39,True,measurement,1,0.12594772112051827,0.0,0.0,0.0
+evade P2.ff x2.0,0,selective,0,True,measurement,1,0.12594772112051827,0.0,0.0,33.25
+evade P2.ff x2.0,0,selective,1,True,measurement,1,0.12594772112051827,0.0,0.0,33.25
+evade P2.ff x2.0,0,selective,2,True,measurement,1,0.12594772112051827,0.0,0.0,36.833333333333336
+evade P2.ff x2.0,0,selective,3,True,measurement,1,0.12594772112051827,0.0,0.0,36.666666666666664
+evade P2.ff x2.0,0,selective,4,True,measurement,1,0.12594772112051827,0.0,0.0,37.0
+evade P2.ff x2.0,0,selective,5,True,measurement,1,0.12594772112051827,0.0,0.0,33.25
+evade P2.ff x2.0,0,selective,6,True,measurement,1,0.12594772112051827,0.0,0.0,33.5
+evade P2.ff x2.0,0,selective,7,True,measurement,1,0.12594772112051827,0.0,0.0,33.666666666666664
+evade P2.ff x2.0,0,selective,8,True,measurement,1,0.12594772112051827,0.0,0.0,35.833333333333336
+evade P2.ff x2.0,0,selective,9,True,measurement,1,0.12594772112051827,0.0,0.0,33.833333333333336
+evade P2.ff x2.0,0,selective,10,True,measurement,1,0.12594772112051827,0.0,0.0,34.25
+evade P2.ff x2.0,0,selective,11,True,measurement,1,0.12594772112051827,0.0,0.0,32.916666666666664
+evade P2.ff x2.0,0,selective,12,True,measurement,1,0.12594772112051827,0.0,0.0,33.166666666666664
+evade P2.ff x2.0,0,selective,13,True,measurement,1,0.12594772112051827,0.0,0.0,32.833333333333336
+evade P2.ff x2.0,0,selective,14,True,measurement,1,0.12594772112051827,0.0,0.0,34.0
+evade P2.ff x2.0,0,selective,15,True,measurement,1,0.12594772112051827,0.0,0.0,37.25
+evade P2.ff x2.0,0,selective,16,True,measurement,1,0.12594772112051827,0.0,0.0,33.0
+evade P2.ff x2.0,0,selective,17,True,measurement,1,0.12594772112051827,0.0,0.0,33.333333333333336
+evade P2.ff x2.0,0,selective,18,True,measurement,1,0.12594772112051827,0.0,0.0,32.916666666666664
+evade P2.ff x2.0,0,selective,19,True,measurement,1,0.12594772112051827,0.0,0.0,41.0
+evade P2.ff x2.0,0,selective,20,True,measurement,1,0.12594772112051827,0.0,0.0,35.166666666666664
+evade P2.ff x2.0,0,selective,21,True,measurement,1,0.12594772112051827,0.0,0.0,33.75
+evade P2.ff x2.0,0,selective,22,True,measurement,1,0.12594772112051827,0.0,0.0,35.916666666666664
+evade P2.ff x2.0,0,selective,23,True,measurement,1,0.12594772112051827,0.0,0.0,73.66666666666667
+evade P2.ff x2.0,0,selective,24,True,measurement,1,0.12594772112051827,0.0,0.0,33.166666666666664
+evade P2.ff x2.0,0,selective,25,True,measurement,1,0.12594772112051827,0.0,0.0,33.25
+evade P2.ff x2.0,0,selective,26,True,measurement,1,0.12594772112051827,0.0,0.0,33.583333333333336
+evade P2.ff x2.0,0,selective,27,True,measurement,1,0.12594772112051827,0.0,0.0,35.0
+evade P2.ff x2.0,0,selective,28,True,measurement,1,0.12594772112051827,0.0,0.0,59.25
+evade P2.ff x2.0,0,selective,29,True,measurement,1,0.12594772112051827,0.0,0.0,38.416666666666664
+evade P2.ff x2.0,0,selective,30,True,measurement,1,0.12594772112051827,0.0,0.0,39.583333333333336
+evade P2.ff x2.0,0,selective,31,True,measurement,1,0.12594772112051827,0.0,0.0,33.083333333333336
+evade P2.ff x2.0,0,selective,32,True,measurement,1,0.12594772112051827,0.0,0.0,33.416666666666664
+evade P2.ff x2.0,0,selective,33,True,measurement,1,0.12594772112051827,0.0,0.0,80.75
+evade P2.ff x2.0,0,selective,34,True,measurement,1,0.12594772112051827,0.0,0.0,35.583333333333336
+evade P2.ff x2.0,0,selective,35,True,measurement,1,0.12594772112051827,0.0,0.0,36.75
+evade P2.ff x2.0,0,selective,36,True,measurement,1,0.12594772112051827,0.0,0.0,34.833333333333336
+evade P2.ff x2.0,0,selective,37,True,measurement,1,0.12594772112051827,0.0,0.0,33.25
+evade P2.ff x2.0,0,selective,38,True,measurement,1,0.12594772112051827,0.0,0.0,33.416666666666664
+evade P2.ff x2.0,0,selective,39,True,measurement,1,0.12594772112051827,0.0,0.0,33.25
+evade P2.ff x4.0,0,no action,0,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,1,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,2,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,3,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,4,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,5,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,6,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,7,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,8,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,9,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,10,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,11,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,12,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,13,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,14,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,15,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,16,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,17,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,18,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,19,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,20,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,21,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,22,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,23,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,24,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,25,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,26,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,27,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,28,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,29,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,30,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,31,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,32,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,33,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,34,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,35,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,36,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,37,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,38,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,no action,39,True,measurement,1,0.25189544224103655,0.0,0.0,0.0
+evade P2.ff x4.0,0,selective,0,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,1,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,2,True,measurement,1,0.25189544224103655,0.0,0.0,36.916666666666664
+evade P2.ff x4.0,0,selective,3,True,measurement,1,0.25189544224103655,0.0,0.0,36.666666666666664
+evade P2.ff x4.0,0,selective,4,True,measurement,1,0.25189544224103655,0.0,0.0,37.0
+evade P2.ff x4.0,0,selective,5,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,6,True,measurement,1,0.25189544224103655,0.0,0.0,33.5
+evade P2.ff x4.0,0,selective,7,True,measurement,1,0.25189544224103655,0.0,0.0,33.833333333333336
+evade P2.ff x4.0,0,selective,8,True,measurement,1,0.25189544224103655,0.0,0.0,35.916666666666664
+evade P2.ff x4.0,0,selective,9,True,measurement,1,0.25189544224103655,0.0,0.0,33.833333333333336
+evade P2.ff x4.0,0,selective,10,True,measurement,1,0.25189544224103655,0.0,0.0,34.25
+evade P2.ff x4.0,0,selective,11,True,measurement,1,0.25189544224103655,0.0,0.0,33.416666666666664
+evade P2.ff x4.0,0,selective,12,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,13,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,14,True,measurement,1,0.25189544224103655,0.0,0.0,34.25
+evade P2.ff x4.0,0,selective,15,True,measurement,1,0.25189544224103655,0.0,0.0,38.333333333333336
+evade P2.ff x4.0,0,selective,16,True,measurement,1,0.25189544224103655,0.0,0.0,33.416666666666664
+evade P2.ff x4.0,0,selective,17,True,measurement,1,0.25189544224103655,0.0,0.0,33.333333333333336
+evade P2.ff x4.0,0,selective,18,True,measurement,1,0.25189544224103655,0.0,0.0,33.333333333333336
+evade P2.ff x4.0,0,selective,19,True,measurement,1,0.25189544224103655,0.0,0.0,42.333333333333336
+evade P2.ff x4.0,0,selective,20,True,measurement,1,0.25189544224103655,0.0,0.0,35.25
+evade P2.ff x4.0,0,selective,21,True,measurement,1,0.25189544224103655,0.0,0.0,33.833333333333336
+evade P2.ff x4.0,0,selective,22,True,measurement,1,0.25189544224103655,0.0,0.0,36.083333333333336
+evade P2.ff x4.0,0,selective,23,True,measurement,1,0.25189544224103655,0.0,0.0,73.91666666666667
+evade P2.ff x4.0,0,selective,24,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,25,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,26,True,measurement,1,0.25189544224103655,0.0,0.0,33.583333333333336
+evade P2.ff x4.0,0,selective,27,True,measurement,1,0.25189544224103655,0.0,0.0,35.0
+evade P2.ff x4.0,0,selective,28,True,measurement,1,0.25189544224103655,0.0,0.0,59.25
+evade P2.ff x4.0,0,selective,29,True,measurement,1,0.25189544224103655,0.0,0.0,38.416666666666664
+evade P2.ff x4.0,0,selective,30,True,measurement,1,0.25189544224103655,0.0,0.0,39.583333333333336
+evade P2.ff x4.0,0,selective,31,True,measurement,1,0.25189544224103655,0.0,0.0,33.416666666666664
+evade P2.ff x4.0,0,selective,32,True,measurement,1,0.25189544224103655,0.0,0.0,33.416666666666664
+evade P2.ff x4.0,0,selective,33,True,measurement,1,0.25189544224103655,0.0,0.0,80.75
+evade P2.ff x4.0,0,selective,34,True,measurement,1,0.25189544224103655,0.0,0.0,35.583333333333336
+evade P2.ff x4.0,0,selective,35,True,measurement,1,0.25189544224103655,0.0,0.0,36.916666666666664
+evade P2.ff x4.0,0,selective,36,True,measurement,1,0.25189544224103655,0.0,0.0,34.833333333333336
+evade P2.ff x4.0,0,selective,37,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P2.ff x4.0,0,selective,38,True,measurement,1,0.25189544224103655,0.0,0.0,33.416666666666664
+evade P2.ff x4.0,0,selective,39,True,measurement,1,0.25189544224103655,0.0,0.0,33.25
+evade P3.ff x0.9,0,no action,0,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,1,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,2,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,3,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,4,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,5,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,6,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,7,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,8,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,9,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,10,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,11,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,12,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,13,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,14,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,15,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,16,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,17,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,18,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,19,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,20,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,21,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,22,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,23,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,24,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,25,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,26,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,27,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,28,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,29,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,30,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,31,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,32,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,33,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,34,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,35,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,36,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,37,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,38,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,no action,39,True,measurement,2,0.18205480546068845,0.0,0.0,0.0
+evade P3.ff x0.9,0,selective,0,True,measurement,2,0.18205480546068845,0.0,0.0,11.0
+evade P3.ff x0.9,0,selective,1,True,measurement,2,0.18205480546068845,0.0,0.0,5.5
+evade P3.ff x0.9,0,selective,2,True,measurement,2,0.18205480546068845,0.0,0.0,16.5
+evade P3.ff x0.9,0,selective,3,True,measurement,2,0.18205480546068845,0.0,0.0,7.916666666666667
+evade P3.ff x0.9,0,selective,4,True,measurement,2,0.18205480546068845,0.0,0.0,11.916666666666666
+evade P3.ff x0.9,0,selective,5,True,measurement,2,0.18205480546068845,0.0,0.0,10.166666666666666
+evade P3.ff x0.9,0,selective,6,True,measurement,2,0.18205480546068845,0.0,0.0,13.5
+evade P3.ff x0.9,0,selective,7,True,measurement,2,0.18205480546068845,0.0,0.0,25.333333333333332
+evade P3.ff x0.9,0,selective,8,True,measurement,2,0.18205480546068845,0.0,0.0,5.25
+evade P3.ff x0.9,0,selective,9,True,measurement,2,0.18205480546068845,0.0,0.0,5.333333333333333
+evade P3.ff x0.9,0,selective,10,True,measurement,2,0.18205480546068845,0.0,0.0,21.5
+evade P3.ff x0.9,0,selective,11,True,measurement,2,0.18205480546068845,0.0,0.0,9.083333333333334
+evade P3.ff x0.9,0,selective,12,True,measurement,2,0.18205480546068845,0.0,0.0,5.5
+evade P3.ff x0.9,0,selective,13,True,measurement,2,0.18205480546068845,0.0,0.0,5.666666666666667
+evade P3.ff x0.9,0,selective,14,True,measurement,2,0.18205480546068845,0.0,0.0,10.0
+evade P3.ff x0.9,0,selective,15,True,measurement,2,0.18205480546068845,0.0,0.0,15.166666666666666
+evade P3.ff x0.9,0,selective,16,True,measurement,2,0.18205480546068845,0.0,0.0,12.833333333333334
+evade P3.ff x0.9,0,selective,17,True,measurement,2,0.18205480546068845,0.0,0.0,9.25
+evade P3.ff x0.9,0,selective,18,True,measurement,2,0.18205480546068845,0.0,0.0,4.0
+evade P3.ff x0.9,0,selective,19,True,measurement,2,0.18205480546068845,0.0,0.0,4.916666666666667
+evade P3.ff x0.9,0,selective,20,True,measurement,2,0.18205480546068845,0.0,0.0,15.083333333333334
+evade P3.ff x0.9,0,selective,21,True,measurement,2,0.18205480546068845,0.0,0.0,9.333333333333334
+evade P3.ff x0.9,0,selective,22,True,measurement,2,0.18205480546068845,0.0,0.0,6.166666666666667
+evade P3.ff x0.9,0,selective,23,True,measurement,2,0.18205480546068845,0.0,0.0,3.75
+evade P3.ff x0.9,0,selective,24,True,measurement,2,0.18205480546068845,0.0,0.0,4.916666666666667
+evade P3.ff x0.9,0,selective,25,True,measurement,2,0.18205480546068845,0.0,0.0,12.666666666666666
+evade P3.ff x0.9,0,selective,26,True,measurement,2,0.18205480546068845,0.0,0.0,10.083333333333334
+evade P3.ff x0.9,0,selective,27,True,measurement,2,0.18205480546068845,0.0,0.0,4.166666666666667
+evade P3.ff x0.9,0,selective,28,True,measurement,2,0.18205480546068845,0.0,0.0,12.166666666666666
+evade P3.ff x0.9,0,selective,29,True,measurement,2,0.18205480546068845,0.0,0.0,4.083333333333333
+evade P3.ff x0.9,0,selective,30,True,measurement,2,0.18205480546068845,0.0,0.0,11.583333333333334
+evade P3.ff x0.9,0,selective,31,True,measurement,2,0.18205480546068845,0.0,0.0,7.75
+evade P3.ff x0.9,0,selective,32,True,measurement,2,0.18205480546068845,0.0,0.0,3.9166666666666665
+evade P3.ff x0.9,0,selective,33,True,measurement,2,0.18205480546068845,0.0,0.0,10.166666666666666
+evade P3.ff x0.9,0,selective,34,True,measurement,2,0.18205480546068845,0.0,0.0,4.583333333333333
+evade P3.ff x0.9,0,selective,35,True,measurement,2,0.18205480546068845,0.0,0.0,11.083333333333334
+evade P3.ff x0.9,0,selective,36,True,measurement,2,0.18205480546068845,0.0,0.0,10.333333333333334
+evade P3.ff x0.9,0,selective,37,True,measurement,2,0.18205480546068845,0.0,0.0,7.25
+evade P3.ff x0.9,0,selective,38,True,measurement,2,0.18205480546068845,0.0,0.0,9.666666666666666
+evade P3.ff x0.9,0,selective,39,True,measurement,2,0.18205480546068845,0.0,0.0,8.916666666666666
+evade P3.ff x2.0,0,no action,0,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,1,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,2,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,3,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,4,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,5,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,6,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,7,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,8,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,9,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,10,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,11,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,12,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,13,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,14,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,15,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,16,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,17,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,18,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,19,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,20,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,21,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,22,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,23,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,24,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,25,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,26,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,27,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,28,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,29,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,30,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,31,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,32,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,33,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,34,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,35,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,36,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,37,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,38,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,no action,39,True,measurement,2,0.40456623435708544,0.0,0.0,0.0
+evade P3.ff x2.0,0,selective,0,True,measurement,2,0.40456623435708544,0.0,0.0,29.166666666666668
+evade P3.ff x2.0,0,selective,1,True,measurement,2,0.40456623435708544,0.0,0.0,18.666666666666668
+evade P3.ff x2.0,0,selective,2,True,measurement,2,0.40456623435708544,0.0,0.0,38.833333333333336
+evade P3.ff x2.0,0,selective,3,True,measurement,2,0.40456623435708544,0.0,0.0,34.25
+evade P3.ff x2.0,0,selective,4,True,measurement,2,0.40456623435708544,0.0,0.0,30.083333333333332
+evade P3.ff x2.0,0,selective,5,True,measurement,2,0.40456623435708544,0.0,0.0,36.166666666666664
+evade P3.ff x2.0,0,selective,6,True,measurement,2,0.40456623435708544,0.0,0.0,21.833333333333332
+evade P3.ff x2.0,0,selective,7,True,measurement,2,0.40456623435708544,0.0,0.0,34.083333333333336
+evade P3.ff x2.0,0,selective,8,True,measurement,2,0.40456623435708544,0.0,0.0,20.0
+evade P3.ff x2.0,0,selective,9,True,measurement,2,0.40456623435708544,0.0,0.0,21.0
+evade P3.ff x2.0,0,selective,10,True,measurement,2,0.40456623435708544,0.0,0.0,26.333333333333332
+evade P3.ff x2.0,0,selective,11,True,measurement,2,0.40456623435708544,0.0,0.0,28.333333333333332
+evade P3.ff x2.0,0,selective,12,True,measurement,2,0.40456623435708544,0.0,0.0,23.666666666666668
+evade P3.ff x2.0,0,selective,13,True,measurement,2,0.40456623435708544,0.0,0.0,17.916666666666668
+evade P3.ff x2.0,0,selective,14,True,measurement,2,0.40456623435708544,0.0,0.0,33.583333333333336
+evade P3.ff x2.0,0,selective,15,True,measurement,2,0.40456623435708544,0.0,0.0,25.75
+evade P3.ff x2.0,0,selective,16,True,measurement,2,0.40456623435708544,0.0,0.0,38.416666666666664
+evade P3.ff x2.0,0,selective,17,True,measurement,2,0.40456623435708544,0.0,0.0,44.583333333333336
+evade P3.ff x2.0,0,selective,18,True,measurement,2,0.40456623435708544,0.0,0.0,21.0
+evade P3.ff x2.0,0,selective,19,True,measurement,2,0.40456623435708544,0.0,0.0,33.416666666666664
+evade P3.ff x2.0,0,selective,20,True,measurement,2,0.40456623435708544,0.0,0.0,33.583333333333336
+evade P3.ff x2.0,0,selective,21,True,measurement,2,0.40456623435708544,0.0,0.0,14.0
+evade P3.ff x2.0,0,selective,22,True,measurement,2,0.40456623435708544,0.0,0.0,22.0
+evade P3.ff x2.0,0,selective,23,True,measurement,2,0.40456623435708544,0.0,0.0,20.083333333333332
+evade P3.ff x2.0,0,selective,24,True,measurement,2,0.40456623435708544,0.0,0.0,34.666666666666664
+evade P3.ff x2.0,0,selective,25,True,measurement,2,0.40456623435708544,0.0,0.0,18.833333333333332
+evade P3.ff x2.0,0,selective,26,True,measurement,2,0.40456623435708544,0.0,0.0,27.5
+evade P3.ff x2.0,0,selective,27,True,measurement,2,0.40456623435708544,0.0,0.0,22.666666666666668
+evade P3.ff x2.0,0,selective,28,True,measurement,2,0.40456623435708544,0.0,0.0,29.833333333333332
+evade P3.ff x2.0,0,selective,29,True,measurement,2,0.40456623435708544,0.0,0.0,33.75
+evade P3.ff x2.0,0,selective,30,True,measurement,2,0.40456623435708544,0.0,0.0,29.916666666666668
+evade P3.ff x2.0,0,selective,31,True,measurement,2,0.40456623435708544,0.0,0.0,23.25
+evade P3.ff x2.0,0,selective,32,True,measurement,2,0.40456623435708544,0.0,0.0,16.333333333333332
+evade P3.ff x2.0,0,selective,33,True,measurement,2,0.40456623435708544,0.0,0.0,28.916666666666668
+evade P3.ff x2.0,0,selective,34,True,measurement,2,0.40456623435708544,0.0,0.0,19.25
+evade P3.ff x2.0,0,selective,35,True,measurement,2,0.40456623435708544,0.0,0.0,33.25
+evade P3.ff x2.0,0,selective,36,True,measurement,2,0.40456623435708544,0.0,0.0,33.5
+evade P3.ff x2.0,0,selective,37,True,measurement,2,0.40456623435708544,0.0,0.0,32.416666666666664
+evade P3.ff x2.0,0,selective,38,True,measurement,2,0.40456623435708544,0.0,0.0,25.916666666666668
+evade P3.ff x2.0,0,selective,39,True,measurement,2,0.40456623435708544,0.0,0.0,33.333333333333336
+evade P3.ff x4.0,0,no action,0,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,1,True,measurement,2,0.8091324687141709,5.416666666666667,0.0,0.0
+evade P3.ff x4.0,0,no action,2,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,3,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,4,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,5,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,6,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,7,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,8,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,9,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,10,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,11,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,12,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,13,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,14,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,15,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,16,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,17,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,18,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,19,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,20,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,21,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,22,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,23,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,24,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,25,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,26,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,27,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,28,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,29,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,30,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,31,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,32,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,33,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,34,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,35,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,36,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,37,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,38,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,no action,39,True,measurement,2,0.8091324687141709,0.0,0.0,0.0
+evade P3.ff x4.0,0,selective,0,True,measurement,2,0.8091324687141709,0.0,0.0,34.833333333333336
+evade P3.ff x4.0,0,selective,1,True,measurement,2,0.8091324687141709,0.0,0.0,31.25
+evade P3.ff x4.0,0,selective,2,True,measurement,2,0.8091324687141709,0.0,0.0,42.916666666666664
+evade P3.ff x4.0,0,selective,3,True,measurement,2,0.8091324687141709,0.0,0.0,34.25
+evade P3.ff x4.0,0,selective,4,True,measurement,2,0.8091324687141709,0.0,0.0,38.5
+evade P3.ff x4.0,0,selective,5,True,measurement,2,0.8091324687141709,0.0,0.0,36.166666666666664
+evade P3.ff x4.0,0,selective,6,True,measurement,2,0.8091324687141709,0.0,0.0,38.75
+evade P3.ff x4.0,0,selective,7,True,measurement,2,0.8091324687141709,0.0,0.0,42.583333333333336
+evade P3.ff x4.0,0,selective,8,True,measurement,2,0.8091324687141709,0.0,0.0,34.083333333333336
+evade P3.ff x4.0,0,selective,9,True,measurement,2,0.8091324687141709,0.0,0.0,33.25
+evade P3.ff x4.0,0,selective,10,True,measurement,2,0.8091324687141709,0.0,0.0,37.666666666666664
+evade P3.ff x4.0,0,selective,11,True,measurement,2,0.8091324687141709,0.0,0.0,33.583333333333336
+evade P3.ff x4.0,0,selective,12,True,measurement,2,0.8091324687141709,0.0,0.0,36.0
+evade P3.ff x4.0,0,selective,13,True,measurement,2,0.8091324687141709,0.0,0.0,31.833333333333332
+evade P3.ff x4.0,0,selective,14,True,measurement,2,0.8091324687141709,0.0,0.0,34.666666666666664
+evade P3.ff x4.0,0,selective,15,True,measurement,2,0.8091324687141709,0.0,0.0,34.666666666666664
+evade P3.ff x4.0,0,selective,16,True,measurement,2,0.8091324687141709,0.0,0.0,38.416666666666664
+evade P3.ff x4.0,0,selective,17,True,measurement,2,0.8091324687141709,0.0,0.0,44.583333333333336
+evade P3.ff x4.0,0,selective,18,True,measurement,2,0.8091324687141709,0.0,0.0,33.333333333333336
+evade P3.ff x4.0,0,selective,19,True,measurement,2,0.8091324687141709,0.0,0.0,33.416666666666664
+evade P3.ff x4.0,0,selective,20,True,measurement,2,0.8091324687141709,0.0,0.0,33.583333333333336
+evade P3.ff x4.0,0,selective,21,True,measurement,2,0.8091324687141709,0.0,0.0,33.333333333333336
+evade P3.ff x4.0,0,selective,22,True,measurement,2,0.8091324687141709,0.0,0.0,35.666666666666664
+evade P3.ff x4.0,0,selective,23,True,measurement,2,0.8091324687141709,0.0,0.0,33.5
+evade P3.ff x4.0,0,selective,24,True,measurement,2,0.8091324687141709,0.0,0.0,34.666666666666664
+evade P3.ff x4.0,0,selective,25,True,measurement,2,0.8091324687141709,0.0,0.0,33.333333333333336
+evade P3.ff x4.0,0,selective,26,True,measurement,2,0.8091324687141709,0.0,0.0,35.333333333333336
+evade P3.ff x4.0,0,selective,27,True,measurement,2,0.8091324687141709,0.0,0.0,34.0
+evade P3.ff x4.0,0,selective,28,True,measurement,2,0.8091324687141709,0.0,0.0,36.333333333333336
+evade P3.ff x4.0,0,selective,29,True,measurement,2,0.8091324687141709,0.0,0.0,33.75
+evade P3.ff x4.0,0,selective,30,True,measurement,2,0.8091324687141709,0.0,0.0,33.333333333333336
+evade P3.ff x4.0,0,selective,31,True,measurement,2,0.8091324687141709,0.0,0.0,32.25
+evade P3.ff x4.0,0,selective,32,True,measurement,2,0.8091324687141709,0.0,0.0,33.333333333333336
+evade P3.ff x4.0,0,selective,33,True,measurement,2,0.8091324687141709,0.0,0.0,33.583333333333336
+evade P3.ff x4.0,0,selective,34,True,measurement,2,0.8091324687141709,0.0,0.0,34.083333333333336
+evade P3.ff x4.0,0,selective,35,True,measurement,2,0.8091324687141709,0.0,0.0,33.25
+evade P3.ff x4.0,0,selective,36,True,measurement,2,0.8091324687141709,0.0,0.0,33.5
+evade P3.ff x4.0,0,selective,37,True,measurement,2,0.8091324687141709,0.0,0.0,38.25
+evade P3.ff x4.0,0,selective,38,True,measurement,2,0.8091324687141709,0.0,0.0,34.25
+evade P3.ff x4.0,0,selective,39,True,measurement,2,0.8091324687141709,0.0,0.0,33.333333333333336

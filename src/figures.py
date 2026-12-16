@@ -40,3 +40,17 @@ for a, c, t, l in zip(ax, ('attack', 'attack, aged plant'), ('Plant as calibrate
         if 'none' not in k: a.plot([v['unsafe'] - v['diff'] + v['lo'], v['unsafe'] - v['diff'] + v['hi']], [i, i], color=co, lw=2, zorder=2)
     a.axvline(J['second'][c][K[0][0]]['unsafe'], color=GREY, ls=':', lw=1); a.set_yticks(y, [n for _, n in K]); a.set_xlim(0, 50); a.set_xlabel('Unsafe minutes per run'); a.set_title(t); panel_letter(a, l, dx=-.72 if l == 'a' else -.04)
 fig.savefig(O + 'fig4_closed_loop.png'); check(fig, O + 'fig4_closed_loop.png')
+# ---- third closed-loop study
+import json as _j, numpy as _np, matplotlib.pyplot as _p, os as _o
+_r = _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '..'); _S = _j.load(open(_r + '/results/closed_loop3_summary.json')); _p.rcParams.update({'font.size': 8, 'axes.labelsize': 8.5, 'xtick.labelsize': 7.5, 'ytick.labelsize': 8, 'axes.spines.top': False, 'axes.spines.right': False, 'savefig.dpi': 400, 'savefig.bbox': 'tight'})
+_K = [('zone, fixed threshold', 'Zone isolation, fixed threshold'), ('zone, risk rule', 'Zone isolation, risk rule'), ('zone, risk rule, bounded', 'Zone isolation, bounded'), ('zone, risk rule, trusted', 'Zone isolation, trusted fallback'), ('no action', 'No action'), ('selective, belief-weighted', 'Selective, belief-weighted'), ('selective, last value', 'Selective, last value'), ('selective', 'Selective, model estimate'), ('perfect detection', 'Perfect detection')]
+_f, _a = _p.subplots(1, 2, figsize=(7.2, 3.1), gridspec_kw=dict(wspace=.5, width_ratios=[1.15, 1])); _B = _S['base']['attack']; _n = _B['no action']['unsafe']
+for _i, (_k, _l) in enumerate(_K):
+    _c = '#1F4E9E' if _k == 'selective' else '#C8641B' if _k.startswith('zone') else '#6B6B6B'; _v = _B[_k]; _a[0].plot([_n + _v['lo'], _n + _v['hi']], [_i, _i], color=_c, lw=2, alpha=.5); _a[0].plot(_v['unsafe'], _i, 'o', color=_c, ms=6.5); _a[0].text(max(_v['unsafe'], _n + _v['hi']) + .9, _i, f"{_v['unsafe']:.1f}", va='center', fontsize=7.5)
+_a[0].axvline(_n, color='#6B6B6B', ls=':', lw=1); _a[0].set_yticks(range(len(_K)), [l for _, l in _K]); _a[0].set_xlim(0, 34); _a[0].set_xlabel('Unsafe minutes per attack run')
+_q = ['setpoint step', 'setpoint ramp', 'command', 'measurement', 'local sensor']; _y = _np.arange(5)[::-1]
+for _k, _c, _m, _l, _d in (('no action', '#6B6B6B', 's', 'no action', .22), ('zone, risk rule, trusted', '#C8641B', '^', 'zone isolation, trusted', 0), ('selective', '#1F4E9E', 'o', 'selective', -.22)):
+    _x = [_B[_k]['by_kind'][z] for z in _q]; _a[1].hlines(_y + _d, 0, _x, color=_c, lw=1.2, alpha=.5); _a[1].plot(_x, _y + _d, _m, color=_c, ms=5.5, label=_l, clip_on=False)
+_a[1].set_yticks(_y, ['Set point,\nstep', 'Set point,\nslow ramp', 'Command', 'Measurement', 'Sensor inside\nthe zone']); _a[1].set_xlim(0, 18); _a[1].set_ylim(-.6, 4.6); _a[1].set_xlabel('Unsafe minutes per attack run'); _a[1].legend(frameon=False, fontsize=7.5, loc='lower left', bbox_to_anchor=(-.1, 1.0), ncol=1)
+for _x, _t in zip(_a, 'ab'): _x.text(-.02, 1.03 if _t == 'a' else 1.28, _t, transform=_x.transAxes, fontweight='bold', fontsize=10, ha='right')
+_f.savefig(_r + '/figures/fig5_selective.png'); _p.close(_f)

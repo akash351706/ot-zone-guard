@@ -1,0 +1,897 @@
+{
+ "base": {
+  "normal": {
+   "no action": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "changed": 0.0,
+    "by_kind": {
+     "none": 0.0
+    },
+    "conduit": 0.0
+   },
+   "selective": {
+    "unsafe": 0.043333333333333335,
+    "diff": 0.043333333333333335,
+    "lo": 0.0,
+    "hi": 0.11444444444444445,
+    "better": 0.0,
+    "worse": 0.013333333333333334,
+    "severe": 0.0,
+    "changed": 4.058888888888888,
+    "by_kind": {
+     "none": 0.043333333333333335
+    },
+    "conduit": 0.043333333333333335
+   },
+   "selective, belief-weighted": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "changed": 0.565,
+    "by_kind": {
+     "none": 0.0
+    },
+    "conduit": 0.0
+   },
+   "selective, last value": {
+    "unsafe": 0.2983333333333333,
+    "diff": 0.2983333333333333,
+    "lo": 0.0,
+    "hi": 0.8694444444444444,
+    "better": 0.0,
+    "worse": 0.013333333333333334,
+    "severe": 0.0,
+    "changed": 3.3161111111111112,
+    "by_kind": {
+     "none": 0.2983333333333333
+    },
+    "conduit": 0.2983333333333333
+   },
+   "selective, several signals": {
+    "unsafe": 0.12611111111111112,
+    "diff": 0.12611111111111112,
+    "lo": 0.03383333333333335,
+    "hi": 0.24666666666666667,
+    "better": 0.0,
+    "worse": 0.04,
+    "severe": 0.0,
+    "changed": 5.691111111111112,
+    "by_kind": {
+     "none": 0.12611111111111112
+    },
+    "conduit": 0.12611111111111112
+   },
+   "zone, fixed threshold": {
+    "unsafe": 0.40111111111111103,
+    "diff": 0.40111111111111103,
+    "lo": 0.0,
+    "hi": 0.9351666666666643,
+    "better": 0.0,
+    "worse": 0.02,
+    "severe": 0.06222222222222223,
+    "changed": 1.8683333333333334,
+    "by_kind": {
+     "none": 0.4011111111111111
+    },
+    "conduit": 0.40111111111111103
+   },
+   "zone, risk rule": {
+    "unsafe": 0.11388888888888889,
+    "diff": 0.11388888888888889,
+    "lo": 0.0,
+    "hi": 0.3416666666666667,
+    "better": 0.0,
+    "worse": 0.006666666666666667,
+    "severe": 0.0,
+    "changed": 0.40111111111111103,
+    "by_kind": {
+     "none": 0.11388888888888889
+    },
+    "conduit": 0.11388888888888889
+   },
+   "zone, risk rule, bounded": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "changed": 0.051666666666666666,
+    "by_kind": {
+     "none": 0.0
+    },
+    "conduit": 0.0
+   },
+   "zone, risk rule, trusted": {
+    "unsafe": 0.08944444444444444,
+    "diff": 0.08944444444444444,
+    "lo": 0.0,
+    "hi": 0.2311111111111111,
+    "better": 0.0,
+    "worse": 0.013333333333333334,
+    "severe": 0.015555555555555553,
+    "changed": 1.0438888888888889,
+    "by_kind": {
+     "none": 0.08944444444444444
+    },
+    "conduit": 0.08944444444444444
+   }
+  },
+  "attack": {
+   "no action": {
+    "unsafe": 9.640277777777778,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 2.213611111111111,
+    "changed": 0.0,
+    "by_kind": {
+     "command": 11.595238095238095,
+     "local sensor": 12.104166666666666,
+     "measurement": 7.330555555555555,
+     "setpoint ramp": 5.196428571428571,
+     "setpoint step": 13.01775956284153
+    },
+    "conduit": 9.024305555555554
+   },
+   "perfect detection": {
+    "unsafe": 2.421666666666667,
+    "diff": -7.21861111111111,
+    "lo": -8.190875,
+    "hi": -6.320465277777779,
+    "better": 0.7066666666666667,
+    "worse": 0.0,
+    "severe": 0.47833333333333333,
+    "changed": 11.927222222222222,
+    "by_kind": {
+     "command": 0.0,
+     "local sensor": 12.104166666666666,
+     "measurement": 0.0,
+     "setpoint ramp": 0.0,
+     "setpoint step": 0.004098360655737705
+    },
+    "conduit": 0.0010416666666666667
+   },
+   "selective": {
+    "unsafe": 2.815555555555555,
+    "diff": -6.824722222222222,
+    "lo": -7.861715277777778,
+    "hi": -5.8582986111111115,
+    "better": 0.7633333333333333,
+    "worse": 0.11333333333333333,
+    "severe": 0.604722222222222,
+    "changed": 17.683888888888887,
+    "by_kind": {
+     "command": 0.06292517006802721,
+     "local sensor": 13.068055555555555,
+     "measurement": 0.05416666666666667,
+     "setpoint ramp": 0.6619047619047619,
+     "setpoint step": 0.12978142076502733
+    },
+    "conduit": 0.25243055555555555
+   },
+   "selective, belief-weighted": {
+    "unsafe": 5.444722222222222,
+    "diff": -4.195555555555555,
+    "lo": -4.893624999999999,
+    "hi": -3.554715277777778,
+    "better": 0.7433333333333333,
+    "worse": 0.09666666666666666,
+    "severe": 0.5169444444444444,
+    "changed": 14.563333333333333,
+    "by_kind": {
+     "command": 3.0170068027210886,
+     "local sensor": 12.294444444444444,
+     "measurement": 1.4638888888888888,
+     "setpoint ramp": 2.3511904761904763,
+     "setpoint step": 8.12295081967213
+    },
+    "conduit": 3.732291666666667
+   },
+   "selective, last value": {
+    "unsafe": 4.918611111111111,
+    "diff": -4.721666666666667,
+    "lo": -6.168895833333334,
+    "hi": -3.228048611111111,
+    "better": 0.6466666666666666,
+    "worse": 0.14666666666666667,
+    "severe": 0.5805555555555556,
+    "changed": 16.114444444444445,
+    "by_kind": {
+     "command": 0.44387755102040816,
+     "local sensor": 13.481944444444444,
+     "measurement": 0.4069444444444444,
+     "setpoint ramp": 8.067857142857143,
+     "setpoint step": 0.9139344262295082
+    },
+    "conduit": 2.7777777777777777
+   },
+   "selective, several signals": {
+    "unsafe": 2.9122222222222223,
+    "diff": -6.728055555555555,
+    "lo": -7.723104166666666,
+    "hi": -5.8007638888888895,
+    "better": 0.7466666666666667,
+    "worse": 0.13666666666666666,
+    "severe": 0.6927777777777779,
+    "changed": 19.84,
+    "by_kind": {
+     "command": 0.0119047619047619,
+     "local sensor": 13.643055555555556,
+     "measurement": 0.15694444444444444,
+     "setpoint ramp": 0.3904761904761905,
+     "setpoint step": 0.29098360655737704
+    },
+    "conduit": 0.22951388888888888
+   },
+   "zone, fixed threshold": {
+    "unsafe": 27.256944444444446,
+    "diff": 17.616666666666667,
+    "lo": 14.570826388888888,
+    "hi": 20.63965277777777,
+    "better": 0.24333333333333335,
+    "worse": 0.6366666666666667,
+    "severe": 9.309166666666666,
+    "changed": 52.27972222222222,
+    "by_kind": {
+     "command": 6.928571428571429,
+     "local sensor": 19.775,
+     "measurement": 23.05972222222222,
+     "setpoint ramp": 21.922619047619047,
+     "setpoint step": 61.19535519125683
+    },
+    "conduit": 29.127430555555556
+   },
+   "zone, risk rule": {
+    "unsafe": 23.693611111111107,
+    "diff": 14.053333333333333,
+    "lo": 11.10961111111111,
+    "hi": 17.006437499999997,
+    "better": 0.25666666666666665,
+    "worse": 0.5533333333333333,
+    "severe": 8.71861111111111,
+    "changed": 41.1675,
+    "by_kind": {
+     "command": 8.049319727891156,
+     "local sensor": 17.70138888888889,
+     "measurement": 19.881944444444446,
+     "setpoint ramp": 20.975,
+     "setpoint step": 49.02322404371584
+    },
+    "conduit": 25.191666666666666
+   },
+   "zone, risk rule, bounded": {
+    "unsafe": 11.033055555555555,
+    "diff": 1.3927777777777774,
+    "lo": 0.3991041666666665,
+    "hi": 2.3338958333333335,
+    "better": 0.2633333333333333,
+    "worse": 0.5233333333333333,
+    "severe": 2.995833333333333,
+    "changed": 15.53083333333333,
+    "by_kind": {
+     "command": 3.481292517006803,
+     "local sensor": 14.011111111111111,
+     "measurement": 12.044444444444444,
+     "setpoint ramp": 7.864285714285714,
+     "setpoint step": 16.811475409836067
+    },
+    "conduit": 10.288541666666667
+   },
+   "zone, risk rule, trusted": {
+    "unsafe": 10.861388888888888,
+    "diff": 1.2211111111111108,
+    "lo": -0.374180555555556,
+    "hi": 2.880576388888888,
+    "better": 0.48333333333333334,
+    "worse": 0.36333333333333334,
+    "severe": 1.7416666666666667,
+    "changed": 41.54444444444444,
+    "by_kind": {
+     "command": 9.494897959183673,
+     "local sensor": 15.74861111111111,
+     "measurement": 8.026388888888889,
+     "setpoint ramp": 6.688095238095237,
+     "setpoint step": 14.729508196721312
+    },
+    "conduit": 9.639583333333333
+   }
+  }
+ },
+ "aged": {
+  "normal": {
+   "no action": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "changed": 0.0,
+    "by_kind": {
+     "none": 0.0
+    },
+    "conduit": 0.0
+   },
+   "selective": {
+    "unsafe": 2.244444444444444,
+    "diff": 2.244444444444444,
+    "lo": 1.1072222222222223,
+    "hi": 3.627777777777777,
+    "better": 0.0,
+    "worse": 0.18,
+    "severe": 0.003888888888888889,
+    "changed": 17.620555555555555,
+    "by_kind": {
+     "none": 2.244444444444444
+    },
+    "conduit": 2.244444444444444
+   },
+   "selective, belief-weighted": {
+    "unsafe": 0.009444444444444445,
+    "diff": 0.009444444444444445,
+    "lo": 0.0,
+    "hi": 0.028333333333333332,
+    "better": 0.0,
+    "worse": 0.006666666666666667,
+    "severe": 0.0,
+    "changed": 1.017777777777778,
+    "by_kind": {
+     "none": 0.009444444444444445
+    },
+    "conduit": 0.009444444444444445
+   },
+   "selective, last value": {
+    "unsafe": 0.6477777777777777,
+    "diff": 0.6477777777777777,
+    "lo": 0.30333333333333334,
+    "hi": 1.1211111111111112,
+    "better": 0.0,
+    "worse": 0.11333333333333333,
+    "severe": 0.0,
+    "changed": 5.514444444444444,
+    "by_kind": {
+     "none": 0.6477777777777778
+    },
+    "conduit": 0.6477777777777777
+   },
+   "selective, several signals": {
+    "unsafe": 2.635555555555556,
+    "diff": 2.635555555555556,
+    "lo": 1.5910833333333334,
+    "hi": 3.9011388888888883,
+    "better": 0.0,
+    "worse": 0.3333333333333333,
+    "severe": 0.043888888888888894,
+    "changed": 18.59888888888889,
+    "by_kind": {
+     "none": 2.6355555555555554
+    },
+    "conduit": 2.635555555555556
+   },
+   "zone, fixed threshold": {
+    "unsafe": 12.626666666666667,
+    "diff": 12.626666666666667,
+    "lo": 9.713111111111111,
+    "hi": 15.720069444444444,
+    "better": 0.0,
+    "worse": 0.44,
+    "severe": 2.324444444444444,
+    "changed": 44.779444444444444,
+    "by_kind": {
+     "none": 12.626666666666667
+    },
+    "conduit": 12.626666666666667
+   },
+   "zone, risk rule": {
+    "unsafe": 3.13,
+    "diff": 3.13,
+    "lo": 1.3972222222222221,
+    "hi": 5.160638888888887,
+    "better": 0.0,
+    "worse": 0.08,
+    "severe": 0.8905555555555554,
+    "changed": 10.32111111111111,
+    "by_kind": {
+     "none": 3.13
+    },
+    "conduit": 3.13
+   },
+   "zone, risk rule, bounded": {
+    "unsafe": 0.7138888888888888,
+    "diff": 0.7138888888888888,
+    "lo": 0.2933194444444444,
+    "hi": 1.2505694444444442,
+    "better": 0.0,
+    "worse": 0.07333333333333333,
+    "severe": 0.33055555555555555,
+    "changed": 3.1488888888888886,
+    "by_kind": {
+     "none": 0.7138888888888889
+    },
+    "conduit": 0.7138888888888888
+   },
+   "zone, risk rule, trusted": {
+    "unsafe": 8.895555555555555,
+    "diff": 8.895555555555555,
+    "lo": 6.2515277777777785,
+    "hi": 11.908375,
+    "better": 0.0,
+    "worse": 0.29333333333333333,
+    "severe": 2.1094444444444447,
+    "changed": 23.895,
+    "by_kind": {
+     "none": 8.895555555555555
+    },
+    "conduit": 8.895555555555555
+   }
+  },
+  "attack": {
+   "no action": {
+    "unsafe": 10.381666666666666,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 2.4927777777777775,
+    "changed": 0.0,
+    "by_kind": {
+     "command": 10.87021857923497,
+     "local sensor": 13.503521126760564,
+     "measurement": 8.161111111111111,
+     "setpoint ramp": 5.394097222222222,
+     "setpoint step": 12.401388888888887
+    },
+    "conduit": 9.413755458515285
+   },
+   "perfect detection": {
+    "unsafe": 3.2677777777777774,
+    "diff": -7.113888888888888,
+    "lo": -8.023902777777778,
+    "hi": -6.2372152777777785,
+    "better": 0.6566666666666666,
+    "worse": 0.006666666666666667,
+    "severe": 1.0513888888888887,
+    "changed": 11.168888888888889,
+    "by_kind": {
+     "command": 0.0,
+     "local sensor": 13.503521126760564,
+     "measurement": 0.0,
+     "setpoint ramp": 0.21701388888888892,
+     "setpoint step": 0.18611111111111114
+    },
+    "conduit": 0.09425036390101892
+   },
+   "selective": {
+    "unsafe": 5.289722222222221,
+    "diff": -5.091944444444445,
+    "lo": -6.332493055555555,
+    "hi": -3.8074861111111113,
+    "better": 0.6733333333333333,
+    "worse": 0.22,
+    "severe": 1.3316666666666668,
+    "changed": 32.2375,
+    "by_kind": {
+     "command": 1.0437158469945356,
+     "local sensor": 16.012910798122068,
+     "measurement": 2.6152777777777776,
+     "setpoint ramp": 1.7552083333333333,
+     "setpoint step": 2.4194444444444443
+    },
+    "conduit": 1.9650655021834063
+   },
+   "selective, belief-weighted": {
+    "unsafe": 5.9494444444444445,
+    "diff": -4.432222222222222,
+    "lo": -5.086694444444444,
+    "hi": -3.7769375000000007,
+    "better": 0.7,
+    "worse": 0.11333333333333333,
+    "severe": 1.1619444444444444,
+    "changed": 15.4425,
+    "by_kind": {
+     "command": 2.616120218579235,
+     "local sensor": 13.517605633802816,
+     "measurement": 1.6083333333333334,
+     "setpoint ramp": 2.546875,
+     "setpoint step": 7.445833333333334
+    },
+    "conduit": 3.602983988355167
+   },
+   "selective, last value": {
+    "unsafe": 5.837222222222222,
+    "diff": -4.544444444444444,
+    "lo": -5.879340277777778,
+    "hi": -3.056611111111112,
+    "better": 0.61,
+    "worse": 0.15666666666666668,
+    "severe": 1.5333333333333334,
+    "changed": 19.11777777777778,
+    "by_kind": {
+     "command": 0.5437158469945355,
+     "local sensor": 14.13262910798122,
+     "measurement": 1.5527777777777776,
+     "setpoint ramp": 9.413194444444445,
+     "setpoint step": 2.8263888888888884
+    },
+    "conduit": 3.26528384279476
+   },
+   "selective, several signals": {
+    "unsafe": 6.090833333333333,
+    "diff": -4.2908333333333335,
+    "lo": -5.582034722222223,
+    "hi": -2.915826388888889,
+    "better": 0.63,
+    "worse": 0.25333333333333335,
+    "severe": 1.4947222222222223,
+    "changed": 35.07722222222222,
+    "by_kind": {
+     "command": 1.5163934426229506,
+     "local sensor": 16.933098591549296,
+     "measurement": 3.5777777777777775,
+     "setpoint ramp": 2.1440972222222223,
+     "setpoint step": 3.581944444444445
+    },
+    "conduit": 2.7292576419213974
+   },
+   "zone, fixed threshold": {
+    "unsafe": 33.90555555555556,
+    "diff": 23.52388888888889,
+    "lo": 20.556562500000002,
+    "hi": 26.66791666666666,
+    "better": 0.19333333333333333,
+    "worse": 0.7566666666666667,
+    "severe": 9.901666666666667,
+    "changed": 75.25277777777778,
+    "by_kind": {
+     "command": 16.21311475409836,
+     "local sensor": 31.769953051643192,
+     "measurement": 28.666666666666668,
+     "setpoint ramp": 32.41493055555556,
+     "setpoint step": 60.85138888888889
+    },
+    "conduit": 34.56768558951965
+   },
+   "zone, risk rule": {
+    "unsafe": 26.71444444444444,
+    "diff": 16.33277777777778,
+    "lo": 13.40336111111111,
+    "hi": 19.315624999999997,
+    "better": 0.24,
+    "worse": 0.62,
+    "severe": 9.028055555555557,
+    "changed": 51.61972222222223,
+    "by_kind": {
+     "command": 9.083333333333334,
+     "local sensor": 25.653755868544604,
+     "measurement": 25.67222222222222,
+     "setpoint ramp": 24.440972222222225,
+     "setpoint step": 48.75555555555556
+    },
+    "conduit": 27.04330422125182
+   },
+   "zone, risk rule, bounded": {
+    "unsafe": 11.676666666666666,
+    "diff": 1.2949999999999997,
+    "lo": 0.30831944444444437,
+    "hi": 2.2497222222222217,
+    "better": 0.28,
+    "worse": 0.5266666666666666,
+    "severe": 3.3480555555555553,
+    "changed": 19.083333333333332,
+    "by_kind": {
+     "command": 3.0860655737704916,
+     "local sensor": 14.873239436619718,
+     "measurement": 14.622222222222222,
+     "setpoint ramp": 7.909722222222222,
+     "setpoint step": 16.695833333333333
+    },
+    "conduit": 10.685589519650655
+   },
+   "zone, risk rule, trusted": {
+    "unsafe": 18.315555555555555,
+    "diff": 7.93388888888889,
+    "lo": 5.718555555555554,
+    "hi": 10.268694444444442,
+    "better": 0.4,
+    "worse": 0.5133333333333333,
+    "severe": 3.450555555555555,
+    "changed": 54.172222222222224,
+    "by_kind": {
+     "command": 12.81830601092896,
+     "local sensor": 26.548122065727696,
+     "measurement": 18.631944444444446,
+     "setpoint ramp": 16.05902777777778,
+     "setpoint step": 15.65138888888889
+    },
+    "conduit": 15.763100436681224
+   }
+  }
+ },
+ "altered": {
+  "normal": {
+   "no action": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "changed": 0.0,
+    "by_kind": {
+     "none": 0.0
+    },
+    "conduit": 0.0,
+    "plants_better": 0
+   },
+   "selective": {
+    "unsafe": 0.06616666666666665,
+    "diff": 0.06616666666666665,
+    "lo": 0.029995833333333333,
+    "hi": 0.1075,
+    "better": 0.0,
+    "worse": 0.046,
+    "severe": 0.0,
+    "changed": 11.004,
+    "by_kind": {
+     "none": 0.06616666666666665
+    },
+    "conduit": 0.06616666666666665,
+    "plants_better": 0
+   },
+   "selective, transferred models": {
+    "unsafe": 0.024,
+    "diff": 0.024,
+    "lo": 0.00782916666666667,
+    "hi": 0.04400416666666661,
+    "better": 0.0,
+    "worse": 0.016,
+    "severe": 0.0,
+    "changed": 5.360166666666666,
+    "by_kind": {
+     "none": 0.024
+    },
+    "conduit": 0.024,
+    "plants_better": 0
+   },
+   "zone, risk rule, bounded": {
+    "unsafe": 0.10683333333333332,
+    "diff": 0.10683333333333332,
+    "lo": 0.02366666666666667,
+    "hi": 0.21200000000000002,
+    "better": 0.0,
+    "worse": 0.016,
+    "severe": 0.021166666666666663,
+    "changed": 0.5225,
+    "by_kind": {
+     "none": 0.10683333333333335
+    },
+    "conduit": 0.10683333333333332,
+    "plants_better": 0
+   }
+  },
+  "attack": {
+   "no action": {
+    "unsafe": 10.182916666666664,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 2.595333333333333,
+    "changed": 0.0,
+    "by_kind": {
+     "command": 11.279792746113989,
+     "local sensor": 13.149305555555555,
+     "measurement": 8.362055016181229,
+     "setpoint ramp": 5.174242424242425,
+     "setpoint step": 13.38625
+    },
+    "conduit": 9.47803217821782,
+    "plants_better": 0
+   },
+   "perfect detection": {
+    "unsafe": 2.527083333333333,
+    "diff": -7.655833333333333,
+    "lo": -8.202860416666667,
+    "hi": -7.097822916666668,
+    "better": 0.701,
+    "worse": 0.0,
+    "severe": 0.7733333333333333,
+    "changed": 11.988083333333332,
+    "by_kind": {
+     "command": 0.0,
+     "local sensor": 13.149305555555555,
+     "measurement": 0.0,
+     "setpoint ramp": 0.007177033492822967,
+     "setpoint step": 0.004583333333333333
+    },
+    "conduit": 0.002990924092409241,
+    "plants_better": 20
+   },
+   "selective": {
+    "unsafe": 2.8599166666666664,
+    "diff": -7.323,
+    "lo": -7.914839583333334,
+    "hi": -6.749575,
+    "better": 0.75,
+    "worse": 0.1,
+    "severe": 1.03875,
+    "changed": 25.481416666666664,
+    "by_kind": {
+     "command": 0.1088082901554404,
+     "local sensor": 14.088975694444445,
+     "measurement": 0.10720064724919093,
+     "setpoint ramp": 0.46969696969696967,
+     "setpoint step": 0.06791666666666667
+    },
+    "conduit": 0.1916254125412541,
+    "plants_better": 20
+   },
+   "selective, transferred models": {
+    "unsafe": 2.956583333333333,
+    "diff": -7.226333333333334,
+    "lo": -7.819177083333331,
+    "hi": -6.64756875,
+    "better": 0.744,
+    "worse": 0.108,
+    "severe": 1.0135833333333335,
+    "changed": 19.2685,
+    "by_kind": {
+     "command": 0.0941278065630397,
+     "local sensor": 13.986111111111109,
+     "measurement": 0.05825242718446601,
+     "setpoint ramp": 1.0518341307814993,
+     "setpoint step": 0.10625
+    },
+    "conduit": 0.33570544554455445,
+    "plants_better": 20
+   },
+   "zone, risk rule, bounded": {
+    "unsafe": 10.873333333333331,
+    "diff": 0.6904166666666668,
+    "lo": 0.23374583333333337,
+    "hi": 1.174527083333333,
+    "better": 0.298,
+    "worse": 0.513,
+    "severe": 3.039,
+    "changed": 16.843,
+    "by_kind": {
+     "command": 3.509499136442142,
+     "local sensor": 14.141493055555555,
+     "measurement": 12.984223300970873,
+     "setpoint ramp": 6.814593301435407,
+     "setpoint step": 16.909166666666664
+    },
+    "conduit": 10.096740924092408,
+    "plants_better": 4
+   }
+  }
+ },
+ "evade": {
+  "evade P1.cmd x0.9": {
+   "no action": 0.0,
+   "selective": 0.981
+  },
+  "evade P1.cmd x2.0": {
+   "no action": 0.027,
+   "selective": 0.0
+  },
+  "evade P1.cmd x4.0": {
+   "no action": 9.721,
+   "selective": 0.0
+  },
+  "evade P1.ff x0.9": {
+   "no action": 0.0,
+   "selective": 0.071
+  },
+  "evade P1.ff x2.0": {
+   "no action": 0.0,
+   "selective": 0.34
+  },
+  "evade P1.ff x4.0": {
+   "no action": 0.0,
+   "selective": 0.14
+  },
+  "evade P1.sp x0.9": {
+   "no action": 0.0,
+   "selective": 0.069
+  },
+  "evade P1.sp x2.0": {
+   "no action": 1.244,
+   "selective": 0.433
+  },
+  "evade P1.sp x4.0": {
+   "no action": 32.854,
+   "selective": 0.304
+  },
+  "evade P2.cmd x0.9": {
+   "no action": 0.0,
+   "selective": 0.177
+  },
+  "evade P2.cmd x2.0": {
+   "no action": 0.0,
+   "selective": 0.262
+  },
+  "evade P2.cmd x4.0": {
+   "no action": 1.369,
+   "selective": 0.223
+  },
+  "evade P2.ff x0.9": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P2.ff x2.0": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P2.ff x4.0": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P2.sp x0.9": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P2.sp x2.0": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P2.sp x4.0": {
+   "no action": 28.692,
+   "selective": 0.065
+  },
+  "evade P3.cmd x0.9": {
+   "no action": 0.0,
+   "selective": 0.025
+  },
+  "evade P3.cmd x2.0": {
+   "no action": 0.0,
+   "selective": 0.025
+  },
+  "evade P3.cmd x4.0": {
+   "no action": 13.29,
+   "selective": 0.025
+  },
+  "evade P3.ff x0.9": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P3.ff x2.0": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P3.ff x4.0": {
+   "no action": 0.135,
+   "selective": 0.0
+  },
+  "evade P3.sp x0.9": {
+   "no action": 0.0,
+   "selective": 0.0
+  },
+  "evade P3.sp x2.0": {
+   "no action": 0.265,
+   "selective": 0.0
+  },
+  "evade P3.sp x4.0": {
+   "no action": 30.238,
+   "selective": 0.0
+  }
+ }
+}

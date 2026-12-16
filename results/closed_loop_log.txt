@@ -1,0 +1,37 @@
+trained 20 models 11 s
+attack 343 s
+attack, aged plant 669 s
+normal 806 s
+normal, aged plant 943 s
+                           unsafe_min  severe_min  ...  res_wrong_min  acted
+condition          policy                          ...                      
+attack             none        13.685       4.184  ...          0.000    0.0
+                   plant       36.225      14.221  ...          0.000    1.0
+                   fixed       34.702      15.466  ...          0.000    1.0
+                   risk2       34.847      15.933  ...          0.000    1.0
+                   risk3       35.649      15.731  ...          4.411    1.0
+                   oracle      12.164       4.168  ...          0.000    1.0
+attack, aged plant none        12.517       3.594  ...          0.000    0.0
+                   plant       32.513       5.126  ...          0.000    1.0
+                   fixed       39.479       9.689  ...          0.000    1.0
+                   risk2       38.842      10.908  ...          0.000    1.0
+                   risk3       39.644       9.392  ...         24.497    1.0
+                   oracle      10.956       3.622  ...          0.000    1.0
+normal             none         0.000       0.000  ...          0.000    0.0
+                   plant        8.699       1.406  ...          0.000    0.0
+                   fixed        3.629       0.467  ...          0.000    0.0
+                   risk2        1.936       0.221  ...          0.000    0.0
+                   risk3        5.346       0.796  ...          3.898    0.0
+normal, aged plant none         0.000       0.000  ...          0.000    0.0
+                   plant       32.785       4.419  ...          0.000    0.0
+                   fixed       32.575       4.414  ...          0.000    0.0
+                   risk2       26.577       3.489  ...          0.000    0.0
+                   risk3       32.188       4.163  ...         26.901    0.0
+
+[22 rows x 5 columns]
+policy       fixed   none  oracle  plant  risk2  risk3
+kind                                                  
+command      10.13  11.08    0.31  16.88   8.64  10.42
+local        21.42  12.40   12.59  26.18  21.16  21.56
+measurement  42.01  17.93   20.81  42.45  42.61  42.71
+setpoint     61.46  13.32   14.34  56.51  62.99  63.92

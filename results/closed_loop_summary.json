@@ -1,0 +1,1084 @@
+{
+ "first": {
+  "attack": {
+   "fixed|latched|unbounded": {
+    "unsafe": 34.7025,
+    "diff": 21.01777777777778,
+    "lo": 17.85459722222222,
+    "hi": 24.26969444444444,
+    "better": 0.20333333333333334,
+    "worse": 0.7333333333333333,
+    "severe": 15.46611111111111,
+    "by_kind": {
+     "command": 10.129,
+     "local": 21.42,
+     "measurement": 42.01,
+     "setpoint": 61.46
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 13.68472222222222,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 4.184444444444444,
+    "by_kind": {
+     "command": 11.083,
+     "local": 12.396,
+     "measurement": 17.927,
+     "setpoint": 13.323
+    }
+   },
+   "oracle|latched|unbounded": {
+    "unsafe": 12.163611111111111,
+    "diff": -1.5211111111111109,
+    "lo": -2.5006527777777774,
+    "hi": -0.5996875000000007,
+    "better": 0.35333333333333333,
+    "worse": 0.5033333333333333,
+    "severe": 4.167777777777777,
+    "by_kind": {
+     "command": 0.312,
+     "local": 12.591,
+     "measurement": 20.813,
+     "setpoint": 14.339
+    }
+   },
+   "plant|latched|unbounded": {
+    "unsafe": 36.22472222222222,
+    "diff": 22.54,
+    "lo": 19.581402777777782,
+    "hi": 25.65281944444444,
+    "better": 0.17333333333333334,
+    "worse": 0.7833333333333333,
+    "severe": 14.220833333333333,
+    "by_kind": {
+     "command": 16.876,
+     "local": 26.177,
+     "measurement": 42.446,
+     "setpoint": 56.507
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 34.846944444444446,
+    "diff": 21.16222222222222,
+    "lo": 18.10026388888889,
+    "hi": 24.44983333333333,
+    "better": 0.19666666666666666,
+    "worse": 0.7366666666666667,
+    "severe": 15.93277777777778,
+    "by_kind": {
+     "command": 8.637,
+     "local": 21.155,
+     "measurement": 42.607,
+     "setpoint": 62.988
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 35.648888888888884,
+    "diff": 21.964166666666667,
+    "lo": 18.83320833333333,
+    "hi": 25.263708333333327,
+    "better": 0.18333333333333332,
+    "worse": 0.7566666666666667,
+    "severe": 15.731388888888887,
+    "by_kind": {
+     "command": 10.421,
+     "local": 21.562,
+     "measurement": 42.707,
+     "setpoint": 63.922
+    }
+   }
+  },
+  "attack, aged plant": {
+   "fixed|latched|unbounded": {
+    "unsafe": 39.47888888888889,
+    "diff": 26.961666666666666,
+    "lo": 23.799979166666667,
+    "hi": 30.05140277777778,
+    "better": 0.15333333333333332,
+    "worse": 0.8366666666666667,
+    "severe": 9.688611111111111,
+    "by_kind": {
+     "command": 26.838,
+     "local": 38.41,
+     "measurement": 44.273,
+     "setpoint": 47.627
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 12.51722222222222,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 3.594444444444445,
+    "by_kind": {
+     "command": 10.382,
+     "local": 12.11,
+     "measurement": 15.326,
+     "setpoint": 12.24
+    }
+   },
+   "oracle|latched|unbounded": {
+    "unsafe": 10.956111111111111,
+    "diff": -1.5611111111111111,
+    "lo": -2.481499999999999,
+    "hi": -0.7072222222222223,
+    "better": 0.37333333333333335,
+    "worse": 0.5066666666666667,
+    "severe": 3.6216666666666666,
+    "by_kind": {
+     "command": 0.967,
+     "local": 11.934,
+     "measurement": 17.103,
+     "setpoint": 13.993
+    }
+   },
+   "plant|latched|unbounded": {
+    "unsafe": 32.513333333333335,
+    "diff": 19.996111111111112,
+    "lo": 17.188291666666665,
+    "hi": 22.747562499999994,
+    "better": 0.22333333333333333,
+    "worse": 0.77,
+    "severe": 5.125555555555555,
+    "by_kind": {
+     "command": 26.803,
+     "local": 39.219,
+     "measurement": 31.688,
+     "setpoint": 33.914
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 38.841944444444444,
+    "diff": 26.324722222222224,
+    "lo": 23.242756944444444,
+    "hi": 29.408347222222222,
+    "better": 0.15333333333333332,
+    "worse": 0.8266666666666667,
+    "severe": 10.908055555555555,
+    "by_kind": {
+     "command": 24.528,
+     "local": 32.404,
+     "measurement": 40.18,
+     "setpoint": 55.402
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 39.643888888888895,
+    "diff": 27.126666666666665,
+    "lo": 24.02979861111111,
+    "hi": 30.208722222222224,
+    "better": 0.16,
+    "worse": 0.8266666666666667,
+    "severe": 9.391944444444444,
+    "by_kind": {
+     "command": 26.327,
+     "local": 37.695,
+     "measurement": 44.724,
+     "setpoint": 48.772
+    }
+   }
+  },
+  "normal": {
+   "fixed|latched|unbounded": {
+    "unsafe": 3.6294444444444443,
+    "diff": 3.6294444444444443,
+    "lo": 2.0254861111111113,
+    "hi": 5.482333333333331,
+    "better": 0.0,
+    "worse": 0.16666666666666666,
+    "severe": 0.4672222222222222,
+    "by_kind": {
+     "none": 3.629
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "by_kind": {
+     "none": 0.0
+    }
+   },
+   "plant|latched|unbounded": {
+    "unsafe": 8.699444444444444,
+    "diff": 8.699444444444444,
+    "lo": 5.941652777777778,
+    "hi": 11.907041666666661,
+    "better": 0.0,
+    "worse": 0.3,
+    "severe": 1.4055555555555557,
+    "by_kind": {
+     "none": 8.699
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 1.9361111111111113,
+    "diff": 1.9361111111111113,
+    "lo": 0.8549861111111111,
+    "hi": 3.2528194444444445,
+    "better": 0.0,
+    "worse": 0.08666666666666667,
+    "severe": 0.2211111111111111,
+    "by_kind": {
+     "none": 1.936
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 5.346111111111111,
+    "diff": 5.346111111111111,
+    "lo": 3.029986111111111,
+    "hi": 8.082499999999994,
+    "better": 0.0,
+    "worse": 0.16666666666666666,
+    "severe": 0.7955555555555556,
+    "by_kind": {
+     "none": 5.346
+    }
+   }
+  },
+  "normal, aged plant": {
+   "fixed|latched|unbounded": {
+    "unsafe": 32.575,
+    "diff": 32.575,
+    "lo": 28.625513888888893,
+    "hi": 36.64733333333333,
+    "better": 0.0,
+    "worse": 0.9466666666666667,
+    "severe": 4.413888888888889,
+    "by_kind": {
+     "none": 32.575
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "by_kind": {
+     "none": 0.0
+    }
+   },
+   "plant|latched|unbounded": {
+    "unsafe": 32.785,
+    "diff": 32.785,
+    "lo": 28.866875,
+    "hi": 36.81847222222222,
+    "better": 0.0,
+    "worse": 0.9466666666666667,
+    "severe": 4.4188888888888895,
+    "by_kind": {
+     "none": 32.785
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 26.576666666666668,
+    "diff": 26.576666666666668,
+    "lo": 22.79323611111111,
+    "hi": 30.533097222222214,
+    "better": 0.0,
+    "worse": 0.8533333333333334,
+    "severe": 3.489444444444444,
+    "by_kind": {
+     "none": 26.577
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 32.18833333333333,
+    "diff": 32.18833333333333,
+    "lo": 28.266333333333332,
+    "hi": 36.186680555555554,
+    "better": 0.0,
+    "worse": 0.9533333333333334,
+    "severe": 4.1627777777777775,
+    "by_kind": {
+     "none": 32.188
+    }
+   }
+  }
+ },
+ "second": {
+  "attack": {
+   "fixed|latched|bounded": {
+    "unsafe": 15.235,
+    "diff": 1.5329166666666665,
+    "lo": -0.12794791666666613,
+    "hi": 3.068364583333333,
+    "better": 0.32,
+    "worse": 0.595,
+    "severe": 4.815416666666667,
+    "by_kind": {
+     "command": 5.052,
+     "local": 14.598,
+     "measurement": 25.552,
+     "setpoint": 20.429
+    }
+   },
+   "fixed|latched|unbounded": {
+    "unsafe": 31.525416666666665,
+    "diff": 17.823333333333334,
+    "lo": 13.716489583333331,
+    "hi": 21.99695833333333,
+    "better": 0.305,
+    "worse": 0.655,
+    "severe": 13.339583333333332,
+    "by_kind": {
+     "command": 9.24,
+     "local": 20.598,
+     "measurement": 41.102,
+     "setpoint": 63.658
+    }
+   },
+   "fixed|trusted|bounded": {
+    "unsafe": 21.4625,
+    "diff": 7.760416666666666,
+    "lo": 5.139343749999999,
+    "hi": 10.466322916666666,
+    "better": 0.38,
+    "worse": 0.6,
+    "severe": 5.459583333333333,
+    "by_kind": {
+     "command": 14.404,
+     "local": 22.215,
+     "measurement": 27.811,
+     "setpoint": 24.789
+    }
+   },
+   "fixed|trusted|unbounded": {
+    "unsafe": 16.585,
+    "diff": 2.882916666666667,
+    "lo": 0.05356250000000041,
+    "hi": 5.838166666666663,
+    "better": 0.475,
+    "worse": 0.495,
+    "severe": 2.9245833333333335,
+    "by_kind": {
+     "command": 13.104,
+     "local": 23.274,
+     "measurement": 14.565,
+     "setpoint": 17.645
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 13.702083333333333,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 4.048333333333333,
+    "by_kind": {
+     "command": 11.223,
+     "local": 11.346,
+     "measurement": 19.654,
+     "setpoint": 13.594
+    }
+   },
+   "oracle|latched|unbounded": {
+    "unsafe": 11.408333333333333,
+    "diff": -2.29375,
+    "lo": -3.6580104166666665,
+    "hi": -1.1228958333333332,
+    "better": 0.42,
+    "worse": 0.44,
+    "severe": 3.8725,
+    "by_kind": {
+     "command": 1.515,
+     "local": 11.911,
+     "measurement": 21.409,
+     "setpoint": 15.498
+    }
+   },
+   "oracle|trusted|unbounded": {
+    "unsafe": 3.7541666666666664,
+    "diff": -9.947916666666668,
+    "lo": -11.830052083333333,
+    "hi": -8.156635416666665,
+    "better": 0.77,
+    "worse": 0.14,
+    "severe": 1.025,
+    "by_kind": {
+     "command": 1.929,
+     "local": 11.787,
+     "measurement": 1.946,
+     "setpoint": 1.08
+    }
+   },
+   "risk2|latched|bounded": {
+    "unsafe": 14.0125,
+    "diff": 0.31041666666666673,
+    "lo": -1.2954270833333328,
+    "hi": 1.759031249999996,
+    "better": 0.375,
+    "worse": 0.52,
+    "severe": 4.582083333333333,
+    "by_kind": {
+     "command": 3.693,
+     "local": 13.278,
+     "measurement": 25.169,
+     "setpoint": 18.683
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 31.09208333333333,
+    "diff": 17.39,
+    "lo": 13.179156249999998,
+    "hi": 21.45410416666666,
+    "better": 0.305,
+    "worse": 0.645,
+    "severe": 13.845,
+    "by_kind": {
+     "command": 8.475,
+     "local": 19.122,
+     "measurement": 41.394,
+     "setpoint": 63.911
+    }
+   },
+   "risk2|trusted|bounded": {
+    "unsafe": 19.07833333333333,
+    "diff": 5.37625,
+    "lo": 2.886625,
+    "hi": 7.9635624999999965,
+    "better": 0.44,
+    "worse": 0.53,
+    "severe": 4.902083333333334,
+    "by_kind": {
+     "command": 11.749,
+     "local": 20.059,
+     "measurement": 25.833,
+     "setpoint": 22.204
+    }
+   },
+   "risk2|trusted|unbounded": {
+    "unsafe": 13.813333333333333,
+    "diff": 0.11124999999999995,
+    "lo": -2.5425520833333333,
+    "hi": 2.918354166666666,
+    "better": 0.545,
+    "worse": 0.415,
+    "severe": 2.3437499999999996,
+    "by_kind": {
+     "command": 9.896,
+     "local": 21.091,
+     "measurement": 11.965,
+     "setpoint": 14.819
+    }
+   },
+   "risk3|latched|bounded": {
+    "unsafe": 14.935833333333333,
+    "diff": 1.23375,
+    "lo": -0.39863541666666624,
+    "hi": 2.746354166666665,
+    "better": 0.33,
+    "worse": 0.59,
+    "severe": 4.842916666666667,
+    "by_kind": {
+     "command": 4.575,
+     "local": 13.923,
+     "measurement": 26.606,
+     "setpoint": 19.417
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 32.74125,
+    "diff": 19.039166666666667,
+    "lo": 14.886489583333331,
+    "hi": 23.134874999999994,
+    "better": 0.28,
+    "worse": 0.685,
+    "severe": 14.26,
+    "by_kind": {
+     "command": 9.806,
+     "local": 22.411,
+     "measurement": 43.185,
+     "setpoint": 64.449
+    }
+   },
+   "risk3|trusted|bounded": {
+    "unsafe": 20.247083333333332,
+    "diff": 6.544999999999999,
+    "lo": 4.043552083333333,
+    "hi": 9.045479166666665,
+    "better": 0.4,
+    "worse": 0.585,
+    "severe": 5.067083333333333,
+    "by_kind": {
+     "command": 13.111,
+     "local": 21.628,
+     "measurement": 25.417,
+     "setpoint": 24.266
+    }
+   },
+   "risk3|trusted|unbounded": {
+    "unsafe": 15.73875,
+    "diff": 2.036666666666666,
+    "lo": -0.7395416666666674,
+    "hi": 4.887552083333332,
+    "better": 0.485,
+    "worse": 0.485,
+    "severe": 2.5554166666666664,
+    "by_kind": {
+     "command": 12.332,
+     "local": 22.224,
+     "measurement": 13.054,
+     "setpoint": 17.509
+    }
+   }
+  },
+  "attack, aged plant": {
+   "fixed|latched|bounded": {
+    "unsafe": 20.370833333333334,
+    "diff": 9.165833333333333,
+    "lo": 7.612041666666666,
+    "hi": 10.663895833333331,
+    "better": 0.135,
+    "worse": 0.855,
+    "severe": 5.65625,
+    "by_kind": {
+     "command": 15.182,
+     "local": 20.429,
+     "measurement": 22.56,
+     "setpoint": 22.406
+    }
+   },
+   "fixed|latched|unbounded": {
+    "unsafe": 42.2575,
+    "diff": 31.0525,
+    "lo": 27.053947916666665,
+    "hi": 35.192177083333334,
+    "better": 0.085,
+    "worse": 0.905,
+    "severe": 11.830416666666665,
+    "by_kind": {
+     "command": 32.703,
+     "local": 36.986,
+     "measurement": 41.22,
+     "setpoint": 55.075
+    }
+   },
+   "fixed|trusted|bounded": {
+    "unsafe": 33.040416666666665,
+    "diff": 21.83541666666667,
+    "lo": 19.0470625,
+    "hi": 24.57545833333333,
+    "better": 0.12,
+    "worse": 0.875,
+    "severe": 7.9075,
+    "by_kind": {
+     "command": 30.979,
+     "local": 36.483,
+     "measurement": 32.157,
+     "setpoint": 32.447
+    }
+   },
+   "fixed|trusted|unbounded": {
+    "unsafe": 31.909166666666664,
+    "diff": 20.704166666666666,
+    "lo": 17.276635416666668,
+    "hi": 24.147687499999996,
+    "better": 0.17,
+    "worse": 0.82,
+    "severe": 4.60875,
+    "by_kind": {
+     "command": 33.129,
+     "local": 37.134,
+     "measurement": 25.927,
+     "setpoint": 31.724
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 11.205,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 3.40375,
+    "by_kind": {
+     "command": 9.741,
+     "local": 12.037,
+     "measurement": 12.4,
+     "setpoint": 10.572
+    }
+   },
+   "oracle|latched|unbounded": {
+    "unsafe": 10.234166666666667,
+    "diff": -0.9708333333333334,
+    "lo": -2.1005208333333334,
+    "hi": 0.0054270833333330505,
+    "better": 0.325,
+    "worse": 0.5,
+    "severe": 3.725,
+    "by_kind": {
+     "command": 1.386,
+     "local": 12.061,
+     "measurement": 14.225,
+     "setpoint": 11.993
+    }
+   },
+   "oracle|trusted|unbounded": {
+    "unsafe": 3.94375,
+    "diff": -7.26125,
+    "lo": -8.78959375,
+    "hi": -5.890406250000002,
+    "better": 0.73,
+    "worse": 0.165,
+    "severe": 1.2633333333333332,
+    "by_kind": {
+     "command": 1.869,
+     "local": 11.861,
+     "measurement": 1.062,
+     "setpoint": 1.268
+    }
+   },
+   "risk2|latched|bounded": {
+    "unsafe": 18.07125,
+    "diff": 6.86625,
+    "lo": 5.331989583333333,
+    "hi": 8.358135416666663,
+    "better": 0.165,
+    "worse": 0.8,
+    "severe": 5.195833333333333,
+    "by_kind": {
+     "command": 11.214,
+     "local": 18.42,
+     "measurement": 21.902,
+     "setpoint": 19.705
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 38.97458333333333,
+    "diff": 27.76958333333333,
+    "lo": 23.80411458333333,
+    "hi": 31.886322916666668,
+    "better": 0.12,
+    "worse": 0.85,
+    "severe": 12.8975,
+    "by_kind": {
+     "command": 27.241,
+     "local": 31.624,
+     "measurement": 37.992,
+     "setpoint": 55.213
+    }
+   },
+   "risk2|trusted|bounded": {
+    "unsafe": 29.52625,
+    "diff": 18.32125,
+    "lo": 15.563968749999999,
+    "hi": 21.037604166666668,
+    "better": 0.17,
+    "worse": 0.82,
+    "severe": 7.2975,
+    "by_kind": {
+     "command": 26.513,
+     "local": 32.517,
+     "measurement": 29.67,
+     "setpoint": 29.155
+    }
+   },
+   "risk2|trusted|unbounded": {
+    "unsafe": 27.441666666666666,
+    "diff": 16.236666666666665,
+    "lo": 12.831135416666667,
+    "hi": 19.685458333333326,
+    "better": 0.23,
+    "worse": 0.755,
+    "severe": 4.465416666666666,
+    "by_kind": {
+     "command": 27.848,
+     "local": 33.138,
+     "measurement": 22.682,
+     "setpoint": 26.406
+    }
+   },
+   "risk3|latched|bounded": {
+    "unsafe": 19.452083333333334,
+    "diff": 8.247083333333332,
+    "lo": 6.80746875,
+    "hi": 9.671270833333331,
+    "better": 0.13,
+    "worse": 0.845,
+    "severe": 5.620416666666666,
+    "by_kind": {
+     "command": 14.481,
+     "local": 18.821,
+     "measurement": 22.328,
+     "setpoint": 21.308
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 42.87166666666666,
+    "diff": 31.66666666666667,
+    "lo": 27.616812499999998,
+    "hi": 35.76570833333332,
+    "better": 0.095,
+    "worse": 0.895,
+    "severe": 12.228333333333332,
+    "by_kind": {
+     "command": 32.379,
+     "local": 37.444,
+     "measurement": 42.12,
+     "setpoint": 56.297
+    }
+   },
+   "risk3|trusted|bounded": {
+    "unsafe": 33.22333333333333,
+    "diff": 22.01833333333333,
+    "lo": 19.262770833333335,
+    "hi": 24.741677083333336,
+    "better": 0.105,
+    "worse": 0.89,
+    "severe": 7.9225,
+    "by_kind": {
+     "command": 30.271,
+     "local": 36.849,
+     "measurement": 32.002,
+     "setpoint": 33.458
+    }
+   },
+   "risk3|trusted|unbounded": {
+    "unsafe": 31.47875,
+    "diff": 20.27375,
+    "lo": 16.820729166666666,
+    "hi": 23.754281250000002,
+    "better": 0.18,
+    "worse": 0.815,
+    "severe": 4.61,
+    "by_kind": {
+     "command": 32.934,
+     "local": 37.716,
+     "measurement": 25.45,
+     "setpoint": 30.282
+    }
+   }
+  },
+  "normal": {
+   "fixed|latched|bounded": {
+    "unsafe": 1.35,
+    "diff": 1.35,
+    "lo": 0.47664583333333327,
+    "hi": 2.3983749999999997,
+    "better": 0.0,
+    "worse": 0.11,
+    "severe": 0.25666666666666665,
+    "by_kind": {
+     "none": 1.35
+    }
+   },
+   "fixed|latched|unbounded": {
+    "unsafe": 2.4699999999999998,
+    "diff": 2.4699999999999998,
+    "lo": 1.0357916666666667,
+    "hi": 4.292562499999999,
+    "better": 0.0,
+    "worse": 0.14,
+    "severe": 0.2875,
+    "by_kind": {
+     "none": 2.47
+    }
+   },
+   "fixed|trusted|bounded": {
+    "unsafe": 10.34,
+    "diff": 10.34,
+    "lo": 7.460812499999999,
+    "hi": 13.453499999999995,
+    "better": 0.0,
+    "worse": 0.47,
+    "severe": 2.9149999999999996,
+    "by_kind": {
+     "none": 10.34
+    }
+   },
+   "fixed|trusted|unbounded": {
+    "unsafe": 11.901666666666666,
+    "diff": 11.901666666666666,
+    "lo": 8.767416666666668,
+    "hi": 15.158416666666668,
+    "better": 0.0,
+    "worse": 0.45,
+    "severe": 2.3958333333333335,
+    "by_kind": {
+     "none": 11.902
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "by_kind": {
+     "none": 0.0
+    }
+   },
+   "risk2|latched|bounded": {
+    "unsafe": 0.4841666666666666,
+    "diff": 0.4841666666666666,
+    "lo": 0.02083333333333333,
+    "hi": 1.0799999999999998,
+    "better": 0.0,
+    "worse": 0.04,
+    "severe": 0.05,
+    "by_kind": {
+     "none": 0.484
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 0.7016666666666665,
+    "diff": 0.7016666666666665,
+    "lo": 0.15833333333333333,
+    "hi": 1.4025208333333332,
+    "better": 0.0,
+    "worse": 0.06,
+    "severe": 0.05,
+    "by_kind": {
+     "none": 0.702
+    }
+   },
+   "risk2|trusted|bounded": {
+    "unsafe": 3.2400000000000007,
+    "diff": 3.2400000000000007,
+    "lo": 1.3740416666666668,
+    "hi": 5.596666666666667,
+    "better": 0.0,
+    "worse": 0.14,
+    "severe": 1.1283333333333334,
+    "by_kind": {
+     "none": 3.24
+    }
+   },
+   "risk2|trusted|unbounded": {
+    "unsafe": 4.1866666666666665,
+    "diff": 4.1866666666666665,
+    "lo": 1.9474791666666667,
+    "hi": 6.8326249999999975,
+    "better": 0.0,
+    "worse": 0.14,
+    "severe": 0.9308333333333334,
+    "by_kind": {
+     "none": 4.187
+    }
+   },
+   "risk3|latched|bounded": {
+    "unsafe": 1.11,
+    "diff": 1.11,
+    "lo": 0.3783333333333333,
+    "hi": 2.0041666666666664,
+    "better": 0.0,
+    "worse": 0.1,
+    "severe": 0.17833333333333332,
+    "by_kind": {
+     "none": 1.11
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 2.7175,
+    "diff": 2.7175,
+    "lo": 1.1357916666666665,
+    "hi": 4.738437499999998,
+    "better": 0.0,
+    "worse": 0.14,
+    "severe": 0.3225,
+    "by_kind": {
+     "none": 2.718
+    }
+   },
+   "risk3|trusted|bounded": {
+    "unsafe": 7.63,
+    "diff": 7.63,
+    "lo": 5.011604166666666,
+    "hi": 10.621791666666667,
+    "better": 0.0,
+    "worse": 0.37,
+    "severe": 2.2708333333333335,
+    "by_kind": {
+     "none": 7.63
+    }
+   },
+   "risk3|trusted|unbounded": {
+    "unsafe": 8.658333333333333,
+    "diff": 8.658333333333333,
+    "lo": 5.857416666666666,
+    "hi": 11.742749999999996,
+    "better": 0.0,
+    "worse": 0.37,
+    "severe": 1.5916666666666666,
+    "by_kind": {
+     "none": 8.658
+    }
+   }
+  },
+  "normal, aged plant": {
+   "fixed|latched|bounded": {
+    "unsafe": 10.929166666666665,
+    "diff": 10.929166666666665,
+    "lo": 9.318291666666667,
+    "hi": 12.601729166666663,
+    "better": 0.0,
+    "worse": 0.92,
+    "severe": 2.766666666666666,
+    "by_kind": {
+     "none": 10.929
+    }
+   },
+   "fixed|latched|unbounded": {
+    "unsafe": 31.52583333333333,
+    "diff": 31.52583333333333,
+    "lo": 27.206604166666672,
+    "hi": 35.98749999999999,
+    "better": 0.0,
+    "worse": 0.91,
+    "severe": 4.901666666666667,
+    "by_kind": {
+     "none": 31.526
+    }
+   },
+   "fixed|trusted|bounded": {
+    "unsafe": 29.49333333333333,
+    "diff": 29.49333333333333,
+    "lo": 25.88654166666666,
+    "hi": 33.176958333333324,
+    "better": 0.0,
+    "worse": 0.97,
+    "severe": 8.279166666666667,
+    "by_kind": {
+     "none": 29.493
+    }
+   },
+   "fixed|trusted|unbounded": {
+    "unsafe": 33.94416666666667,
+    "diff": 33.94416666666667,
+    "lo": 29.57539583333333,
+    "hi": 38.42754166666667,
+    "better": 0.0,
+    "worse": 0.94,
+    "severe": 4.8549999999999995,
+    "by_kind": {
+     "none": 33.944
+    }
+   },
+   "none|latched|unbounded": {
+    "unsafe": 0.0,
+    "diff": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "better": 0.0,
+    "worse": 0.0,
+    "severe": 0.0,
+    "by_kind": {
+     "none": 0.0
+    }
+   },
+   "risk2|latched|bounded": {
+    "unsafe": 9.449166666666663,
+    "diff": 9.449166666666663,
+    "lo": 7.735687500000001,
+    "hi": 11.209999999999997,
+    "better": 0.0,
+    "worse": 0.77,
+    "severe": 2.426666666666667,
+    "by_kind": {
+     "none": 9.449
+    }
+   },
+   "risk2|latched|unbounded": {
+    "unsafe": 24.794999999999995,
+    "diff": 24.794999999999995,
+    "lo": 20.664020833333336,
+    "hi": 29.26670833333333,
+    "better": 0.0,
+    "worse": 0.79,
+    "severe": 4.0425,
+    "by_kind": {
+     "none": 24.795
+    }
+   },
+   "risk2|trusted|bounded": {
+    "unsafe": 26.349166666666665,
+    "diff": 26.349166666666665,
+    "lo": 22.52416666666667,
+    "hi": 30.542291666666664,
+    "better": 0.0,
+    "worse": 0.86,
+    "severe": 7.329166666666665,
+    "by_kind": {
+     "none": 26.349
+    }
+   },
+   "risk2|trusted|unbounded": {
+    "unsafe": 28.893333333333334,
+    "diff": 28.893333333333334,
+    "lo": 24.517854166666666,
+    "hi": 33.62454166666666,
+    "better": 0.0,
+    "worse": 0.83,
+    "severe": 4.3425,
+    "by_kind": {
+     "none": 28.893
+    }
+   },
+   "risk3|latched|bounded": {
+    "unsafe": 9.7725,
+    "diff": 9.7725,
+    "lo": 8.232479166666666,
+    "hi": 11.392499999999998,
+    "better": 0.0,
+    "worse": 0.89,
+    "severe": 2.1716666666666664,
+    "by_kind": {
+     "none": 9.772
+    }
+   },
+   "risk3|latched|unbounded": {
+    "unsafe": 32.7025,
+    "diff": 32.7025,
+    "lo": 28.1383125,
+    "hi": 37.388333333333335,
+    "better": 0.0,
+    "worse": 0.93,
+    "severe": 4.706666666666667,
+    "by_kind": {
+     "none": 32.702
+    }
+   },
+   "risk3|trusted|bounded": {
+    "unsafe": 29.325833333333325,
+    "diff": 29.325833333333325,
+    "lo": 25.595833333333335,
+    "hi": 33.1568125,
+    "better": 0.0,
+    "worse": 0.96,
+    "severe": 8.2675,
+    "by_kind": {
+     "none": 29.326
+    }
+   },
+   "risk3|trusted|unbounded": {
+    "unsafe": 33.947500000000005,
+    "diff": 33.947500000000005,
+    "lo": 29.54660416666667,
+    "hi": 38.49766666666667,
+    "better": 0.0,
+    "worse": 0.93,
+    "severe": 4.8133333333333335,
+    "by_kind": {
+     "none": 33.948
+    }
+   }
+  }
+ }
+}

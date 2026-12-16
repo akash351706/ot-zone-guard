@@ -11,6 +11,15 @@ Scores each process zone of the HAI testbed with virtual sensors and replays seg
 | Risk-aware, two actions | 1,109 | 1,472 |
 | Risk-aware, three actions | 962 | 1,601 |
 
+The replay result above does **not** carry over when isolation acts on a simulated plant:
+
+| Unsafe minutes per attack run | Plant as calibrated |
+|---|---|
+| No action | 13.7 |
+| Three actions, last value latched | 32.7 |
+| Two actions, trusted fallback | 13.8 |
+| Perfect detection, trusted fallback | 3.8 |
+
 ## Reproduce
 
 ```bash
@@ -21,6 +30,10 @@ for v in hai-21.03 hai-20.07; do
   python src/policy.py results/scores_$v.npz results/$v
 done
 python src/drift.py results
+python src/cost_tables.py results
+cd src && PYTHONPATH=. python closed_loop.py ../results 300        # about 20 minutes
+for w in attack normal; do PYTHONPATH=. python closed_loop2.py ../results $w; done && cd ..
+python src/closed_loop_summary.py results
 python src/figures.py
 ```
 
@@ -28,13 +41,14 @@ The figures can be redrawn from the included result files without the data.
 
 ## Files
 
-- `src/detect.py` zone models and baselines; `src/policy.py` evidence, actions, replay; `src/drift.py` calibration drift
+- `src/detect.py` zone models and baselines; `src/policy.py` evidence, actions, replay; `src/drift.py` calibration drift; `src/cost_tables.py` random cost tables
+- `src/plant.py` simulated plant; `src/closed_loop.py`, `src/closed_loop2.py` closed-loop experiments. `plant.py` gained the trusted-fallback option after the first experiment; behaviour without it is unchanged
 - `results/frozen_before_hai-20.07.sha256`: hashes of both scripts recorded before the confirmation run
 - `results/` every number in the paper; `figures/` the paper figures; `scripts/fetch_data.sh` public data at fixed commits
 
 ## Limits
 
-Offline replay only: isolating a zone does not change the recorded process. Costs and consequences are assumptions.
+The replay assumes that isolation does not change the process. The simulated plant was written for this study and is not validated against a real one. Costs and consequences are assumptions.
 
 ## Data and licence
 

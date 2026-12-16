@@ -16,15 +16,23 @@ def scenario(n, T, rng, attack=True, drift=0.):
     s = dict(D=D, start=np.full(n, T + 1), end=np.full(n, T + 1), zone=np.zeros(n, int), kind=np.zeros(n, int), size=np.zeros(n), sign=np.ones(n), eff=1 - drift * rng.uniform(.5, 1, n), bias=drift * rng.normal(0, .15, (n, 3)), seed=int(rng.integers(1 << 31)))
     if attack: s['start'] = rng.integers(2400, T - 2400, n); s['end'] = s['start'] + rng.integers(300, 1500, n); s['zone'] = rng.integers(0, 3, n); s['kind'] = rng.choice(4, n, p=[.3, .25, .25, .2]); s['size'] = rng.uniform(.5, 1.5, n); s['sign'] = rng.choice([-1., 1.], n)
     return s
-def simulate(s, policy=None, every=5, record=True):
+def simulate(s, policy=None, every=5, record=True, trusted=False):
     """policy(k, X) -> action array (n, 3) with 0 allow, 1 restrict, 2 isolate; called every `every` seconds on the tag values that the monitor sees"""
     D = s['D']; n, T = D.shape; r = np.random.default_rng(s['seed']); P = .7 + .3 * D[:, 0]; Lb = np.full(n, .5); N = np.ones(n); Lt = np.full(n, .5); F = D[:, 0].copy(); W = F.copy(); V = D[:, 0] / P; M = W.copy(); Te = P.copy(); iP, iL, iN, iT = (np.zeros(n) for _ in range(4))
     A = np.zeros((n, 3), int); held = np.zeros((n, 3)); sp = np.stack([P, np.ones(n), np.full(n, .5)], 1); ff = np.stack([F, D[:, 0], W], 1); last_sp, last_ff = sp.copy(), ff.copy(); X = np.zeros((n, T // every, len(COLS)), np.float32) if record else None; dev = np.zeros((n, T // every, 4), np.float32); act = np.zeros((n, T // every, 3), np.int8); trip = np.zeros(n, bool); mag = np.array([[.10, .05, .25], [.22, .20, .40], [.12, .12, .30], [.09, .045, .25]])
+    hist_sp, hist_ff = np.zeros((60, n, 3)), np.zeros((60, n, 3)); prev = np.zeros((n, 3), int)
     for k in range(T):
         d = D[:, k]; on = (k >= s['start']) & (k < s['end']); z = s['zone']; q = s['sign'] * s['size'] * mag[s['kind'], z]; kind = s['kind']
         Pt = .7 + .3 * d; true_sp = np.stack([Pt, np.ones(n), np.full(n, .5)], 1); Q = V * P; true_ff = np.stack([Q, d, W], 1)
         rem_sp, rem_ff = true_sp.copy(), true_ff.copy(); i = np.where(on & (kind == 0))[0]; rem_sp[i, z[i]] += q[i]; i = np.where(on & (kind == 2))[0]; rem_ff[i, z[i]] += 2 * q[i]
         open_sp, open_ff = A == 0, A <= 1; last_sp = np.where(open_sp, rem_sp, last_sp); last_ff = np.where(open_ff, rem_ff, last_ff)
+        if trusted:  # local fallback: mean of what the conduit delivered 10 to 20 minutes before the action began, not the last value received
+            if k % 20 == 0: hist_sp[(k // 20) % 60], hist_ff[(k // 20) % 60] = rem_sp, rem_ff
+            b = [(k // 20 - j) % 60 for j in range(30, 60)]
+            if k >= 1200:
+                new = (A >= 1) & (prev == 0); last_sp = np.where(new, hist_sp[b].mean(0), last_sp) if new.any() else last_sp
+                new = (A == 2) & (prev < 2); last_ff = np.where(new, hist_ff[b].mean(0), last_ff) if new.any() else last_ff
+            prev = A.copy()
         cmd = np.zeros((n, 3)); i = np.where(on & (kind == 1) & (A[np.arange(n), z] == 0))[0]; cmd[i, z[i]] = q[i]
         sens = np.stack([P, N, Lt], 1) + r.normal(0, 1, (n, 3)) * [.003, .001, .004] + s['bias'] * [.02, .004, .03]; i = np.where(on & (kind == 3))[0]; sens[i, z[i]] += q[i]; Lm = Lb + r.normal(0, .004, n)
         e = last_sp[:, 0] - sens[:, 0]; iP = np.clip(iP + e / 400, -.3, .3); Fd = np.clip(last_ff[:, 0] + 1.6 * e + iP + cmd[:, 0], 0, 1.3); e = .5 - Lm; iL = np.clip(iL + e / 900, -.3, .3); Wd = np.clip(last_ff[:, 0] + 1.2 * e + iL, 0, 1.3)

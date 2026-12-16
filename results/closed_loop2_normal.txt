@@ -1,0 +1,27 @@
+trained 20 models 11 s
+normal none latched unbounded 0.0 14 s
+normal fixed latched unbounded 2.47 38 s
+normal fixed latched bounded 1.35 62 s
+normal fixed trusted unbounded 11.9 87 s
+normal fixed trusted bounded 10.34 110 s
+normal risk2 latched unbounded 0.7 134 s
+normal risk2 latched bounded 0.48 159 s
+normal risk2 trusted unbounded 4.19 183 s
+normal risk2 trusted bounded 3.24 207 s
+normal risk3 latched unbounded 2.72 233 s
+normal risk3 latched bounded 1.11 258 s
+normal risk3 trusted unbounded 8.66 282 s
+normal risk3 trusted bounded 7.63 308 s
+normal, aged plant none latched unbounded 0.0 310 s
+normal, aged plant fixed latched unbounded 31.53 334 s
+normal, aged plant fixed latched bounded 10.93 357 s
+normal, aged plant fixed trusted unbounded 33.94 381 s
+normal, aged plant fixed trusted bounded 29.49 405 s
+normal, aged plant risk2 latched unbounded 24.79 429 s
+normal, aged plant risk2 latched bounded 9.45 453 s
+normal, aged plant risk2 trusted unbounded 28.89 478 s
+normal, aged plant risk2 trusted bounded 26.35 502 s
+normal, aged plant risk3 latched unbounded 32.7 526 s
+normal, aged plant risk3 latched bounded 9.77 551 s
+normal, aged plant risk3 trusted unbounded 33.95 575 s
+normal, aged plant risk3 trusted bounded 29.33 600 s

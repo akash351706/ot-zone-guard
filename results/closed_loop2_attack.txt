@@ -1,0 +1,31 @@
+trained 20 models 11 s
+attack none latched unbounded 13.7 15 s
+attack fixed latched unbounded 31.53 60 s
+attack fixed latched bounded 15.24 103 s
+attack fixed trusted unbounded 16.58 148 s
+attack fixed trusted bounded 21.46 191 s
+attack risk2 latched unbounded 31.09 236 s
+attack risk2 latched bounded 14.01 282 s
+attack risk2 trusted unbounded 13.81 326 s
+attack risk2 trusted bounded 19.08 371 s
+attack risk3 latched unbounded 32.74 415 s
+attack risk3 latched bounded 14.94 458 s
+attack risk3 trusted unbounded 15.74 502 s
+attack risk3 trusted bounded 20.25 546 s
+attack oracle latched unbounded 11.41 589 s
+attack oracle trusted unbounded 3.75 633 s
+attack, aged plant none latched unbounded 11.2 636 s
+attack, aged plant fixed latched unbounded 42.26 679 s
+attack, aged plant fixed latched bounded 20.37 722 s
+attack, aged plant fixed trusted unbounded 31.91 765 s
+attack, aged plant fixed trusted bounded 33.04 807 s
+attack, aged plant risk2 latched unbounded 38.97 850 s
+attack, aged plant risk2 latched bounded 18.07 892 s
+attack, aged plant risk2 trusted unbounded 27.44 935 s
+attack, aged plant risk2 trusted bounded 29.53 978 s
+attack, aged plant risk3 latched unbounded 42.87 1021 s
+attack, aged plant risk3 latched bounded 19.45 1065 s
+attack, aged plant risk3 trusted unbounded 31.48 1109 s
+attack, aged plant risk3 trusted bounded 33.22 1151 s
+attack, aged plant oracle latched unbounded 10.23 1194 s
+attack, aged plant oracle trusted unbounded 3.94 1236 s

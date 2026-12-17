@@ -54,3 +54,11 @@ for _k, _c, _m, _l, _d in (('no action', '#6B6B6B', 's', 'no action', .22), ('zo
 _a[1].set_yticks(_y, ['Set point,\nstep', 'Set point,\nslow ramp', 'Command', 'Measurement', 'Sensor inside\nthe zone']); _a[1].set_xlim(0, 18); _a[1].set_ylim(-.6, 4.6); _a[1].set_xlabel('Unsafe minutes per attack run'); _a[1].legend(frameon=False, fontsize=7.5, loc='lower left', bbox_to_anchor=(-.1, 1.0), ncol=1)
 for _x, _t in zip(_a, 'ab'): _x.text(-.02, 1.03 if _t == 'a' else 1.28, _t, transform=_x.transAxes, fontweight='bold', fontsize=10, ha='right')
 _f.savefig(_r + '/figures/fig5_selective.png'); _p.close(_f)
+# ---- Tennessee Eastman process
+_A, _C = (_j.load(open(_r + f'/results/{q}')) for q in ('tep_summary.json', 'tep2_summary.json')); _K = [('zone latched', 'Zone isolation, last value'), ('zone trusted', 'Zone isolation, trusted value'), ('no action', 'No action'), ('selective', 'Single signal, replaced'), ('limit', 'Single signals, limited')]
+_f, _a = _p.subplots(1, 3, figsize=(7.2, 2.5), sharey=True, gridspec_kw=dict(wspace=.1))
+for _x, (_k1, _k2, _t) in zip(_a, (('attack', 'attack|all', 'Attack'), ('fault_normal', 'fault_normal|all', 'Process fault, no attack'), ('normal', 'normal|all', 'Undisturbed, no attack'))):
+    for _i, (_k, _l) in enumerate(_K):
+        _c = '#1F4E9E' if _i > 2 else '#C8641B' if _i < 2 else '#6B6B6B'; _u, _v = 100 * _A[_k1][_k]['share'], 100 * _C[_k2][_k]['share']; _x.plot([_u, _v], [_i, _i], color=_c, lw=1, alpha=.45); _x.plot(_u, _i, 'o', mfc='white', mec=_c, mew=1.4, ms=6.5, clip_on=False, label='trained on undisturbed operation' if _i == 2 else None); _x.plot(_v, _i, 'o', color=_c, ms=6.5, clip_on=False, label='trained with disturbances' if _i == 2 else None)
+    _x.set_xlim(0, 50); _x.set_xlabel('Runs ending in shutdown (%)'); _x.set_title(_t, loc='left', fontsize=8.5, pad=4)
+_a[0].set_yticks(range(5), [l for _, l in _K]); _a[0].set_ylim(-.5, 4.5); _a[0].legend(frameon=False, ncol=2, loc='lower left', bbox_to_anchor=(0, 1.12)); _f.savefig(_r + '/figures/fig6_tep.png'); _p.close(_f)

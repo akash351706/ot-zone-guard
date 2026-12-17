@@ -29,6 +29,17 @@ Replacing only the inconsistent signal, with the conduit left open, does help (t
 | Selective gateway | 2.8 | 5.3 | 2.9 |
 | Perfect detection | 2.4 | 3.3 | 2.5 |
 
+On the Tennessee Eastman process, a plant model by other authors, with the same evidence for every policy (runs that end in a shutdown):
+
+| Policy | Attack, 400 runs | Fault without attack, 200 runs | Attack, 200 runs (trained with disturbances) | Fault without attack, 200 runs (trained with disturbances) |
+|---|---|---|---|---|
+| No action | 172 | 6 | 76 | 4 |
+| Zone isolation, trusted value | 110 | 62 | 34 | 58 |
+| Single signal, replaced | 32 | 58 | 11 | 44 |
+| Single signals, limited | 73 | 47 | 28 | 8 |
+
+**Hazard:** replacing signals can shut down a healthy plant during an ordinary process fault. Limiting is the safer form, and only for disturbances of a kind seen in training (48 of 200 otherwise). This is research code on simulated plants; do not connect it to real equipment.
+
 ## Reproduce
 
 ```bash
@@ -46,6 +57,11 @@ python src/closed_loop_summary.py results
 cd src && export OMP_NUM_THREADS=1 && for w in base aged altered evade; do python closed_loop3.py ../results $w; done && cd ..   # about 2 hours
 python src/closed_loop3_summary.py results
 python src/setpoints_hai.py data/hai results
+# Tennessee Eastman process (needs gcc; about 2.5 hours on 2 cores)
+bash scripts/build_tep.sh data/tennessee-eastman-challenge && cd src && export OMP_NUM_THREADS=1
+for w in attack normal fault_attack fault_normal; do python tep_confirm.py ../results $w; python tep_confirm2.py ../results $w all; done
+python tep_confirm2.py ../results attack held; python tep_confirm2.py ../results fault_normal held
+python tep_summary.py ../results; python tep_summary2.py ../results; python plant2_limit.py ../results; cd ..
 python src/figures.py
 ```
 
@@ -56,6 +72,7 @@ The figures can be redrawn from the included result files without the data.
 - `src/detect.py` zone models and baselines; `src/policy.py` evidence, actions, replay; `src/drift.py` calibration drift; `src/cost_tables.py` random cost tables
 - `src/plant.py` simulated plant; `src/closed_loop.py`, `src/closed_loop2.py` closed-loop experiments. `plant.py` gained the trusted-fallback option after the first experiment; behaviour without it is unchanged
 - `src/plant2.py` plant with operator changes and altered constants; `src/gateway.py` signal-selective gateway; `src/closed_loop3.py` its confirmation; `src/setpoints_hai.py` set-point estimation on real data
+- `src/tep/wrap.c`, `src/tep/tep.py` closed-loop Tennessee Eastman process with conduits; `src/tep_study.py` policies; `src/tep_confirm.py`, `src/tep_confirm2.py` the two confirmations; `results/tep_frozen.sha256`, `results/tep2_frozen.sha256` hashes (the second lists `tep_study.py` after one more variant was added)
 - `results/frozen_before_hai-20.07.sha256`: hashes of both scripts recorded before the confirmation run
 - `results/` every number in the paper; `figures/` the paper figures; `scripts/fetch_data.sh` public data at fixed commits
 
@@ -66,3 +83,5 @@ The gateway does not stop falsified sensors inside a zone. Some real set points 
 ## Data and licence
 
 The data belong to their original projects and are not redistributed here. The code is under the MIT licence. Generative AI (Claude, Anthropic) was used to write the code.
+
+The process model is compiled from camaramm/tennessee-eastman-challenge (MIT) and is not redistributed. The control scheme in `wrap.c` is written after `temain_mod.f`, Copyright (c) 1998-2002 The Board of Trustees of the University of Illinois (open licence; see jkitchin/tennessee-eastman-profBraatz).

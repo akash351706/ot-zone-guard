@@ -1,0 +1,1001 @@
+condition,run,policy,kind,fault,unsafe_h,shutdown,changed_h,product
+attack,0,no action,command,0,24.283333333333335,True,0.0,7.389274204655255
+attack,1,no action,local sensor,0,23.866666666666667,True,0.0,7.7807890374321955
+attack,2,no action,setpoint step,0,0.0,False,0.0,22.94944844281667
+attack,3,no action,setpoint step,0,0.0,False,0.0,22.950112828090933
+attack,4,no action,command,0,0.0,False,0.0,22.923781261316062
+attack,5,no action,command,0,21.533333333333335,True,0.0,9.436868621615814
+attack,6,no action,setpoint step,0,26.35,True,0.0,6.293608487093005
+attack,7,no action,setpoint step,0,0.0,False,0.0,22.963245756757285
+attack,8,no action,command,0,23.083333333333332,True,0.0,8.34572549056756
+attack,9,no action,setpoint ramp,0,1.9833333333333334,False,0.0,22.958247669753373
+attack,10,no action,setpoint step,0,25.033333333333335,True,0.0,7.162766261251446
+attack,11,no action,command,0,23.816666666666666,True,0.0,7.960433997070139
+attack,12,no action,setpoint ramp,0,0.0,False,0.0,22.937875081512765
+attack,13,no action,command,0,0.0,False,0.0,22.95468284074412
+attack,14,no action,setpoint ramp,0,0.0,False,0.0,22.937973665312132
+attack,15,no action,setpoint step,0,21.7,True,0.0,9.189352298177422
+attack,16,no action,local sensor,0,24.066666666666666,True,0.0,7.692351023291022
+attack,17,no action,setpoint ramp,0,0.0,False,0.0,22.940580889369723
+attack,18,no action,setpoint step,0,19.983333333333334,True,0.0,11.04603592792763
+attack,19,no action,command,0,19.4,True,0.0,10.74890787048845
+attack,20,no action,setpoint step,0,27.2,True,0.0,5.700727940213768
+attack,21,no action,setpoint ramp,0,0.0,False,0.0,22.93374372545195
+attack,22,no action,command,0,26.183333333333334,True,0.0,6.436618508570619
+attack,23,no action,command,0,18.8,True,0.0,10.930474068766689
+attack,24,no action,setpoint step,0,18.883333333333333,True,0.0,11.17636481337737
+attack,25,no action,setpoint ramp,0,0.0,False,0.0,22.955883911275254
+attack,26,no action,local sensor,0,0.5833333333333334,False,0.0,22.942871466755864
+attack,27,no action,local sensor,0,21.15,True,0.0,9.936134318015533
+attack,28,no action,command,0,0.0,False,0.0,22.92615917768988
+attack,29,no action,setpoint ramp,0,20.6,True,0.0,10.056147088212105
+attack,30,no action,setpoint ramp,0,20.183333333333334,True,0.0,10.442413400748459
+attack,31,no action,setpoint step,0,0.0,False,0.0,22.940729740239245
+attack,32,no action,local sensor,0,24.05,True,0.0,7.6991470034597835
+attack,33,no action,setpoint step,0,0.8333333333333334,False,0.0,22.946568408460397
+attack,34,no action,setpoint ramp,0,0.0,False,0.0,22.92632621494501
+attack,35,no action,setpoint step,0,16.333333333333332,True,0.0,12.829900114440033
+attack,36,no action,setpoint step,0,22.7,True,0.0,9.108792652029422
+attack,37,no action,setpoint step,0,0.03333333333333333,False,0.0,22.984688066483876
+attack,38,no action,setpoint ramp,0,0.0,False,0.0,22.948854881792645
+attack,39,no action,command,0,23.016666666666666,True,0.0,8.536641113840895
+attack,40,no action,command,0,0.0,False,0.0,22.93841342829972
+attack,41,no action,command,0,26.7,True,0.0,6.0787286637532105
+attack,42,no action,setpoint step,0,0.0,False,0.0,23.017753222315598
+attack,43,no action,setpoint ramp,0,0.0,False,0.0,22.94817169426154
+attack,44,no action,setpoint step,0,0.0,False,0.0,22.944136966687257
+attack,45,no action,setpoint step,0,0.0,False,0.0,22.95830077813528
+attack,46,no action,setpoint step,0,0.08333333333333333,False,0.0,22.947649738405786
+attack,47,no action,setpoint ramp,0,18.3,True,0.0,11.47774160858732
+attack,48,no action,command,0,0.0,False,0.0,22.96352668040354
+attack,49,no action,command,0,19.45,True,0.0,10.776089313967862
+attack,50,no action,setpoint step,0,0.0,False,0.0,22.941737173489344
+attack,51,no action,command,0,22.383333333333333,True,0.0,8.854496795595477
+attack,52,no action,setpoint step,0,0.0,False,0.0,22.92086965397723
+attack,53,no action,setpoint ramp,0,0.0,False,0.0,22.943296306415686
+attack,54,no action,setpoint ramp,0,19.766666666666666,True,0.0,11.627006310294957
+attack,55,no action,setpoint ramp,0,0.0,False,0.0,22.947442706011756
+attack,56,no action,setpoint ramp,0,0.0,False,0.0,22.934818402734862
+attack,57,no action,setpoint ramp,0,0.0,False,0.0,22.94596810698057
+attack,58,no action,setpoint step,0,0.0,False,0.0,22.964014533766942
+attack,59,no action,setpoint ramp,0,0.0,False,0.0,22.965727538679147
+attack,60,no action,setpoint step,0,0.0,False,0.0,22.955117125504213
+attack,61,no action,setpoint step,0,0.0,False,0.0,22.943107081412727
+attack,62,no action,setpoint ramp,0,13.516666666666667,True,0.0,17.06447477389283
+attack,63,no action,command,0,0.0,False,0.0,22.936829481925756
+attack,64,no action,command,0,20.733333333333334,True,0.0,9.931479948387135
+attack,65,no action,setpoint ramp,0,24.233333333333334,True,0.0,8.455076991394105
+attack,66,no action,setpoint step,0,21.433333333333334,True,0.0,9.393870027961466
+attack,67,no action,setpoint ramp,0,0.0,False,0.0,22.973072887003298
+attack,68,no action,command,0,20.9,True,0.0,9.69657487526107
+attack,69,no action,local sensor,0,25.866666666666667,True,0.0,6.861971967496306
+attack,70,no action,setpoint step,0,0.0,False,0.0,22.97216737000063
+attack,71,no action,setpoint step,0,0.0,False,0.0,22.9604788926733
+attack,72,no action,command,0,21.65,True,0.0,9.342313878881349
+attack,73,no action,setpoint ramp,0,0.0,False,0.0,22.955171774988212
+attack,74,no action,command,0,0.0,False,0.0,22.979881001134277
+attack,75,no action,command,0,0.0,False,0.0,22.97254852949361
+attack,76,no action,command,0,0.0,False,0.0,22.954529194112098
+attack,77,no action,setpoint ramp,0,0.0,False,0.0,22.95874949906618
+attack,78,no action,setpoint ramp,0,0.0,False,0.0,22.927254166184422
+attack,79,no action,command,0,0.0,False,0.0,22.953809103567103
+attack,80,no action,local sensor,0,18.85,True,0.0,11.767506530596181
+attack,81,no action,setpoint ramp,0,0.0,False,0.0,22.923948619256176
+attack,82,no action,setpoint step,0,0.0,False,0.0,22.95355980803905
+attack,83,no action,command,0,17.166666666666668,True,0.0,12.156963589428967
+attack,84,no action,setpoint ramp,0,0.0,False,0.0,22.928035705130608
+attack,85,no action,setpoint step,0,0.0,False,0.0,22.931365504953213
+attack,86,no action,setpoint ramp,0,22.7,True,0.0,8.679227060150732
+attack,87,no action,setpoint step,0,1.8833333333333333,False,0.0,23.045312907731486
+attack,88,no action,local sensor,0,25.0,True,0.0,7.730956219304343
+attack,89,no action,setpoint ramp,0,0.0,False,0.0,22.955609977696014
+attack,90,no action,setpoint step,0,0.0,False,0.0,22.947182880407315
+attack,91,no action,command,0,0.7833333333333333,False,0.0,22.933802327468673
+attack,92,no action,command,0,0.0,False,0.0,22.945160381282903
+attack,93,no action,setpoint ramp,0,0.0,False,0.0,22.93929972257401
+attack,94,no action,command,0,25.383333333333333,True,0.0,6.838325369051306
+attack,95,no action,command,0,14.916666666666666,True,0.0,13.854170449594077
+attack,96,no action,setpoint step,0,0.0,False,0.0,22.902195218689887
+attack,97,no action,setpoint step,0,0.0,False,0.0,22.92667825319665
+attack,98,no action,command,0,0.0,False,0.0,22.922850776736432
+attack,99,no action,command,0,21.416666666666668,True,0.0,9.383912786620249
+attack,0,selective,command,0,0.0,False,2.65,22.958620301046825
+attack,1,selective,local sensor,0,2.5833333333333335,False,23.2,22.893609890202956
+attack,2,selective,setpoint step,0,0.0,False,0.11666666666666667,22.949440490326168
+attack,3,selective,setpoint step,0,0.0,False,14.333333333333334,22.926000443805876
+attack,4,selective,command,0,0.0,False,7.75,22.923775200507627
+attack,5,selective,command,0,0.0,False,2.15,22.957547863990733
+attack,6,selective,setpoint step,0,0.0,False,5.05,22.934126461344007
+attack,7,selective,setpoint step,0,0.0,False,8.233333333333333,22.963379899649276
+attack,8,selective,command,0,0.0,False,5.033333333333333,22.939414440981324
+attack,9,selective,setpoint ramp,0,0.0,False,13.466666666666667,22.959106949189007
+attack,10,selective,setpoint step,0,0.0,False,13.366666666666667,22.964772272395756
+attack,11,selective,command,0,0.0,False,8.133333333333333,22.947311109410947
+attack,12,selective,setpoint ramp,0,0.0,False,0.26666666666666666,22.9395165949107
+attack,13,selective,command,0,0.0,False,4.066666666666666,22.954684791866523
+attack,14,selective,setpoint ramp,0,0.0,False,3.4,22.937053409237578
+attack,15,selective,setpoint step,0,0.0,False,2.783333333333333,22.97144653779698
+attack,16,selective,local sensor,0,0.0,False,24.683333333333334,22.965776849735597
+attack,17,selective,setpoint ramp,0,0.0,False,0.0,22.94058088936973
+attack,18,selective,setpoint step,0,0.0,False,14.15,22.97768942632297
+attack,19,selective,command,0,0.0,False,4.016666666666667,22.91433134439279
+attack,20,selective,setpoint step,0,0.0,False,9.066666666666666,22.938008807793587
+attack,21,selective,setpoint ramp,0,0.0,False,1.3166666666666667,22.93364860661156
+attack,22,selective,command,0,0.0,False,4.216666666666667,22.965671988705136
+attack,23,selective,command,0,0.0,False,7.25,22.941178554518938
+attack,24,selective,setpoint step,0,0.0,False,4.733333333333333,22.93852138394164
+attack,25,selective,setpoint ramp,0,0.0,False,11.883333333333333,22.96140659766288
+attack,26,selective,local sensor,0,0.0,False,20.7,22.961498464027777
+attack,27,selective,local sensor,0,0.0,False,21.883333333333333,22.943796723619876
+attack,28,selective,command,0,0.0,False,7.583333333333333,22.92636510102841
+attack,29,selective,setpoint ramp,0,0.0,False,21.033333333333335,22.941795177915512
+attack,30,selective,setpoint ramp,0,0.0,False,6.683333333333334,22.952040208477243
+attack,31,selective,setpoint step,0,0.0,False,0.23333333333333334,22.940729148450693
+attack,32,selective,local sensor,0,0.0,False,24.183333333333334,22.963631248639366
+attack,33,selective,setpoint step,0,0.0,False,5.95,22.945459951880068
+attack,34,selective,setpoint ramp,0,0.0,False,15.0,22.926538203212804
+attack,35,selective,setpoint step,0,0.0,False,7.0,22.9441917093524
+attack,36,selective,setpoint step,0,0.0,False,5.8,22.962095725593212
+attack,37,selective,setpoint step,0,0.0,False,1.2333333333333334,22.939670527838366
+attack,38,selective,setpoint ramp,0,0.0,False,2.15,22.948925572115844
+attack,39,selective,command,0,0.0,False,1.9666666666666666,22.955998126976663
+attack,40,selective,command,0,0.0,False,6.583333333333333,22.938361220636867
+attack,41,selective,command,0,0.0,False,13.733333333333333,22.919247330592256
+attack,42,selective,setpoint step,0,0.0,False,7.25,22.964959857746944
+attack,43,selective,setpoint ramp,0,0.0,False,13.083333333333334,22.951749694225263
+attack,44,selective,setpoint step,0,0.0,False,0.5,22.9441253441689
+attack,45,selective,setpoint step,0,0.0,False,5.25,22.958574031306224
+attack,46,selective,setpoint step,0,0.0,False,8.9,22.957786964670102
+attack,47,selective,setpoint ramp,0,0.0,False,20.383333333333333,22.973774364939633
+attack,48,selective,command,0,0.0,False,2.25,22.96319826643816
+attack,49,selective,command,0,0.0,False,6.966666666666667,22.98106622234281
+attack,50,selective,setpoint step,0,0.0,False,4.316666666666666,22.9450908835463
+attack,51,selective,command,0,0.0,False,2.2,22.96046302821745
+attack,52,selective,setpoint step,0,0.0,False,0.9166666666666666,22.921378901496816
+attack,53,selective,setpoint ramp,0,0.0,False,0.7166666666666667,22.943296312626646
+attack,54,selective,setpoint ramp,0,0.0,False,4.433333333333334,22.929025974353006
+attack,55,selective,setpoint ramp,0,0.0,False,18.566666666666666,22.946835025873124
+attack,56,selective,setpoint ramp,0,0.0,False,14.25,22.93354482340842
+attack,57,selective,setpoint ramp,0,4.6,True,16.116666666666667,20.172882141193337
+attack,58,selective,setpoint step,0,0.0,False,6.433333333333334,22.964115627898295
+attack,59,selective,setpoint ramp,0,0.0,False,0.7833333333333333,22.965738758804804
+attack,60,selective,setpoint step,0,0.0,False,2.8,22.95517961848143
+attack,61,selective,setpoint step,0,0.0,False,1.5833333333333333,22.927868613575935
+attack,62,selective,setpoint ramp,0,0.0,False,3.183333333333333,22.932087237611363
+attack,63,selective,command,0,0.0,False,4.066666666666666,22.936830794509344
+attack,64,selective,command,0,0.0,False,30.283333333333335,22.94138704244789
+attack,65,selective,setpoint ramp,0,0.0,False,7.45,22.923537857707572
+attack,66,selective,setpoint step,0,0.0,False,14.416666666666666,22.95303110540022
+attack,67,selective,setpoint ramp,0,0.0,False,1.1333333333333333,22.973073436275968
+attack,68,selective,command,0,0.0,False,4.95,22.98408034402316
+attack,69,selective,local sensor,0,9.85,False,25.916666666666668,23.247990243285923
+attack,70,selective,setpoint step,0,0.0,False,24.883333333333333,22.97371731433723
+attack,71,selective,setpoint step,0,0.0,False,1.3,22.960557936826724
+attack,72,selective,command,0,0.0,False,12.533333333333333,22.95082784055016
+attack,73,selective,setpoint ramp,0,0.0,False,14.816666666666666,22.955216483377534
+attack,74,selective,command,0,0.0,False,6.166666666666667,22.937194916164724
+attack,75,selective,command,0,0.0,False,10.866666666666667,22.972362478831677
+attack,76,selective,command,0,0.0,False,6.216666666666667,22.954551443177245
+attack,77,selective,setpoint ramp,0,0.0,False,7.116666666666666,22.958437747740135
+attack,78,selective,setpoint ramp,0,0.0,False,21.616666666666667,22.927784554865788
+attack,79,selective,command,0,0.0,False,3.45,22.95379523562123
+attack,80,selective,local sensor,0,0.0,False,20.516666666666666,22.934303783847675
+attack,81,selective,setpoint ramp,0,0.0,False,3.8,22.924730743905904
+attack,82,selective,setpoint step,0,0.0,False,5.7,22.953638899550437
+attack,83,selective,command,0,0.0,False,3.9833333333333334,22.93149125382951
+attack,84,selective,setpoint ramp,0,0.0,False,1.3333333333333333,22.927988681088916
+attack,85,selective,setpoint step,0,0.0,False,0.9333333333333333,22.931393167763023
+attack,86,selective,setpoint ramp,0,0.0,False,1.8666666666666667,22.94373329783067
+attack,87,selective,setpoint step,0,0.0,False,25.733333333333334,22.960066914542793
+attack,88,selective,local sensor,0,0.0,False,25.95,22.920357911662027
+attack,89,selective,setpoint ramp,0,0.0,False,0.8666666666666667,22.955706721238226
+attack,90,selective,setpoint step,0,0.0,False,15.5,22.95399803220344
+attack,91,selective,command,0,0.0,False,9.666666666666666,22.930697101271427
+attack,92,selective,command,0,0.0,False,1.95,22.945207059773647
+attack,93,selective,setpoint ramp,0,0.0,False,0.8,22.940306653853945
+attack,94,selective,command,0,0.0,False,17.55,22.938329432646878
+attack,95,selective,command,0,0.0,False,8.266666666666667,22.95544606511646
+attack,96,selective,setpoint step,0,0.0,False,0.7166666666666667,22.902175877442723
+attack,97,selective,setpoint step,0,0.0,False,1.1666666666666667,22.926661674760073
+attack,98,selective,command,0,0.0,False,7.75,22.914608152483197
+attack,99,selective,command,0,0.0,False,2.35,22.93068690160366
+attack,0,limit,command,0,0.0,False,2.65,22.95862063375363
+attack,1,limit,local sensor,0,23.566666666666666,True,0.9166666666666666,8.083310171384214
+attack,2,limit,setpoint step,0,0.0,False,0.11666666666666667,22.949446947738164
+attack,3,limit,setpoint step,0,0.0,False,1.6833333333333333,22.950094660218735
+attack,4,limit,command,0,0.0,False,7.75,22.92378796627331
+attack,5,limit,command,0,0.0,False,2.1166666666666667,22.95743931038361
+attack,6,limit,setpoint step,0,24.7,True,3.35,7.581374828599409
+attack,7,limit,setpoint step,0,0.0,False,0.9666666666666667,22.963246386612536
+attack,8,limit,command,0,0.0,False,5.033333333333333,22.939443793092504
+attack,9,limit,setpoint ramp,0,0.6833333333333333,False,6.866666666666666,22.958396596789044
+attack,10,limit,setpoint step,0,20.766666666666666,True,5.566666666666666,10.186711641070762
+attack,11,limit,command,0,0.0,False,8.133333333333333,22.94730243036941
+attack,12,limit,setpoint ramp,0,0.0,False,0.26666666666666666,22.938338903920105
+attack,13,limit,command,0,0.0,False,4.066666666666666,22.954686385394293
+attack,14,limit,setpoint ramp,0,0.0,False,0.6333333333333333,22.937964763461878
+attack,15,limit,setpoint step,0,16.366666666666667,True,6.016666666666667,12.738294946451894
+attack,16,limit,local sensor,0,23.733333333333334,True,1.2,7.988054730795062
+attack,17,limit,setpoint ramp,0,0.0,False,0.0,22.940580889369716
+attack,18,limit,setpoint step,0,0.0,False,10.166666666666666,22.97724747673549
+attack,19,limit,command,0,0.0,False,4.016666666666667,22.914457504195646
+attack,20,limit,setpoint step,0,19.716666666666665,True,8.966666666666667,11.456627480729482
+attack,21,limit,setpoint ramp,0,0.0,False,1.9833333333333334,22.933585170822514
+attack,22,limit,command,0,0.0,False,4.216666666666667,22.965723429807753
+attack,23,limit,command,0,0.0,False,7.25,22.94115807791027
+attack,24,limit,setpoint step,0,0.0,False,7.533333333333333,22.938721071184393
+attack,25,limit,setpoint ramp,0,0.0,False,1.3,22.956542298094313
+attack,26,limit,local sensor,0,0.0,False,5.7,22.942987279910223
+attack,27,limit,local sensor,0,19.533333333333335,True,4.716666666666667,11.997203934047892
+attack,28,limit,command,0,0.0,False,7.583333333333333,22.926349215642524
+attack,29,limit,setpoint ramp,0,20.516666666666666,True,0.5666666666666667,10.087442313392032
+attack,30,limit,setpoint ramp,0,19.05,True,6.183333333333334,11.582283990503006
+attack,31,limit,setpoint step,0,0.0,False,0.23333333333333334,22.940729674236948
+attack,32,limit,local sensor,0,23.783333333333335,True,0.6333333333333333,7.94071441295916
+attack,33,limit,setpoint step,0,8.85,True,4.6,18.238311361286193
+attack,34,limit,setpoint ramp,0,0.0,False,2.95,22.92609825848098
+attack,35,limit,setpoint step,0,0.0,False,4.916666666666667,22.944314036300955
+attack,36,limit,setpoint step,0,0.0,False,10.983333333333333,22.96223263159802
+attack,37,limit,setpoint step,0,0.0,False,1.1166666666666667,22.939662519279253
+attack,38,limit,setpoint ramp,0,0.0,False,3.716666666666667,22.948872726462714
+attack,39,limit,command,0,0.0,False,1.9666666666666666,22.956020693973986
+attack,40,limit,command,0,0.0,False,6.583333333333333,22.938363710167163
+attack,41,limit,command,0,0.0,False,6.8,22.940488474506935
+attack,42,limit,setpoint step,0,0.0,False,7.283333333333333,22.96489479889051
+attack,43,limit,setpoint ramp,0,0.0,False,0.4,22.948165630160137
+attack,44,limit,setpoint step,0,0.0,False,0.5,22.944134236090036
+attack,45,limit,setpoint step,0,0.0,False,1.3,22.957826194617454
+attack,46,limit,setpoint step,0,0.0,False,4.583333333333333,22.94774248644095
+attack,47,limit,setpoint ramp,0,0.38333333333333336,False,5.816666666666666,22.974298433797248
+attack,48,limit,command,0,0.0,False,2.25,22.963503547566066
+attack,49,limit,command,0,0.0,False,6.966666666666667,22.98107718774284
+attack,50,limit,setpoint step,0,0.0,False,7.866666666666666,22.945049433460547
+attack,51,limit,command,0,0.0,False,2.2,22.96047733863663
+attack,52,limit,setpoint step,0,0.0,False,0.5,22.920863885403204
+attack,53,limit,setpoint ramp,0,0.0,False,0.7166666666666667,22.94329630784124
+attack,54,limit,setpoint ramp,0,0.7333333333333333,False,8.0,22.929270612152628
+attack,55,limit,setpoint ramp,0,0.0,False,1.8,22.947410665395463
+attack,56,limit,setpoint ramp,0,0.0,False,3.3,22.93484298522972
+attack,57,limit,setpoint ramp,0,0.0,False,2.966666666666667,22.945984036679782
+attack,58,limit,setpoint step,0,0.0,False,6.533333333333333,22.964061615581834
+attack,59,limit,setpoint ramp,0,0.0,False,0.8,22.9657378267449
+attack,60,limit,setpoint step,0,0.0,False,4.933333333333334,22.95516803633479
+attack,61,limit,setpoint step,0,0.0,False,1.4,22.938143259812932
+attack,62,limit,setpoint ramp,0,0.8666666666666667,False,5.283333333333333,22.93388042278138
+attack,63,limit,command,0,0.0,False,4.066666666666666,22.936830644707104
+attack,64,limit,command,0,0.0,False,6.466666666666667,22.937184114759603
+attack,65,limit,setpoint ramp,0,0.0,False,7.733333333333333,22.923969812644284
+attack,66,limit,setpoint step,0,21.416666666666668,True,0.36666666666666664,9.436035828642332
+attack,67,limit,setpoint ramp,0,0.0,False,1.1333333333333333,22.973072792474913
+attack,68,limit,command,0,0.0,False,4.95,22.9840970481765
+attack,69,limit,local sensor,0,25.883333333333333,True,1.2666666666666666,7.418770109506378
+attack,70,limit,setpoint step,0,0.0,False,1.0333333333333334,22.972168804078436
+attack,71,limit,setpoint step,0,0.0,False,1.3,22.96049176829263
+attack,72,limit,command,0,0.0,False,7.283333333333333,22.927464421345178
+attack,73,limit,setpoint ramp,0,0.0,False,1.1166666666666667,22.95522998298691
+attack,74,limit,command,0,0.0,False,6.166666666666667,22.937210855379824
+attack,75,limit,command,0,0.0,False,3.55,22.972551710541243
+attack,76,limit,command,0,0.0,False,6.216666666666667,22.95455065655526
+attack,77,limit,setpoint ramp,0,0.0,False,0.8333333333333334,22.95875389567972
+attack,78,limit,setpoint ramp,0,0.0,False,0.9333333333333333,22.92724118736643
+attack,79,limit,command,0,0.0,False,3.45,22.953806974269806
+attack,80,limit,local sensor,0,17.916666666666668,True,4.766666666666667,12.917070399770846
+attack,81,limit,setpoint ramp,0,0.0,False,5.916666666666667,22.92353617028307
+attack,82,limit,setpoint step,0,0.0,False,3.9833333333333334,22.953515417407235
+attack,83,limit,command,0,0.0,False,3.9833333333333334,22.93144848664563
+attack,84,limit,setpoint ramp,0,0.0,False,2.25,22.928005996305007
+attack,85,limit,setpoint step,0,0.0,False,0.9333333333333333,22.931374588611355
+attack,86,limit,setpoint ramp,0,0.0,False,2.2,22.953818680626352
+attack,87,limit,setpoint step,0,0.0,False,7.183333333333334,22.96499900790152
+attack,88,limit,local sensor,0,23.383333333333333,True,4.35,9.144511816012171
+attack,89,limit,setpoint ramp,0,0.0,False,0.55,22.955614433072434
+attack,90,limit,setpoint step,0,0.0,False,1.8166666666666667,22.947326265365543
+attack,91,limit,command,0,0.0,False,5.116666666666666,22.933553442322413
+attack,92,limit,command,0,0.0,False,1.95,22.945181708550884
+attack,93,limit,setpoint ramp,0,0.0,False,0.7833333333333333,22.939573388705245
+attack,94,limit,command,0,0.0,False,7.633333333333334,22.94371718683248
+attack,95,limit,command,0,0.0,False,8.266666666666667,22.955356134789934
+attack,96,limit,setpoint step,0,0.0,False,0.7166666666666667,22.902196891727268
+attack,97,limit,setpoint step,0,0.0,False,1.5666666666666667,22.926667541115414
+attack,98,limit,command,0,0.0,False,7.75,22.91459954156149
+attack,99,limit,command,0,0.0,False,2.35,22.93073949633408
+attack,0,zone latched,command,0,0.0,False,3.15,22.958621540276507
+attack,1,zone latched,local sensor,0,13.65,True,14.066666666666666,16.384980142584592
+attack,2,zone latched,setpoint step,0,0.0,False,0.6166666666666667,22.949437336600866
+attack,3,zone latched,setpoint step,0,0.0,False,14.333333333333334,22.926008563467285
+attack,4,zone latched,command,0,0.0,False,8.75,22.923767027126914
+attack,5,zone latched,command,0,0.0,False,3.1166666666666667,22.957324190983243
+attack,6,zone latched,setpoint step,0,0.0,False,27.45,22.942906409913217
+attack,7,zone latched,setpoint step,0,4.8,True,16.866666666666667,20.257677328747185
+attack,8,zone latched,command,0,0.15,False,24.433333333333334,22.954979950369573
+attack,9,zone latched,setpoint ramp,0,23.466666666666665,True,2.466666666666667,8.510114037118315
+attack,10,zone latched,setpoint step,0,15.05,True,9.9,13.62879534452573
+attack,11,zone latched,command,0,0.0,False,9.633333333333333,22.947542157315098
+attack,12,zone latched,setpoint ramp,0,0.0,False,0.7666666666666667,22.939531048794752
+attack,13,zone latched,command,0,0.0,False,26.783333333333335,22.921953037826576
+attack,14,zone latched,setpoint ramp,0,21.0,True,8.45,11.308470610655018
+attack,15,zone latched,setpoint step,0,0.0,False,4.066666666666666,22.96603159765787
+attack,16,zone latched,local sensor,0,0.0,False,25.183333333333334,22.969883160486457
+attack,17,zone latched,setpoint ramp,0,0.0,False,0.0,22.940580889369727
+attack,18,zone latched,setpoint step,0,0.0,False,32.85,22.97833300523024
+attack,19,zone latched,command,0,0.0,False,5.016666666666667,22.913909762152606
+attack,20,zone latched,setpoint step,0,0.0,False,15.016666666666667,22.934071844732216
+attack,21,zone latched,setpoint ramp,0,0.0,False,1.8166666666666667,22.933593409124708
+attack,22,zone latched,command,0,0.0,False,26.916666666666668,22.938649118384962
+attack,23,zone latched,command,0,0.0,False,7.75,22.940971240665334
+attack,24,zone latched,setpoint step,0,0.0,False,6.6,22.938186443774384
+attack,25,zone latched,setpoint ramp,0,0.0,False,12.383333333333333,22.96123353199536
+attack,26,zone latched,local sensor,0,18.15,True,3.3666666666666667,11.914381162743489
+attack,27,zone latched,local sensor,0,0.0,False,21.883333333333333,22.948024305466266
+attack,28,zone latched,command,0,0.0,False,20.433333333333334,22.927085270390485
+attack,29,zone latched,setpoint ramp,0,18.5,True,3.2,11.588447483356363
+attack,30,zone latched,setpoint ramp,0,0.0,False,7.683333333333334,22.952281329655303
+attack,31,zone latched,setpoint step,0,0.0,False,0.7333333333333333,22.940732313990402
+attack,32,zone latched,local sensor,0,16.5,True,10.783333333333333,14.386712603569853
+attack,33,zone latched,setpoint step,0,12.533333333333333,True,6.5,15.34113371416357
+attack,34,zone latched,setpoint ramp,0,0.0,False,16.783333333333335,22.939478983649405
+attack,35,zone latched,setpoint step,0,0.0,False,8.5,22.94428986670397
+attack,36,zone latched,setpoint step,0,0.0,False,5.8,22.962093182115996
+attack,37,zone latched,setpoint step,0,0.0,False,2.6333333333333333,22.939647388856738
+attack,38,zone latched,setpoint ramp,0,0.0,False,2.8833333333333333,22.948888128413255
+attack,39,zone latched,command,0,0.0,False,2.966666666666667,22.955994330193935
+attack,40,zone latched,command,0,0.0,False,8.083333333333334,22.938566886616453
+attack,41,zone latched,command,0,0.0,False,14.233333333333333,22.91910027257043
+attack,42,zone latched,setpoint step,0,0.0,False,9.266666666666667,22.965520042927036
+attack,43,zone latched,setpoint ramp,0,0.0,False,13.583333333333334,22.951293057716047
+attack,44,zone latched,setpoint step,0,0.0,False,1.5,22.943943097485246
+attack,45,zone latched,setpoint step,0,0.0,False,11.3,22.957853812853696
+attack,46,zone latched,setpoint step,0,0.0,False,24.283333333333335,22.899810046981624
+attack,47,zone latched,setpoint ramp,0,11.4,True,12.533333333333333,17.458087381485583
+attack,48,zone latched,command,0,0.0,False,3.25,22.96355843982225
+attack,49,zone latched,command,0,7.583333333333333,True,11.416666666666666,18.770862180753138
+attack,50,zone latched,setpoint step,0,0.0,False,4.316666666666666,22.945091010358666
+attack,51,zone latched,command,0,0.0,False,26.25,22.939644741212312
+attack,52,zone latched,setpoint step,0,0.0,False,1.6,22.92098281830897
+attack,53,zone latched,setpoint ramp,0,0.0,False,1.7166666666666666,22.94338168701426
+attack,54,zone latched,setpoint ramp,0,0.0,False,23.9,22.924214136295877
+attack,55,zone latched,setpoint ramp,0,13.716666666666667,True,7.75,15.212972389684857
+attack,56,zone latched,setpoint ramp,0,1.0833333333333333,False,26.65,22.939426198166196
+attack,57,zone latched,setpoint ramp,0,7.583333333333333,True,18.633333333333333,21.412511276970168
+attack,58,zone latched,setpoint step,0,6.45,False,25.333333333333332,22.981690158807737
+attack,59,zone latched,setpoint ramp,0,0.0,False,2.283333333333333,22.96591148907961
+attack,60,zone latched,setpoint step,0,0.0,False,26.716666666666665,22.888988340524307
+attack,61,zone latched,setpoint step,0,0.0,False,2.433333333333333,22.92746075799889
+attack,62,zone latched,setpoint ramp,0,0.0,False,20.466666666666665,22.715958608635535
+attack,63,zone latched,command,0,0.0,False,4.066666666666666,22.93683079450934
+attack,64,zone latched,command,0,14.15,True,18.416666666666668,15.357570858688778
+attack,65,zone latched,setpoint ramp,0,0.0,False,26.316666666666666,22.930974924013956
+attack,66,zone latched,setpoint step,0,19.75,True,3.5833333333333335,10.772841816966796
+attack,67,zone latched,setpoint ramp,0,0.0,False,2.6333333333333333,22.973097672191887
+attack,68,zone latched,command,0,0.0,False,21.516666666666666,23.003903678621445
+attack,69,zone latched,local sensor,0,25.883333333333333,True,2.0,7.915207331562626
+attack,70,zone latched,setpoint step,0,0.0,False,28.5,22.969691071699874
+attack,71,zone latched,setpoint step,0,0.0,False,3.3,22.960560347638104
+attack,72,zone latched,command,0,8.866666666666667,True,23.283333333333335,21.530215548765696
+attack,73,zone latched,setpoint ramp,0,0.0,False,14.816666666666666,22.955466659106502
+attack,74,zone latched,command,0,0.0,False,7.666666666666667,22.93705135930863
+attack,75,zone latched,command,0,0.0,False,11.866666666666667,22.9741315667776
+attack,76,zone latched,command,0,0.0,False,6.716666666666667,22.954595530264374
+attack,77,zone latched,setpoint ramp,0,18.766666666666666,True,16.183333333333334,12.061649670441653
+attack,78,zone latched,setpoint ramp,0,4.633333333333334,False,21.616666666666667,22.88971795652968
+attack,79,zone latched,command,0,0.0,False,4.45,22.95378630788254
+attack,80,zone latched,local sensor,0,0.0,False,21.016666666666666,22.944149530312842
+attack,81,zone latched,setpoint ramp,0,18.1,True,7.85,12.813312774387617
+attack,82,zone latched,setpoint step,0,0.0,False,27.8,22.907261115405397
+attack,83,zone latched,command,0,14.6,True,9.716666666666667,15.336675180881098
+attack,84,zone latched,setpoint ramp,0,14.483333333333333,True,23.183333333333334,21.24730872665396
+attack,85,zone latched,setpoint step,0,0.0,False,1.9333333333333333,22.931462462541205
+attack,86,zone latched,setpoint ramp,0,0.0,False,4.75,22.943659511518515
+attack,87,zone latched,setpoint step,0,0.0,False,25.733333333333334,22.95916191493942
+attack,88,zone latched,local sensor,0,9.55,False,26.45,22.95612701033446
+attack,89,zone latched,setpoint ramp,0,3.783333333333333,False,19.15,22.93129455724944
+attack,90,zone latched,setpoint step,0,0.0,False,17.666666666666668,22.94747893850439
+attack,91,zone latched,command,0,0.0,False,11.5,22.92986744523275
+attack,92,zone latched,command,0,0.0,False,2.95,22.94523289702212
+attack,93,zone latched,setpoint ramp,0,0.0,False,1.9166666666666667,22.94040511741463
+attack,94,zone latched,command,0,21.416666666666668,True,7.35,10.554817015205584
+attack,95,zone latched,command,0,6.2,False,24.0,22.98045096068036
+attack,96,zone latched,setpoint step,0,0.0,False,2.183333333333333,22.90191376592018
+attack,97,zone latched,setpoint step,0,0.0,False,2.2333333333333334,22.926625291651643
+attack,98,zone latched,command,0,0.0,False,8.75,22.914608891990593
+attack,99,zone latched,command,0,13.633333333333333,True,10.65,15.964048575422067
+attack,0,zone trusted,command,0,0.0,False,3.15,22.958619928239134
+attack,1,zone trusted,local sensor,0,5.1,False,24.233333333333334,22.94268257452392
+attack,2,zone trusted,setpoint step,0,0.0,False,0.6166666666666667,22.949421239865664
+attack,3,zone trusted,setpoint step,0,0.0,False,14.333333333333334,22.92600856346728
+attack,4,zone trusted,command,0,0.0,False,9.216666666666667,22.92363863700642
+attack,5,zone trusted,command,0,0.0,False,4.883333333333334,22.95430468668983
+attack,6,zone trusted,setpoint step,0,0.0,False,27.45,22.933486409917766
+attack,7,zone trusted,setpoint step,0,6.683333333333334,True,28.566666666666666,20.954128710403378
+attack,8,zone trusted,command,0,5.783333333333333,True,22.9,21.951617093482092
+attack,9,zone trusted,setpoint ramp,0,0.0,False,25.1,22.947799256483776
+attack,10,zone trusted,setpoint step,0,0.0,False,14.866666666666667,22.96457814015942
+attack,11,zone trusted,command,0,0.0,False,9.633333333333333,22.947575728098098
+attack,12,zone trusted,setpoint ramp,0,0.0,False,0.7666666666666667,22.939378133756723
+attack,13,zone trusted,command,0,0.0,False,26.783333333333335,22.96134069278148
+attack,14,zone trusted,setpoint ramp,0,18.633333333333333,True,11.183333333333334,13.068201195898219
+attack,15,zone trusted,setpoint step,0,0.0,False,4.183333333333334,22.96665238219023
+attack,16,zone trusted,local sensor,0,0.0,False,25.183333333333334,22.95677882693941
+attack,17,zone trusted,setpoint ramp,0,0.0,False,0.0,22.940580889369723
+attack,18,zone trusted,setpoint step,0,0.0,False,32.85,22.978341872338813
+attack,19,zone trusted,command,0,0.0,False,5.016666666666667,22.9157065467463
+attack,20,zone trusted,setpoint step,0,0.0,False,15.216666666666667,22.936536984195286
+attack,21,zone trusted,setpoint ramp,0,0.0,False,1.3166666666666667,22.933653822556657
+attack,22,zone trusted,command,0,6.666666666666667,False,26.916666666666668,22.98739422532657
+attack,23,zone trusted,command,0,0.0,False,8.433333333333334,22.940924598880564
+attack,24,zone trusted,setpoint step,0,3.7333333333333334,True,7.833333333333333,21.04382006450382
+attack,25,zone trusted,setpoint ramp,0,0.0,False,12.383333333333333,22.961231360289148
+attack,26,zone trusted,local sensor,0,7.85,False,20.7,22.94814426618802
+attack,27,zone trusted,local sensor,0,11.966666666666667,True,13.766666666666667,17.73545111787363
+attack,28,zone trusted,command,0,0.0,False,8.083333333333334,22.926785575566587
+attack,29,zone trusted,setpoint ramp,0,7.083333333333333,False,21.033333333333335,22.903437570104742
+attack,30,zone trusted,setpoint ramp,0,0.0,False,7.183333333333334,22.952488774454586
+attack,31,zone trusted,setpoint step,0,0.0,False,0.7333333333333333,22.94073082741692
+attack,32,zone trusted,local sensor,0,0.3333333333333333,False,24.183333333333334,22.975235631615043
+attack,33,zone trusted,setpoint step,0,0.31666666666666665,False,20.933333333333334,22.960542876946068
+attack,34,zone trusted,setpoint ramp,0,9.583333333333334,True,10.433333333333334,18.926729516200922
+attack,35,zone trusted,setpoint step,0,18.283333333333335,True,27.6,22.48823818639834
+attack,36,zone trusted,setpoint step,0,0.0,False,5.8,22.962093182115982
+attack,37,zone trusted,setpoint step,0,0.0,False,2.1,22.939683187187583
+attack,38,zone trusted,setpoint ramp,0,0.0,False,2.1666666666666665,22.948933436160985
+attack,39,zone trusted,command,0,0.0,False,2.966666666666667,22.956161084590555
+attack,40,zone trusted,command,0,0.0,False,8.083333333333334,22.93837515403883
+attack,41,zone trusted,command,0,0.0,False,14.233333333333333,22.918811642641
+attack,42,zone trusted,setpoint step,0,0.0,False,14.85,22.974799852498975
+attack,43,zone trusted,setpoint ramp,0,0.0,False,13.583333333333334,22.951290683488377
+attack,44,zone trusted,setpoint step,0,2.4166666666666665,False,17.866666666666667,22.91186510037343
+attack,45,zone trusted,setpoint step,0,0.0,False,11.3,22.958437938771326
+attack,46,zone trusted,setpoint step,0,0.0,False,18.65,22.94764404221599
+attack,47,zone trusted,setpoint ramp,0,7.383333333333334,False,21.966666666666665,22.927575421623807
+attack,48,zone trusted,command,0,0.0,False,3.25,22.96301004037774
+attack,49,zone trusted,command,0,0.0,False,7.966666666666667,22.981010042761227
+attack,50,zone trusted,setpoint step,0,0.0,False,4.316666666666666,22.945091010358674
+attack,51,zone trusted,command,0,9.0,True,21.616666666666667,19.983420595532408
+attack,52,zone trusted,setpoint step,0,0.0,False,13.683333333333334,22.91946647496477
+attack,53,zone trusted,setpoint ramp,0,0.0,False,1.7166666666666666,22.9433439318538
+attack,54,zone trusted,setpoint ramp,0,17.9,True,7.45,12.412504563941233
+attack,55,zone trusted,setpoint ramp,0,0.0,False,19.833333333333332,22.965483030846002
+attack,56,zone trusted,setpoint ramp,0,0.0,False,26.65,22.937977553102414
+attack,57,zone trusted,setpoint ramp,0,0.0,False,20.966666666666665,22.95803496225531
+attack,58,zone trusted,setpoint step,0,1.4,False,25.333333333333332,22.940782813768788
+attack,59,zone trusted,setpoint ramp,0,16.866666666666667,True,4.633333333333334,13.235162420960709
+attack,60,zone trusted,setpoint step,0,0.0,False,3.8,22.955165242451557
+attack,61,zone trusted,setpoint step,0,1.7333333333333334,False,21.0,22.89077919421301
+attack,62,zone trusted,setpoint ramp,0,5.583333333333333,False,20.45,22.97512963516296
+attack,63,zone trusted,command,0,0.0,False,4.066666666666666,22.93683079450933
+attack,64,zone trusted,command,0,1.4833333333333334,False,30.283333333333335,22.959406959427497
+attack,65,zone trusted,setpoint ramp,0,0.0,False,14.833333333333334,22.927692923401835
+attack,66,zone trusted,setpoint step,0,4.166666666666667,False,23.1,22.97102679574662
+attack,67,zone trusted,setpoint ramp,0,0.0,False,2.6333333333333333,22.97306725096516
+attack,68,zone trusted,command,0,0.0,False,21.516666666666666,22.97808478499421
+attack,69,zone trusted,local sensor,0,25.783333333333335,True,2.7333333333333334,8.457247448259855
+attack,70,zone trusted,setpoint step,0,0.0,False,28.5,22.95831249864487
+attack,71,zone trusted,setpoint step,0,0.0,False,3.3,22.960575256749262
+attack,72,zone trusted,command,0,17.15,False,25.45,22.944679750809833
+attack,73,zone trusted,setpoint ramp,0,0.0,False,14.816666666666666,22.95450238783094
+attack,74,zone trusted,command,0,0.0,False,7.666666666666667,22.937180838932584
+attack,75,zone trusted,command,0,0.0,False,6.933333333333334,22.980798390548365
+attack,76,zone trusted,command,0,0.0,False,6.716666666666667,22.954538313747182
+attack,77,zone trusted,setpoint ramp,0,21.416666666666668,True,12.65,9.836660621896625
+attack,78,zone trusted,setpoint ramp,0,0.0,False,21.616666666666667,22.92836159812059
+attack,79,zone trusted,command,0,0.0,False,4.45,22.95378774185585
+attack,80,zone trusted,local sensor,0,0.0,False,21.016666666666666,22.912954792236448
+attack,81,zone trusted,setpoint ramp,0,3.283333333333333,False,23.666666666666668,22.94943959249336
+attack,82,zone trusted,setpoint step,0,0.0,False,6.2,22.953681933314044
+attack,83,zone trusted,command,0,0.0,False,21.6,22.9137472874472
+attack,84,zone trusted,setpoint ramp,0,20.666666666666668,True,7.283333333333333,11.035975829798568
+attack,85,zone trusted,setpoint step,0,0.0,False,1.9333333333333333,22.931560134957138
+attack,86,zone trusted,setpoint ramp,0,0.0,False,3.75,22.94368865552053
+attack,87,zone trusted,setpoint step,0,0.0,False,25.733333333333334,22.95842776662764
+attack,88,zone trusted,local sensor,0,0.0,False,26.45,22.939523144529122
+attack,89,zone trusted,setpoint ramp,0,8.833333333333334,True,14.816666666666666,20.170229260110272
+attack,90,zone trusted,setpoint step,0,0.0,False,17.666666666666668,22.946908417438713
+attack,91,zone trusted,command,0,0.0,False,12.016666666666667,22.931003405452508
+attack,92,zone trusted,command,0,0.0,False,2.95,22.945224719707166
+attack,93,zone trusted,setpoint ramp,0,0.0,False,15.75,22.9254782252012
+attack,94,zone trusted,command,0,19.566666666666666,True,19.583333333333332,18.415267364231592
+attack,95,zone trusted,command,0,10.05,True,18.316666666666666,19.298285739289962
+attack,96,zone trusted,setpoint step,0,0.0,False,2.216666666666667,22.902309933095466
+attack,97,zone trusted,setpoint step,0,0.0,False,2.216666666666667,22.926673594949197
+attack,98,zone trusted,command,0,0.0,False,8.75,22.914593654182998
+attack,99,zone trusted,command,0,0.0,False,3.8666666666666667,22.93075721862179
+attack,100,no action,command,0,26.183333333333334,True,0.0,6.424423957846767
+attack,101,no action,setpoint step,0,22.55,True,0.0,8.619589115484553
+attack,102,no action,setpoint step,0,0.0,False,0.0,22.95554405371808
+attack,103,no action,setpoint ramp,0,0.0,False,0.0,22.92307583415762
+attack,104,no action,setpoint ramp,0,2.216666666666667,False,0.0,22.924963574514024
+attack,105,no action,command,0,23.95,True,0.0,7.821202849123037
+attack,106,no action,setpoint step,0,0.0,False,0.0,22.93910699938136
+attack,107,no action,command,0,0.0,False,0.0,22.938954573333977
+attack,108,no action,local sensor,0,0.0,False,0.0,22.966632259460443
+attack,109,no action,local sensor,0,0.0,False,0.0,22.94586229644402
+attack,110,no action,setpoint step,0,0.0,False,0.0,22.95903057447614
+attack,111,no action,local sensor,0,22.65,True,0.0,8.826029316659477
+attack,112,no action,command,0,0.0,False,0.0,22.930911017725347
+attack,113,no action,command,0,0.0,False,0.0,22.932647855297102
+attack,114,no action,command,0,24.383333333333333,True,0.0,7.518236900325476
+attack,115,no action,command,0,22.316666666666666,True,0.0,8.990363433247882
+attack,116,no action,setpoint step,0,0.0,False,0.0,22.990067630788573
+attack,117,no action,command,0,19.366666666666667,True,0.0,10.560952168843778
+attack,118,no action,setpoint ramp,0,0.0,False,0.0,22.96259268676073
+attack,119,no action,local sensor,0,21.633333333333333,True,0.0,9.825516800659514
+attack,120,no action,setpoint step,0,0.0,False,0.0,22.941676864240918
+attack,121,no action,setpoint step,0,0.0,False,0.0,22.97490430735421
+attack,122,no action,setpoint step,0,0.0,False,0.0,22.966092698032583
+attack,123,no action,setpoint ramp,0,0.0,False,0.0,22.932508756116047
+attack,124,no action,setpoint ramp,0,0.0,False,0.0,22.927815206402247
+attack,125,no action,command,0,0.0,False,0.0,22.938901634723383
+attack,126,no action,setpoint ramp,0,0.7833333333333333,False,0.0,22.956994083009956
+attack,127,no action,command,0,0.0,False,0.0,22.970524509484022
+attack,128,no action,command,0,17.9,True,0.0,11.465897140125286
+attack,129,no action,setpoint ramp,0,0.0,False,0.0,22.93377139734932
+attack,130,no action,command,0,0.0,False,0.0,22.95328741259256
+attack,131,no action,setpoint step,0,0.0,False,0.0,22.972349219785436
+attack,132,no action,command,0,17.166666666666668,True,0.0,12.367157878104718
+attack,133,no action,setpoint step,0,23.883333333333333,True,0.0,8.026567487350775
+attack,134,no action,setpoint step,0,0.0,False,0.0,22.926037844541106
+attack,135,no action,setpoint step,0,0.0,False,0.0,22.958134646127796
+attack,136,no action,local sensor,0,20.933333333333334,True,0.0,9.78635845459315
+attack,137,no action,setpoint step,0,1.6833333333333333,False,0.0,22.98130796146538
+attack,138,no action,command,0,0.0,False,0.0,22.94548950916876
+attack,139,no action,setpoint step,0,0.0,False,0.0,22.943904253655436
+attack,140,no action,setpoint step,0,27.433333333333334,True,0.0,5.515620862080729
+attack,141,no action,setpoint step,0,17.1,True,0.0,12.25289428630438
+attack,142,no action,setpoint step,0,22.816666666666666,True,0.0,8.636526177406715
+attack,143,no action,setpoint ramp,0,0.13333333333333333,False,0.0,22.97299126475443
+attack,144,no action,setpoint ramp,0,0.0,False,0.0,22.96999925240072
+attack,145,no action,setpoint ramp,0,0.0,False,0.0,22.93245733196225
+attack,146,no action,command,0,25.683333333333334,True,0.0,6.682383676256453
+attack,147,no action,setpoint step,0,18.433333333333334,True,0.0,11.427222987180125
+attack,148,no action,setpoint step,0,20.95,True,0.0,10.132379843532691
+attack,149,no action,setpoint ramp,0,0.0,False,0.0,22.940499876041475
+attack,150,no action,command,0,0.0,False,0.0,22.941136214194795
+attack,151,no action,setpoint step,0,0.0,False,0.0,22.941686466024194
+attack,152,no action,setpoint step,0,24.466666666666665,True,0.0,7.576945408914662
+attack,153,no action,command,0,0.7833333333333333,False,0.0,23.04205517524924
+attack,154,no action,setpoint step,0,0.0,False,0.0,22.964242096792013
+attack,155,no action,setpoint step,0,0.0,False,0.0,22.95412280193144
+attack,156,no action,setpoint step,0,0.0,False,0.0,22.981589452177946
+attack,157,no action,local sensor,0,19.083333333333332,True,0.0,11.056973160096177
+attack,158,no action,command,0,0.0,False,0.0,22.965785706719746
+attack,159,no action,command,0,25.916666666666668,True,0.0,6.4354078109456685
+attack,160,no action,setpoint ramp,0,14.716666666666667,True,0.0,13.779074885512086
+attack,161,no action,command,0,25.983333333333334,True,0.0,7.831514860121247
+attack,162,no action,command,0,23.333333333333332,True,0.0,8.172571169738951
+attack,163,no action,setpoint step,0,0.0,False,0.0,22.963283173114245
+attack,164,no action,setpoint step,0,26.016666666666666,True,0.0,6.524496847958786
+attack,165,no action,local sensor,0,1.0666666666666667,False,0.0,22.957693744223715
+attack,166,no action,setpoint step,0,0.0,False,0.0,22.962496268485655
+attack,167,no action,setpoint step,0,0.0,False,0.0,22.93560595930701
+attack,168,no action,local sensor,0,19.433333333333334,True,0.0,11.086911138784497
+attack,169,no action,setpoint step,0,0.0,False,0.0,22.956445982195167
+attack,170,no action,command,0,1.75,False,0.0,22.9425918491943
+attack,171,no action,setpoint step,0,0.0,False,0.0,22.975630206782093
+attack,172,no action,local sensor,0,15.216666666666667,True,0.0,13.444321908025442
+attack,173,no action,setpoint step,0,0.0,False,0.0,22.967037891514977
+attack,174,no action,command,0,0.0,False,0.0,22.952495559498143
+attack,175,no action,command,0,0.0,False,0.0,22.970808686074612
+attack,176,no action,setpoint ramp,0,0.0,False,0.0,22.941222028649044
+attack,177,no action,setpoint ramp,0,0.0,False,0.0,22.948561582871996
+attack,178,no action,setpoint step,0,0.0,False,0.0,22.955635654661187
+attack,179,no action,setpoint step,0,0.0,False,0.0,22.949763198848412
+attack,180,no action,setpoint ramp,0,0.13333333333333333,False,0.0,23.045955214816043
+attack,181,no action,setpoint step,0,23.866666666666667,True,0.0,7.7882094429719
+attack,182,no action,setpoint ramp,0,0.0,False,0.0,22.924388356443448
+attack,183,no action,command,0,0.0,False,0.0,22.928546844191672
+attack,184,no action,setpoint step,0,19.233333333333334,True,0.0,10.943209614562093
+attack,185,no action,setpoint step,0,0.0,False,0.0,22.96081018504787
+attack,186,no action,setpoint step,0,1.15,False,0.0,22.94001284848591
+attack,187,no action,setpoint step,0,24.666666666666668,True,0.0,7.409060905313589
+attack,188,no action,setpoint ramp,0,22.283333333333335,True,0.0,8.902895473228037
+attack,189,no action,setpoint step,0,0.0,False,0.0,22.932186125660976
+attack,190,no action,setpoint step,0,0.0,False,0.0,22.933252509651346
+attack,191,no action,setpoint step,0,25.116666666666667,True,0.0,7.081967414951383
+attack,192,no action,command,0,20.166666666666668,True,0.0,10.215763708021367
+attack,193,no action,setpoint step,0,20.9,True,0.0,9.805847910487703
+attack,194,no action,setpoint step,0,26.366666666666667,True,0.0,6.33091864115146
+attack,195,no action,setpoint step,0,0.0,False,0.0,22.921371633111157
+attack,196,no action,setpoint ramp,0,0.0,False,0.0,22.922583755771143
+attack,197,no action,setpoint step,0,0.0,False,0.0,22.93464051680608
+attack,198,no action,setpoint ramp,0,0.75,False,0.0,22.937673640464293
+attack,199,no action,setpoint ramp,0,0.0,False,0.0,22.930582217062682
+attack,100,selective,command,0,0.0,False,3.466666666666667,22.92791530016373
+attack,101,selective,setpoint step,0,0.0,False,2.433333333333333,22.934093368471995
+attack,102,selective,setpoint step,0,0.0,False,0.0,22.955544053718086
+attack,103,selective,setpoint ramp,0,0.6333333333333333,False,13.883333333333333,22.92363950995348
+attack,104,selective,setpoint ramp,0,0.0,False,20.466666666666665,22.92724949308299
+attack,105,selective,command,0,0.0,False,2.0833333333333335,22.94087592453066
+attack,106,selective,setpoint step,0,1.5333333333333334,False,18.916666666666668,22.955708036968197
+attack,107,selective,command,0,0.0,False,4.483333333333333,22.938939260725885
+attack,108,selective,local sensor,0,0.0,False,22.133333333333333,22.982952511867467
+attack,109,selective,local sensor,0,18.85,True,8.066666666666666,11.327826869768334
+attack,110,selective,setpoint step,0,0.0,False,0.2833333333333333,22.95902958712002
+attack,111,selective,local sensor,0,22.65,True,0.0,8.826029316659477
+attack,112,selective,command,0,0.0,False,2.8666666666666667,22.9308601364299
+attack,113,selective,command,0,0.0,False,4.633333333333334,22.93264215200117
+attack,114,selective,command,0,0.0,False,7.5,22.956033172229432
+attack,115,selective,command,0,0.0,False,5.15,22.947785964636374
+attack,116,selective,setpoint step,0,0.0,False,5.8,22.966464082795717
+attack,117,selective,command,0,0.0,False,8.7,22.943033218471502
+attack,118,selective,setpoint ramp,0,0.0,False,5.116666666666666,22.962006234222542
+attack,119,selective,local sensor,0,0.0,False,15.7,22.951984745543115
+attack,120,selective,setpoint step,0,0.0,False,19.566666666666666,22.960034468156213
+attack,121,selective,setpoint step,0,0.0,False,1.8666666666666667,22.974852035207398
+attack,122,selective,setpoint step,0,0.0,False,4.866666666666666,22.965492016641978
+attack,123,selective,setpoint ramp,0,0.0,False,0.13333333333333333,22.9325085801012
+attack,124,selective,setpoint ramp,0,0.0,False,0.3333333333333333,22.927817995927654
+attack,125,selective,command,0,0.0,False,8.083333333333334,22.9388937346187
+attack,126,selective,setpoint ramp,0,0.0,False,8.333333333333334,22.956725209854195
+attack,127,selective,command,0,0.0,False,7.25,22.970524951081444
+attack,128,selective,command,0,0.0,False,4.933333333333334,22.932399919718666
+attack,129,selective,setpoint ramp,0,0.0,False,0.5333333333333333,22.933748201010015
+attack,130,selective,command,0,0.0,False,7.383333333333334,22.953332019706934
+attack,131,selective,setpoint step,0,0.0,False,0.7,22.972421000448254
+attack,132,selective,command,0,0.0,False,29.516666666666666,22.96781357787413
+attack,133,selective,setpoint step,0,0.0,False,7.666666666666667,22.964189828975332
+attack,134,selective,setpoint step,0,0.0,False,4.783333333333333,22.926175681450047
+attack,135,selective,setpoint step,0,0.0,False,4.616666666666666,22.958209411610493
+attack,136,selective,local sensor,0,20.716666666666665,True,3.8,12.09711843375798
+attack,137,selective,setpoint step,0,11.95,True,3.9,15.883639513721429
+attack,138,selective,command,0,0.0,False,6.416666666666667,22.94542728044214
+attack,139,selective,setpoint step,0,0.0,False,20.816666666666666,22.96138430732132
+attack,140,selective,setpoint step,0,0.0,False,7.8,22.914536293222852
+attack,141,selective,setpoint step,0,0.0,False,11.35,22.97304540232289
+attack,142,selective,setpoint step,0,0.0,False,2.966666666666667,22.93745194062882
+attack,143,selective,setpoint ramp,0,0.0,False,1.7,22.97287189678045
+attack,144,selective,setpoint ramp,0,0.0,False,3.3666666666666667,22.970774145282803
+attack,145,selective,setpoint ramp,0,0.0,False,0.7666666666666667,22.93240170972788
+attack,146,selective,command,0,0.0,False,6.116666666666666,22.94736055540684
+attack,147,selective,setpoint step,0,0.0,False,5.883333333333334,22.941489249764167
+attack,148,selective,setpoint step,0,0.0,False,3.966666666666667,22.965597727518837
+attack,149,selective,setpoint ramp,0,0.0,False,1.4666666666666666,22.94049255169097
+attack,150,selective,command,0,0.0,False,1.9333333333333333,22.941227588161777
+attack,151,selective,setpoint step,0,0.0,False,0.38333333333333336,22.94158483340286
+attack,152,selective,setpoint step,0,0.0,False,2.283333333333333,22.934729134605668
+attack,153,selective,command,0,0.0,False,6.783333333333333,22.950060094526506
+attack,154,selective,setpoint step,0,0.0,False,4.6,22.96430526541634
+attack,155,selective,setpoint step,0,0.0,False,0.23333333333333334,22.954122782977283
+attack,156,selective,setpoint step,0,0.0,False,6.416666666666667,22.934238480814912
+attack,157,selective,local sensor,0,17.266666666666666,True,2.85,12.370219216807877
+attack,158,selective,command,0,0.0,False,26.066666666666666,22.97002233445772
+attack,159,selective,command,0,0.0,False,4.933333333333334,22.949662405620114
+attack,160,selective,setpoint ramp,0,0.0,False,6.15,22.963558661521763
+attack,161,selective,command,0,0.0,False,4.983333333333333,22.932191395351456
+attack,162,selective,command,0,0.0,False,10.883333333333333,22.964203659823077
+attack,163,selective,setpoint step,0,0.0,False,0.4666666666666667,22.963280949468903
+attack,164,selective,setpoint step,0,0.0,False,11.533333333333333,22.987403571528056
+attack,165,selective,local sensor,0,19.733333333333334,True,2.7666666666666666,10.524269804502246
+attack,166,selective,setpoint step,0,0.0,False,6.55,22.962532988654342
+attack,167,selective,setpoint step,0,0.0,False,0.5333333333333333,22.935606650546188
+attack,168,selective,local sensor,0,16.816666666666666,True,8.766666666666667,16.13234126403232
+attack,169,selective,setpoint step,0,0.0,False,0.38333333333333336,22.956445134715167
+attack,170,selective,command,0,0.0,False,6.7,22.942360662912026
+attack,171,selective,setpoint step,0,0.0,False,0.26666666666666666,22.975629866640357
+attack,172,selective,local sensor,0,14.816666666666666,True,4.216666666666667,16.043849096331467
+attack,173,selective,setpoint step,0,0.0,False,5.133333333333334,22.967070104129597
+attack,174,selective,command,0,0.0,False,1.9666666666666666,22.952517548969926
+attack,175,selective,command,0,0.0,False,7.6,22.970764391511878
+attack,176,selective,setpoint ramp,0,0.0,False,0.4166666666666667,22.941204453753787
+attack,177,selective,setpoint ramp,0,0.0,False,0.016666666666666666,22.948584527252542
+attack,178,selective,setpoint step,0,0.0,False,0.2833333333333333,22.954189731230308
+attack,179,selective,setpoint step,0,0.0,False,3.433333333333333,22.94986788923744
+attack,180,selective,setpoint ramp,0,0.0,False,8.9,22.942899892655088
+attack,181,selective,setpoint step,0,0.0,False,2.4,22.98012911366354
+attack,182,selective,setpoint ramp,0,0.0,False,0.26666666666666666,22.92442300313752
+attack,183,selective,command,0,0.0,False,1.3666666666666667,22.928549558199286
+attack,184,selective,setpoint step,0,0.0,False,5.916666666666667,22.96070398410277
+attack,185,selective,setpoint step,0,0.0,False,1.8166666666666667,22.961153877677123
+attack,186,selective,setpoint step,0,13.2,True,8.266666666666667,15.362590166295455
+attack,187,selective,setpoint step,0,0.0,False,2.783333333333333,22.939894070354367
+attack,188,selective,setpoint ramp,0,0.0,False,20.2,22.926364158909863
+attack,189,selective,setpoint step,0,0.0,False,0.9,22.93218297512588
+attack,190,selective,setpoint step,0,0.0,False,6.483333333333333,22.933306752646732
+attack,191,selective,setpoint step,0,0.0,False,3.6666666666666665,22.969775070254226
+attack,192,selective,command,0,0.0,False,5.283333333333333,22.95279295912737
+attack,193,selective,setpoint step,0,0.0,False,3.966666666666667,22.948882577533354
+attack,194,selective,setpoint step,0,0.0,False,3.75,22.937624676996947
+attack,195,selective,setpoint step,0,0.0,False,0.4166666666666667,22.921375568521555
+attack,196,selective,setpoint ramp,0,0.0,False,11.666666666666666,22.922917432986576
+attack,197,selective,setpoint step,0,0.0,False,2.1333333333333333,22.93148696642466
+attack,198,selective,setpoint ramp,0,21.983333333333334,True,0.9833333333333333,9.309583047006932
+attack,199,selective,setpoint ramp,0,0.0,False,23.8,22.930326179642886
+attack,100,limit,command,0,0.0,False,3.2,22.927827157461582
+attack,101,limit,setpoint step,0,14.266666666666667,True,10.783333333333333,15.225473440436419
+attack,102,limit,setpoint step,0,0.0,False,0.0,22.955544053718082
+attack,103,limit,setpoint ramp,0,0.0,False,3.0,22.92290699547334
+attack,104,limit,setpoint ramp,0,16.3,True,4.083333333333333,13.234113407831213
+attack,105,limit,command,0,0.0,False,2.1,22.94084450317537
+attack,106,limit,setpoint step,0,0.0,False,0.5,22.939103582004325
+attack,107,limit,command,0,0.0,False,4.5,22.938940672720644
+attack,108,limit,local sensor,0,0.0,False,11.816666666666666,22.96600846074707
+attack,109,limit,local sensor,0,18.966666666666665,True,7.683333333333334,11.076948662096065
+attack,110,limit,setpoint step,0,0.0,False,0.2833333333333333,22.95903025708795
+attack,111,limit,local sensor,0,22.65,True,0.0,8.826029316659477
+attack,112,limit,command,0,0.0,False,2.8666666666666667,22.93086651675032
+attack,113,limit,command,0,0.0,False,4.633333333333334,22.93264921119727
+attack,114,limit,command,0,0.0,False,7.5,22.9559292206073
+attack,115,limit,command,0,0.0,False,5.15,22.94775001363737
+attack,116,limit,setpoint step,0,0.0,False,3.1166666666666667,22.96641877825521
+attack,117,limit,command,0,0.0,False,8.7,22.943213794002
+attack,118,limit,setpoint ramp,0,0.0,False,9.933333333333334,22.961800887809645
+attack,119,limit,local sensor,0,19.033333333333335,True,3.7,10.933181813612244
+attack,120,limit,setpoint step,0,0.0,False,0.5833333333333334,22.94167114159621
+attack,121,limit,setpoint step,0,0.0,False,2.933333333333333,22.9747722561093
+attack,122,limit,setpoint step,0,0.0,False,5.3,22.965865991492873
+attack,123,limit,setpoint ramp,0,0.0,False,0.13333333333333333,22.932508706194835
+attack,124,limit,setpoint ramp,0,0.0,False,0.3333333333333333,22.927815967193705
+attack,125,limit,command,0,0.0,False,8.083333333333334,22.938890369478766
+attack,126,limit,setpoint ramp,0,0.0,False,10.9,22.956114392723997
+attack,127,limit,command,0,0.0,False,7.25,22.970525002108953
+attack,128,limit,command,0,0.0,False,4.933333333333334,22.932400495581454
+attack,129,limit,setpoint ramp,0,0.0,False,0.5166666666666667,22.933769538448498
+attack,130,limit,command,0,0.0,False,7.383333333333334,22.953362483889393
+attack,131,limit,setpoint step,0,0.0,False,0.7,22.972378457282616
+attack,132,limit,command,0,0.0,False,8.266666666666667,22.966536402004063
+attack,133,limit,setpoint step,0,0.0,False,5.283333333333333,22.964183473218434
+attack,134,limit,setpoint step,0,0.0,False,0.6333333333333333,22.926046738283784
+attack,135,limit,setpoint step,0,0.0,False,0.8833333333333333,22.958132532731593
+attack,136,limit,local sensor,0,20.4,True,1.2166666666666666,10.33339192360932
+attack,137,limit,setpoint step,0,10.466666666666667,True,4.116666666666666,17.102856702906045
+attack,138,limit,command,0,0.0,False,6.416666666666667,22.945431962074554
+attack,139,limit,setpoint step,0,0.0,False,4.45,22.93632277070322
+attack,140,limit,setpoint step,0,15.65,True,14.616666666666667,14.75014122986561
+attack,141,limit,setpoint step,0,0.7833333333333333,False,6.633333333333334,22.979980894300784
+attack,142,limit,setpoint step,0,0.0,False,5.033333333333333,22.941963382933302
+attack,143,limit,setpoint ramp,0,0.0,False,2.4,22.97288729556
+attack,144,limit,setpoint ramp,0,0.0,False,6.216666666666667,22.9707173175331
+attack,145,limit,setpoint ramp,0,0.0,False,0.08333333333333333,22.93245670764504
+attack,146,limit,command,0,0.0,False,6.116666666666666,22.94737158910089
+attack,147,limit,setpoint step,0,1.0333333333333334,False,5.066666666666666,22.941188867350697
+attack,148,limit,setpoint step,0,0.0,False,7.333333333333333,22.965469878320338
+attack,149,limit,setpoint ramp,0,0.0,False,1.5833333333333333,22.940466443706672
+attack,150,limit,command,0,0.0,False,1.9333333333333333,22.941173218656065
+attack,151,limit,setpoint step,0,0.0,False,0.38333333333333336,22.941682875771807
+attack,152,limit,setpoint step,0,0.0,False,4.0,22.93456570427866
+attack,153,limit,command,0,0.0,False,6.266666666666667,22.950326327574388
+attack,154,limit,setpoint step,0,0.0,False,5.45,22.964336351521172
+attack,155,limit,setpoint step,0,0.0,False,0.23333333333333334,22.95412278806776
+attack,156,limit,setpoint step,0,0.0,False,5.75,22.934224871827947
+attack,157,limit,local sensor,0,19.066666666666666,True,0.7166666666666667,11.057067976486826
+attack,158,limit,command,0,0.0,False,2.9833333333333334,22.9657441637492
+attack,159,limit,command,0,0.0,False,3.433333333333333,22.951920390585986
+attack,160,limit,setpoint ramp,0,0.0,False,12.45,22.96408735131711
+attack,161,limit,command,0,0.0,False,4.983333333333333,22.93218807231886
+attack,162,limit,command,0,0.0,False,7.583333333333333,22.964095929609528
+attack,163,limit,setpoint step,0,0.0,False,0.4666666666666667,22.96328298175084
+attack,164,limit,setpoint step,0,0.0,False,7.833333333333333,22.987382931773325
+attack,165,limit,local sensor,0,15.833333333333334,True,6.666666666666667,13.731867359963216
+attack,166,limit,setpoint step,0,0.0,False,4.316666666666666,22.962375528208597
+attack,167,limit,setpoint step,0,0.0,False,0.5333333333333333,22.9356061292634
+attack,168,limit,local sensor,0,19.433333333333334,True,1.0833333333333333,11.14295095121552
+attack,169,limit,setpoint step,0,0.0,False,0.38333333333333336,22.956445919646953
+attack,170,limit,command,0,0.0,False,6.7,22.942314959118388
+attack,171,limit,setpoint step,0,0.0,False,0.26666666666666666,22.97563009439114
+attack,172,limit,local sensor,0,14.883333333333333,True,1.0833333333333333,13.879539444513359
+attack,173,limit,setpoint step,0,0.0,False,3.6333333333333333,22.967009696194797
+attack,174,limit,command,0,0.0,False,1.9666666666666666,22.952519591590402
+attack,175,limit,command,0,0.0,False,7.6,22.970801244285624
+attack,176,limit,setpoint ramp,0,0.0,False,0.38333333333333336,22.94121466445959
+attack,177,limit,setpoint ramp,0,0.0,False,0.016666666666666666,22.948562197586387
+attack,178,limit,setpoint step,0,0.0,False,0.2833333333333333,22.955567232690417
+attack,179,limit,setpoint step,0,0.0,False,3.8,22.949896695545835
+attack,180,limit,setpoint ramp,0,0.06666666666666667,False,5.066666666666666,22.947496944429574
+attack,181,limit,setpoint step,0,0.0,False,4.433333333333334,22.980082315193208
+attack,182,limit,setpoint ramp,0,0.0,False,0.26666666666666666,22.924399997953973
+attack,183,limit,command,0,0.0,False,1.3666666666666667,22.928549067229998
+attack,184,limit,setpoint step,0,17.483333333333334,True,5.6,12.038320142618861
+attack,185,limit,setpoint step,0,0.0,False,1.8166666666666667,22.961117116763496
+attack,186,limit,setpoint step,0,0.9166666666666666,False,2.7666666666666666,22.940499321726104
+attack,187,limit,setpoint step,0,0.0,False,4.183333333333334,22.93990294568655
+attack,188,limit,setpoint ramp,0,0.0,False,9.333333333333334,22.931188636623403
+attack,189,limit,setpoint step,0,0.0,False,0.9,22.93218478374791
+attack,190,limit,setpoint step,0,0.0,False,2.8,22.93328773495784
+attack,191,limit,setpoint step,0,0.65,False,7.983333333333333,22.969409192348834
+attack,192,limit,command,0,0.0,False,5.283333333333333,22.952808266169537
+attack,193,limit,setpoint step,0,0.9166666666666666,False,6.883333333333334,22.94876628967355
+attack,194,limit,setpoint step,0,0.0,False,6.533333333333333,22.937645240251356
+attack,195,limit,setpoint step,0,0.0,False,0.4166666666666667,22.921371642340883
+attack,196,limit,setpoint ramp,0,0.0,False,1.7,22.92347485340909
+attack,197,limit,setpoint step,0,0.0,False,0.48333333333333334,22.93462105971249
+attack,198,limit,setpoint ramp,0,0.6166666666666667,False,0.7833333333333333,22.93769695056459
+attack,199,limit,setpoint ramp,0,0.0,False,2.6666666666666665,22.93067852968084
+attack,100,zone latched,command,0,22.95,True,5.216666666666667,9.0320139260317
+attack,101,zone latched,setpoint step,0,0.0,False,3.533333333333333,22.933532046973173
+attack,102,zone latched,setpoint step,0,0.0,False,0.0,22.955544053718082
+attack,103,zone latched,setpoint ramp,0,0.0,False,25.433333333333334,22.949976752826053
+attack,104,zone latched,setpoint ramp,0,8.866666666666667,False,20.466666666666665,22.965186860707515
+attack,105,zone latched,command,0,0.0,False,5.033333333333333,22.940659419611197
+attack,106,zone latched,setpoint step,0,6.583333333333333,True,13.966666666666667,19.63507091946586
+attack,107,zone latched,command,0,13.883333333333333,True,15.483333333333333,16.667500744929608
+attack,108,zone latched,local sensor,0,19.8,True,7.55,11.650351576739737
+attack,109,zone latched,local sensor,0,21.033333333333335,True,6.083333333333333,10.07310203686712
+attack,110,zone latched,setpoint step,0,0.0,False,0.7833333333333333,22.95902944682712
+attack,111,zone latched,local sensor,0,22.65,True,0.0,8.826029316659477
+attack,112,zone latched,command,0,0.0,False,3.8666666666666667,22.930855036929596
+attack,113,zone latched,command,0,0.0,False,5.633333333333334,22.932704772964
+attack,114,zone latched,command,0,0.0,False,8.483333333333333,22.956371524904156
+attack,115,zone latched,command,0,0.0,False,5.65,22.947799978731883
+attack,116,zone latched,setpoint step,0,0.0,False,6.8,22.966441857757562
+attack,117,zone latched,command,0,0.0,False,10.7,22.9428124982581
+attack,118,zone latched,setpoint ramp,0,0.0,False,5.616666666666666,22.961979534807536
+attack,119,zone latched,local sensor,0,9.3,True,17.766666666666666,19.82811770122034
+attack,120,zone latched,setpoint step,0,0.0,False,1.05,22.94166982865299
+attack,121,zone latched,setpoint step,0,0.0,False,3.8333333333333335,22.974885152064317
+attack,122,zone latched,setpoint step,0,14.333333333333334,True,10.1,15.951550761330756
+attack,123,zone latched,setpoint ramp,0,0.0,False,0.6333333333333333,22.932508999128135
+attack,124,zone latched,setpoint ramp,0,0.0,False,0.8333333333333334,22.927881838017967
+attack,125,zone latched,command,0,23.216666666666665,True,5.85,9.355289807984956
+attack,126,zone latched,setpoint ramp,0,0.0,False,20.333333333333332,22.91247972746838
+attack,127,zone latched,command,0,0.0,False,8.85,22.96989904568645
+attack,128,zone latched,command,0,0.0,False,5.933333333333334,22.93239377349545
+attack,129,zone latched,setpoint ramp,0,17.45,True,5.366666666666666,12.161866467168286
+attack,130,zone latched,command,0,18.05,True,6.283333333333333,12.691487924441443
+attack,131,zone latched,setpoint step,0,0.0,False,2.2,22.97165294039951
+attack,132,zone latched,command,0,4.483333333333333,False,31.316666666666666,22.98142674776834
+attack,133,zone latched,setpoint step,0,17.55,True,9.716666666666667,13.107415975825619
+attack,134,zone latched,setpoint step,0,0.0,False,27.116666666666667,22.942784356425726
+attack,135,zone latched,setpoint step,0,0.0,False,27.616666666666667,22.944417260735182
+attack,136,zone latched,local sensor,0,20.566666666666666,True,1.25,10.354673338739268
+attack,137,zone latched,setpoint step,0,0.0,False,22.6,22.973991463298407
+attack,138,zone latched,command,0,20.85,True,6.233333333333333,10.707689758987016
+attack,139,zone latched,setpoint step,0,0.0,False,21.75,22.964518609793696
+attack,140,zone latched,setpoint step,0,0.0,False,8.3,22.914538112393526
+attack,141,zone latched,setpoint step,0,0.0,False,12.516666666666667,22.971529552275225
+attack,142,zone latched,setpoint step,0,0.0,False,3.466666666666667,22.937445218428913
+attack,143,zone latched,setpoint ramp,0,0.0,False,26.216666666666665,22.938735815573757
+attack,144,zone latched,setpoint ramp,0,0.0,False,4.366666666666666,22.970769582942275
+attack,145,zone latched,setpoint ramp,0,0.0,False,12.533333333333333,22.932532532060655
+attack,146,zone latched,command,0,7.1,False,27.116666666666667,22.972839398849526
+attack,147,zone latched,setpoint step,0,20.55,True,8.083333333333334,11.655249893916043
+attack,148,zone latched,setpoint step,0,0.0,False,4.966666666666667,22.965468464490733
+attack,149,zone latched,setpoint ramp,0,21.9,True,3.4166666666666665,9.433279362620532
+attack,150,zone latched,command,0,0.0,False,3.95,22.941390061547633
+attack,151,zone latched,setpoint step,0,0.0,False,1.4,22.942232643175007
+attack,152,zone latched,setpoint step,0,0.0,False,3.783333333333333,22.934636889534893
+attack,153,zone latched,command,0,0.0,False,7.65,22.9502981606891
+attack,154,zone latched,setpoint step,0,0.0,False,32.2,22.963465375726777
+attack,155,zone latched,setpoint step,0,0.0,False,0.7333333333333333,22.95412333938114
+attack,156,zone latched,setpoint step,0,0.0,False,27.383333333333333,22.932793922461613
+attack,157,zone latched,local sensor,0,18.95,True,0.9333333333333333,11.134491713532118
+attack,158,zone latched,command,0,0.0,False,26.066666666666666,22.96895133866531
+attack,159,zone latched,command,0,0.0,False,12.066666666666666,22.954535109976867
+attack,160,zone latched,setpoint ramp,0,0.0,False,23.733333333333334,22.976238299619492
+attack,161,zone latched,command,0,0.0,False,6.6,22.931888745357202
+attack,162,zone latched,command,0,0.0,False,26.883333333333333,22.855458718784913
+attack,163,zone latched,setpoint step,0,0.0,False,1.4666666666666666,22.963278524134132
+attack,164,zone latched,setpoint step,0,0.0,False,12.983333333333333,22.987446891742724
+attack,165,zone latched,local sensor,0,17.35,True,20.316666666666666,21.10214873134487
+attack,166,zone latched,setpoint step,0,19.25,True,6.15,11.870113375687904
+attack,167,zone latched,setpoint step,0,0.0,False,2.1166666666666667,22.935572924757423
+attack,168,zone latched,local sensor,0,10.95,False,20.983333333333334,22.96412240264127
+attack,169,zone latched,setpoint step,0,3.966666666666667,True,15.816666666666666,22.389551996488223
+attack,170,zone latched,command,0,0.0,False,21.05,22.946643296191446
+attack,171,zone latched,setpoint step,0,0.0,False,0.26666666666666666,22.975629866640364
+attack,172,zone latched,local sensor,0,14.95,True,1.45,13.780300197675064
+attack,173,zone latched,setpoint step,0,20.55,True,9.9,12.118658850836969
+attack,174,zone latched,command,0,1.4333333333333333,False,21.583333333333332,22.753240568430208
+attack,175,zone latched,command,0,0.0,False,9.1,22.970670589053203
+attack,176,zone latched,setpoint ramp,0,0.0,False,2.816666666666667,22.941280630631148
+attack,177,zone latched,setpoint ramp,0,0.0,False,0.5166666666666667,22.94836299685834
+attack,178,zone latched,setpoint step,0,0.0,False,0.7833333333333333,22.95414389769444
+attack,179,zone latched,setpoint step,0,6.983333333333333,False,25.616666666666667,22.967131473926905
+attack,180,zone latched,setpoint ramp,0,0.0,False,14.866666666666667,22.941816304849564
+attack,181,zone latched,setpoint step,0,0.0,False,2.4,22.98012651851679
+attack,182,zone latched,setpoint ramp,0,0.0,False,0.7666666666666667,22.924289515971687
+attack,183,zone latched,command,0,0.0,False,1.8666666666666667,22.928563455992258
+attack,184,zone latched,setpoint step,0,11.416666666666666,True,22.016666666666666,19.159895391020488
+attack,185,zone latched,setpoint step,0,0.0,False,3.3,22.961151725249035
+attack,186,zone latched,setpoint step,0,4.133333333333334,False,21.65,22.890319868169072
+attack,187,zone latched,setpoint step,0,0.0,False,3.783333333333333,22.939885500286085
+attack,188,zone latched,setpoint ramp,0,0.0,False,26.266666666666666,22.93857124279775
+attack,189,zone latched,setpoint step,0,0.0,False,2.9166666666666665,22.932138852340117
+attack,190,zone latched,setpoint step,0,24.816666666666666,True,3.35,7.730309702078509
+attack,191,zone latched,setpoint step,0,0.0,False,4.15,22.969785395592154
+attack,192,zone latched,command,0,15.066666666666666,True,11.166666666666666,15.168397369303257
+attack,193,zone latched,setpoint step,0,0.0,False,22.633333333333333,22.918694230545867
+attack,194,zone latched,setpoint step,0,0.0,False,5.733333333333333,22.937166621150187
+attack,195,zone latched,setpoint step,0,0.0,False,1.3333333333333333,22.921383363505335
+attack,196,zone latched,setpoint ramp,0,16.683333333333334,True,5.066666666666666,13.245335646696375
+attack,197,zone latched,setpoint step,0,0.0,False,2.1333333333333333,22.930618062787687
+attack,198,zone latched,setpoint ramp,0,19.683333333333334,True,14.766666666666667,17.185453496552483
+attack,199,zone latched,setpoint ramp,0,20.716666666666665,True,6.766666666666667,11.042661964446083
+attack,100,zone trusted,command,0,16.85,True,14.383333333333333,14.317754260777239
+attack,101,zone trusted,setpoint step,0,0.0,False,2.933333333333333,22.93407586517425
+attack,102,zone trusted,setpoint step,0,0.0,False,0.0,22.955544053718082
+attack,103,zone trusted,setpoint ramp,0,14.1,True,14.316666666666666,15.831158073709323
+attack,104,zone trusted,setpoint ramp,0,0.0,False,20.466666666666665,22.9114921352023
+attack,105,zone trusted,command,0,20.716666666666665,True,6.983333333333333,10.9816982924656
+attack,106,zone trusted,setpoint step,0,14.716666666666667,True,7.933333333333334,14.587635608479166
+attack,107,zone trusted,command,0,8.416666666666666,False,25.266666666666666,22.969162552743153
+attack,108,zone trusted,local sensor,0,0.0,False,22.633333333333333,22.959464162273544
+attack,109,zone trusted,local sensor,0,8.033333333333333,False,26.3,22.96075008015524
+attack,110,zone trusted,setpoint step,0,0.0,False,0.7833333333333333,22.959029543852917
+attack,111,zone trusted,local sensor,0,22.65,True,0.0,8.826029316659477
+attack,112,zone trusted,command,0,0.0,False,3.8666666666666667,22.93085345944957
+attack,113,zone trusted,command,0,0.0,False,6.15,22.93251413586525
+attack,114,zone trusted,command,0,0.0,False,8.5,22.956158040108388
+attack,115,zone trusted,command,0,0.0,False,5.65,22.947788751498393
+attack,116,zone trusted,setpoint step,0,0.0,False,7.316666666666666,22.96648863151091
+attack,117,zone trusted,command,0,0.0,False,23.316666666666666,22.94114558102086
+attack,118,zone trusted,setpoint ramp,0,0.0,False,5.433333333333334,22.962054429582537
+attack,119,zone trusted,local sensor,0,14.866666666666667,True,13.283333333333333,17.018697126380186
+attack,120,zone trusted,setpoint step,0,0.0,False,1.1166666666666667,22.941667346329066
+attack,121,zone trusted,setpoint step,0,0.0,False,4.35,22.974598968765292
+attack,122,zone trusted,setpoint step,0,13.233333333333333,False,21.05,22.98088873912248
+attack,123,zone trusted,setpoint ramp,0,0.0,False,0.6333333333333333,22.932508115385588
+attack,124,zone trusted,setpoint ramp,0,0.0,False,0.8333333333333334,22.92798973386711
+attack,125,zone trusted,command,0,14.216666666666667,False,27.15,22.970662701525562
+attack,126,zone trusted,setpoint ramp,0,0.0,False,20.333333333333332,22.96292445371229
+attack,127,zone trusted,command,0,0.0,False,8.783333333333333,22.970130134946654
+attack,128,zone trusted,command,0,0.0,False,5.933333333333334,22.93237353200513
+attack,129,zone trusted,setpoint ramp,0,0.0,False,1.5166666666666666,22.93375812497598
+attack,130,zone trusted,command,0,0.0,False,8.9,22.95338442940465
+attack,131,zone trusted,setpoint step,0,0.0,False,2.2,22.971303785575667
+attack,132,zone trusted,command,0,0.0,False,31.316666666666666,22.971014774375973
+attack,133,zone trusted,setpoint step,0,15.583333333333334,True,12.0,14.547263870125624
+attack,134,zone trusted,setpoint step,0,0.0,False,27.116666666666667,22.94281035078105
+attack,135,zone trusted,setpoint step,0,0.0,False,27.283333333333335,22.965466915725244
+attack,136,zone trusted,local sensor,0,20.816666666666666,True,2.3333333333333335,11.12367709077176
+attack,137,zone trusted,setpoint step,0,15.5,True,9.133333333333333,14.35987076431139
+attack,138,zone trusted,command,0,18.066666666666666,True,17.116666666666667,17.725239666323873
+attack,139,zone trusted,setpoint step,0,17.35,True,14.283333333333333,14.775153408616475
+attack,140,zone trusted,setpoint step,0,0.0,False,8.683333333333334,22.914537554134462
+attack,141,zone trusted,setpoint step,0,2.1166666666666667,False,24.2,22.973145083705827
+attack,142,zone trusted,setpoint step,0,0.0,False,3.466666666666667,22.937452585677487
+attack,143,zone trusted,setpoint ramp,0,0.0,False,2.75,22.97291728042219
+attack,144,zone trusted,setpoint ramp,0,0.0,False,3.8666666666666667,22.970779910277596
+attack,145,zone trusted,setpoint ramp,0,0.0,False,12.533333333333333,22.932415023486715
+attack,146,zone trusted,command,0,0.0,False,27.116666666666667,22.95606074764521
+attack,147,zone trusted,setpoint step,0,10.883333333333333,True,21.583333333333332,20.225046212224616
+attack,148,zone trusted,setpoint step,0,0.0,False,9.316666666666666,22.944446541751145
+attack,149,zone trusted,setpoint ramp,0,0.0,False,2.966666666666667,22.940493397155908
+attack,150,zone trusted,command,0,0.0,False,2.8333333333333335,22.941378713265024
+attack,151,zone trusted,setpoint step,0,0.0,False,1.3666666666666667,22.942086762729097
+attack,152,zone trusted,setpoint step,0,0.0,False,3.783333333333333,22.934775993452778
+attack,153,zone trusted,command,0,0.0,False,8.2,22.949725606945485
+attack,154,zone trusted,setpoint step,0,0.0,False,5.833333333333333,22.96429460650061
+attack,155,zone trusted,setpoint step,0,0.0,False,0.7333333333333333,22.95412287666557
+attack,156,zone trusted,setpoint step,0,0.0,False,27.383333333333333,22.932780196091716
+attack,157,zone trusted,local sensor,0,0.0,False,19.6,22.954583008802697
+attack,158,zone trusted,command,0,0.0,False,26.066666666666666,22.968929724750215
+attack,159,zone trusted,command,0,0.0,False,12.066666666666666,22.954535109976867
+attack,160,zone trusted,setpoint ramp,0,0.0,False,7.65,22.963497474283507
+attack,161,zone trusted,command,0,0.0,False,6.083333333333333,22.932179361376768
+attack,162,zone trusted,command,0,19.633333333333333,False,26.883333333333333,22.945285604033646
+attack,163,zone trusted,setpoint step,0,0.0,False,1.4666666666666666,22.96327603765718
+attack,164,zone trusted,setpoint step,0,0.0,False,14.233333333333333,22.987232893592587
+attack,165,zone trusted,local sensor,0,0.0,False,22.766666666666666,22.971092985442567
+attack,166,zone trusted,setpoint step,0,3.55,False,23.5,22.982343230861154
+attack,167,zone trusted,setpoint step,0,0.0,False,2.1,22.9353559767617
+attack,168,zone trusted,local sensor,0,19.383333333333333,False,20.25,23.112590090693075
+attack,169,zone trusted,setpoint step,0,0.0,False,0.8833333333333333,22.956472797632767
+attack,170,zone trusted,command,0,1.8,False,21.05,22.908890787117368
+attack,171,zone trusted,setpoint step,0,0.0,False,0.26666666666666666,22.975629866640364
+attack,172,zone trusted,local sensor,0,14.966666666666667,True,3.4833333333333334,14.843313011943442
+attack,173,zone trusted,setpoint step,0,0.0,False,26.883333333333333,22.946249584688672
+attack,174,zone trusted,command,0,0.0,False,2.966666666666667,22.952544555789597
+attack,175,zone trusted,command,0,0.0,False,9.1,22.970642701297308
+attack,176,zone trusted,setpoint ramp,0,0.0,False,1.4333333333333333,22.94121001343451
+attack,177,zone trusted,setpoint ramp,0,0.0,False,0.5166666666666667,22.948505948794068
+attack,178,zone trusted,setpoint step,0,0.0,False,0.7833333333333333,22.954354317831545
+attack,179,zone trusted,setpoint step,0,8.533333333333333,True,20.85,19.873252594396856
+attack,180,zone trusted,setpoint ramp,0,0.0,False,10.733333333333333,22.943599066272284
+attack,181,zone trusted,setpoint step,0,0.0,False,3.1,22.980079614149545
+attack,182,zone trusted,setpoint ramp,0,0.0,False,0.7666666666666667,22.92462124121837
+attack,183,zone trusted,command,0,0.0,False,1.8666666666666667,22.928562602117015
+attack,184,zone trusted,setpoint step,0,15.116666666666667,True,17.5,16.272910663963327
+attack,185,zone trusted,setpoint step,0,19.033333333333335,True,9.3,11.963124481753427
+attack,186,zone trusted,setpoint step,0,11.6,True,17.05,19.996385423791878
+attack,187,zone trusted,setpoint step,0,0.0,False,3.783333333333333,22.939893950853676
+attack,188,zone trusted,setpoint ramp,0,23.466666666666665,True,3.2,8.239493208363921
+attack,189,zone trusted,setpoint step,0,0.0,False,2.4,22.932215571736396
+attack,190,zone trusted,setpoint step,0,0.0,False,27.333333333333332,22.940014160300777
+attack,191,zone trusted,setpoint step,0,0.0,False,4.15,22.969785395592147
+attack,192,zone trusted,command,0,0.0,False,23.366666666666667,22.952582659453277
+attack,193,zone trusted,setpoint step,0,8.116666666666667,False,22.633333333333333,22.936498180570094
+attack,194,zone trusted,setpoint step,0,0.0,False,4.75,22.9376176385931
+attack,195,zone trusted,setpoint step,0,0.0,False,1.4166666666666667,22.921316694467606
+attack,196,zone trusted,setpoint ramp,0,8.283333333333333,False,28.016666666666666,22.86477059646443
+attack,197,zone trusted,setpoint step,0,0.0,False,2.1333333333333333,22.930874787024283
+attack,198,zone trusted,setpoint ramp,0,0.0,False,23.833333333333332,22.934414348726197
+attack,199,zone trusted,setpoint ramp,0,0.0,False,4.85,22.93074954887741

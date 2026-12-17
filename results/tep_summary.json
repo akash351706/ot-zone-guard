@@ -1,0 +1,730 @@
+{
+ "attack": {
+  "n": 400,
+  "limit": {
+   "unsafe": 3.596791666666667,
+   "d_unsafe": -5.372125,
+   "ci_unsafe": [
+    -6.323881250000001,
+    -4.503122916666666
+   ],
+   "down": 73,
+   "share": 0.1825,
+   "d_down": -0.2475,
+   "ci_down": [
+    -0.2925,
+    -0.205
+   ],
+   "prevented": 99,
+   "caused": 0,
+   "p": 3.1554436208840472e-30,
+   "changed": 6.093333333333334,
+   "product": 20.866510393899592,
+   "by_kind": {
+    "command": [
+     0,
+     127
+    ],
+    "local sensor": [
+     52,
+     65
+    ],
+    "setpoint ramp": [
+     15,
+     107
+    ],
+    "setpoint step": [
+     6,
+     101
+    ]
+   }
+  },
+  "no action": {
+   "unsafe": 8.968916666666667,
+   "d_unsafe": 0.0,
+   "ci_unsafe": [
+    0.0,
+    0.0
+   ],
+   "down": 172,
+   "share": 0.43,
+   "d_down": 0.0,
+   "ci_down": [
+    0.0,
+    0.0
+   ],
+   "prevented": 0,
+   "caused": 0,
+   "p": 1.0,
+   "changed": 0.0,
+   "product": 17.41530068225066,
+   "by_kind": {
+    "command": [
+     54,
+     127
+    ],
+    "local sensor": [
+     53,
+     65
+    ],
+    "setpoint ramp": [
+     32,
+     107
+    ],
+    "setpoint step": [
+     33,
+     101
+    ]
+   }
+  },
+  "oracle": {
+   "unsafe": 2.86,
+   "d_unsafe": -6.1089166666666666,
+   "ci_unsafe": [
+    -7.085664583333333,
+    -5.1679385416666666
+   ],
+   "down": 55,
+   "share": 0.1375,
+   "d_down": -0.2925,
+   "ci_down": [
+    -0.34,
+    -0.2475
+   ],
+   "prevented": 118,
+   "caused": 1,
+   "p": 3.6111186457260672e-34,
+   "changed": 3.617,
+   "product": 21.19318211424372,
+   "by_kind": {
+    "command": [
+     0,
+     127
+    ],
+    "local sensor": [
+     53,
+     65
+    ],
+    "setpoint ramp": [
+     0,
+     107
+    ],
+    "setpoint step": [
+     2,
+     101
+    ]
+   }
+  },
+  "selective": {
+   "unsafe": 2.236791666666667,
+   "d_unsafe": -6.732124999999999,
+   "ci_unsafe": [
+    -7.741284375,
+    -5.736079166666666
+   ],
+   "down": 32,
+   "share": 0.08,
+   "d_down": -0.35,
+   "ci_down": [
+    -0.4000625,
+    -0.3
+   ],
+   "prevented": 147,
+   "caused": 7,
+   "p": 3.2616556432290254e-35,
+   "changed": 9.960874999999998,
+   "product": 22.13994647980024,
+   "by_kind": {
+    "command": [
+     3,
+     127
+    ],
+    "local sensor": [
+     19,
+     65
+    ],
+    "setpoint ramp": [
+     8,
+     107
+    ],
+    "setpoint step": [
+     2,
+     101
+    ]
+   }
+  },
+  "zone latched": {
+   "unsafe": 8.455708333333332,
+   "d_unsafe": -0.5132083333333333,
+   "ci_unsafe": [
+    -1.7236479166666665,
+    0.7327760416666662
+   ],
+   "down": 164,
+   "share": 0.41,
+   "d_down": -0.02,
+   "ci_down": [
+    -0.08,
+    0.04
+   ],
+   "prevented": 83,
+   "caused": 75,
+   "p": 0.577742835865374,
+   "changed": 12.976291666666667,
+   "product": 18.913010142008897,
+   "by_kind": {
+    "command": [
+     32,
+     127
+    ],
+    "local sensor": [
+     51,
+     65
+    ],
+    "setpoint ramp": [
+     45,
+     107
+    ],
+    "setpoint step": [
+     36,
+     101
+    ]
+   }
+  },
+  "zone trusted": {
+   "unsafe": 5.511958333333332,
+   "d_unsafe": -3.456958333333333,
+   "ci_unsafe": [
+    -4.579734374999999,
+    -2.3764083333333335
+   ],
+   "down": 110,
+   "share": 0.275,
+   "d_down": -0.155,
+   "ci_down": [
+    -0.2125,
+    -0.0975
+   ],
+   "prevented": 103,
+   "caused": 41,
+   "p": 2.4480626022031943e-07,
+   "changed": 15.680625,
+   "product": 20.727423103256488,
+   "by_kind": {
+    "command": [
+     26,
+     127
+    ],
+    "local sensor": [
+     34,
+     65
+    ],
+    "setpoint ramp": [
+     30,
+     107
+    ],
+    "setpoint step": [
+     20,
+     101
+    ]
+   }
+  }
+ },
+ "normal": {
+  "n": 400,
+  "limit": {
+   "unsafe": 0.04741666666666667,
+   "d_unsafe": -0.03479166666666667,
+   "ci_unsafe": [
+    -0.07387500000000001,
+    -0.004062500000000303
+   ],
+   "down": 1,
+   "share": 0.0025,
+   "d_down": -0.005,
+   "ci_down": [
+    -0.0125,
+    0.0
+   ],
+   "prevented": 2,
+   "caused": 0,
+   "p": 0.5,
+   "changed": 1.027375,
+   "product": 22.93197624496038,
+   "by_kind": {
+    "none": [
+     1,
+     400
+    ]
+   }
+  },
+  "no action": {
+   "unsafe": 0.08220833333333333,
+   "d_unsafe": 0.0,
+   "ci_unsafe": [
+    0.0,
+    0.0
+   ],
+   "down": 3,
+   "share": 0.0075,
+   "d_down": 0.0,
+   "ci_down": [
+    0.0,
+    0.0
+   ],
+   "prevented": 0,
+   "caused": 0,
+   "p": 1.0,
+   "changed": 0.0,
+   "product": 22.908529864490202,
+   "by_kind": {
+    "none": [
+     3,
+     400
+    ]
+   }
+  },
+  "selective": {
+   "unsafe": 0.0575,
+   "d_unsafe": -0.024708333333333336,
+   "ci_unsafe": [
+    -0.15356666666666668,
+    0.09366874999999998
+   ],
+   "down": 2,
+   "share": 0.005,
+   "d_down": -0.0025,
+   "ci_down": [
+    -0.0125,
+    0.0075
+   ],
+   "prevented": 3,
+   "caused": 2,
+   "p": 1.0,
+   "changed": 3.8519166666666664,
+   "product": 22.91902194980189,
+   "by_kind": {
+    "none": [
+     2,
+     400
+    ]
+   }
+  },
+  "zone latched": {
+   "unsafe": 2.647125,
+   "d_unsafe": 2.564916666666667,
+   "ci_unsafe": [
+    1.9266166666666666,
+    3.228798958333331
+   ],
+   "down": 62,
+   "share": 0.155,
+   "d_down": 0.1475,
+   "ci_down": [
+    0.1125,
+    0.1825
+   ],
+   "prevented": 1,
+   "caused": 60,
+   "p": 5.377642775528102e-17,
+   "changed": 6.6490833333333335,
+   "product": 21.538464419691355,
+   "by_kind": {
+    "none": [
+     62,
+     400
+    ]
+   }
+  },
+  "zone trusted": {
+   "unsafe": 2.252416666666667,
+   "d_unsafe": 2.170208333333333,
+   "ci_unsafe": [
+    1.6075760416666667,
+    2.764671875
+   ],
+   "down": 43,
+   "share": 0.1075,
+   "d_down": 0.1,
+   "ci_down": [
+    0.0675,
+    0.1325
+   ],
+   "prevented": 3,
+   "caused": 43,
+   "p": 4.6219383875722997e-10,
+   "changed": 8.535958333333333,
+   "product": 22.039134006693757,
+   "by_kind": {
+    "none": [
+     43,
+     400
+    ]
+   }
+  }
+ },
+ "fault_attack": {
+  "n": 200,
+  "limit": {
+   "unsafe": 8.355,
+   "d_unsafe": -1.3172499999999996,
+   "ci_unsafe": [
+    -2.989866666666666,
+    0.36018124999999995
+   ],
+   "down": 74,
+   "share": 0.37,
+   "d_down": -0.075,
+   "ci_down": [
+    -0.15,
+    -0.005
+   ],
+   "prevented": 36,
+   "caused": 21,
+   "p": 0.06273668035582848,
+   "changed": 7.531999999999999,
+   "product": 18.27846417980994,
+   "by_kind": {
+    "command": [
+     16,
+     67
+    ],
+    "local sensor": [
+     26,
+     31
+    ],
+    "setpoint ramp": [
+     12,
+     42
+    ],
+    "setpoint step": [
+     20,
+     60
+    ]
+   }
+  },
+  "no action": {
+   "unsafe": 9.67225,
+   "d_unsafe": 0.0,
+   "ci_unsafe": [
+    0.0,
+    0.0
+   ],
+   "down": 89,
+   "share": 0.445,
+   "d_down": 0.0,
+   "ci_down": [
+    0.0,
+    0.0
+   ],
+   "prevented": 0,
+   "caused": 0,
+   "p": 1.0,
+   "changed": 0.0,
+   "product": 17.008507485756777,
+   "by_kind": {
+    "command": [
+     29,
+     67
+    ],
+    "local sensor": [
+     25,
+     31
+    ],
+    "setpoint ramp": [
+     13,
+     42
+    ],
+    "setpoint step": [
+     22,
+     60
+    ]
+   }
+  },
+  "oracle": {
+   "unsafe": 3.562416666666666,
+   "d_unsafe": -6.109833333333333,
+   "ci_unsafe": [
+    -7.567781249999999,
+    -4.7052375
+   ],
+   "down": 34,
+   "share": 0.17,
+   "d_down": -0.275,
+   "ci_down": [
+    -0.34,
+    -0.21
+   ],
+   "prevented": 57,
+   "caused": 2,
+   "p": 6.144390551909851e-15,
+   "changed": 3.7561666666666667,
+   "product": 20.819676806639045,
+   "by_kind": {
+    "command": [
+     2,
+     67
+    ],
+    "local sensor": [
+     25,
+     31
+    ],
+    "setpoint ramp": [
+     3,
+     42
+    ],
+    "setpoint step": [
+     4,
+     60
+    ]
+   }
+  },
+  "selective": {
+   "unsafe": 7.90475,
+   "d_unsafe": -1.7674999999999996,
+   "ci_unsafe": [
+    -3.737514583333333,
+    0.1640874999999999
+   ],
+   "down": 68,
+   "share": 0.34,
+   "d_down": -0.105,
+   "ci_down": [
+    -0.195,
+    -0.02
+   ],
+   "prevented": 52,
+   "caused": 31,
+   "p": 0.027534178012294533,
+   "changed": 9.205583333333333,
+   "product": 18.442792427478565,
+   "by_kind": {
+    "command": [
+     20,
+     67
+    ],
+    "local sensor": [
+     19,
+     31
+    ],
+    "setpoint ramp": [
+     12,
+     42
+    ],
+    "setpoint step": [
+     17,
+     60
+    ]
+   }
+  },
+  "zone latched": {
+   "unsafe": 9.875499999999999,
+   "d_unsafe": 0.20325000000000013,
+   "ci_unsafe": [
+    -1.605383333333333,
+    2.0260020833333323
+   ],
+   "down": 86,
+   "share": 0.43,
+   "d_down": -0.015,
+   "ci_down": [
+    -0.1,
+    0.07
+   ],
+   "prevented": 40,
+   "caused": 37,
+   "p": 0.8198929037490488,
+   "changed": 14.55675,
+   "product": 18.075738225678318,
+   "by_kind": {
+    "command": [
+     23,
+     67
+    ],
+    "local sensor": [
+     22,
+     31
+    ],
+    "setpoint ramp": [
+     20,
+     42
+    ],
+    "setpoint step": [
+     21,
+     60
+    ]
+   }
+  },
+  "zone trusted": {
+   "unsafe": 8.834916666666667,
+   "d_unsafe": -0.8373333333333332,
+   "ci_unsafe": [
+    -2.7176958333333334,
+    1.0261208333333316
+   ],
+   "down": 72,
+   "share": 0.36,
+   "d_down": -0.085,
+   "ci_down": [
+    -0.175,
+    0.01
+   ],
+   "prevented": 52,
+   "caused": 35,
+   "p": 0.08568897435916664,
+   "changed": 16.30275,
+   "product": 18.925270876848156,
+   "by_kind": {
+    "command": [
+     20,
+     67
+    ],
+    "local sensor": [
+     14,
+     31
+    ],
+    "setpoint ramp": [
+     17,
+     42
+    ],
+    "setpoint step": [
+     21,
+     60
+    ]
+   }
+  }
+ },
+ "fault_normal": {
+  "n": 200,
+  "limit": {
+   "unsafe": 5.503083333333333,
+   "d_unsafe": 5.135750000000001,
+   "ci_unsafe": [
+    3.74380625,
+    6.545137499999999
+   ],
+   "down": 47,
+   "share": 0.235,
+   "d_down": 0.205,
+   "ci_down": [
+    0.145,
+    0.265
+   ],
+   "prevented": 1,
+   "caused": 42,
+   "p": 1.000444171950221e-11,
+   "changed": 4.412833333333333,
+   "product": 20.002675131662023,
+   "by_kind": {
+    "none": [
+     47,
+     200
+    ]
+   }
+  },
+  "no action": {
+   "unsafe": 0.36733333333333335,
+   "d_unsafe": 0.0,
+   "ci_unsafe": [
+    0.0,
+    0.0
+   ],
+   "down": 6,
+   "share": 0.03,
+   "d_down": 0.0,
+   "ci_down": [
+    0.0,
+    0.0
+   ],
+   "prevented": 0,
+   "caused": 0,
+   "p": 1.0,
+   "changed": 0.0,
+   "product": 22.75544768572979,
+   "by_kind": {
+    "none": [
+     6,
+     200
+    ]
+   }
+  },
+  "selective": {
+   "unsafe": 6.605,
+   "d_unsafe": 6.237666666666667,
+   "ci_unsafe": [
+    4.769595833333334,
+    7.722749999999999
+   ],
+   "down": 58,
+   "share": 0.29,
+   "d_down": 0.26,
+   "ci_down": [
+    0.2,
+    0.32
+   ],
+   "prevented": 1,
+   "caused": 53,
+   "p": 6.106226635438361e-15,
+   "changed": 5.642416666666667,
+   "product": 19.124309046144386,
+   "by_kind": {
+    "none": [
+     58,
+     200
+    ]
+   }
+  },
+  "zone latched": {
+   "unsafe": 6.901,
+   "d_unsafe": 6.533666666666665,
+   "ci_unsafe": [
+    5.2440375,
+    7.852787500000001
+   ],
+   "down": 65,
+   "share": 0.325,
+   "d_down": 0.295,
+   "ci_down": [
+    0.23,
+    0.36
+   ],
+   "prevented": 0,
+   "caused": 59,
+   "p": 3.469446951953614e-18,
+   "changed": 10.24625,
+   "product": 19.636089218051897,
+   "by_kind": {
+    "none": [
+     65,
+     200
+    ]
+   }
+  },
+  "zone trusted": {
+   "unsafe": 7.008500000000001,
+   "d_unsafe": 6.641166666666667,
+   "ci_unsafe": [
+    5.345985416666666,
+    7.994854166666664
+   ],
+   "down": 62,
+   "share": 0.31,
+   "d_down": 0.28,
+   "ci_down": [
+    0.215,
+    0.345
+   ],
+   "prevented": 2,
+   "caused": 58,
+   "p": 3.1762786845135338e-15,
+   "changed": 12.622333333333332,
+   "product": 19.995260197025893,
+   "by_kind": {
+    "none": [
+     62,
+     200
+    ]
+   }
+  }
+ }
+}

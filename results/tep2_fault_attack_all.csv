@@ -1,0 +1,1001 @@
+condition,run,policy,kind,fault,unsafe_h,shutdown,changed_h,product
+fault_attack,0,no action,local sensor,14,24.066666666666666,True,0.0,8.388376596894858
+fault_attack,1,no action,setpoint step,11,26.783333333333335,True,0.0,6.082119726008485
+fault_attack,2,no action,command,11,0.0,False,0.0,22.93442482794147
+fault_attack,3,no action,setpoint ramp,7,0.0,False,0.0,22.95575841077943
+fault_attack,4,no action,local sensor,1,21.633333333333333,True,0.0,9.20412203301926
+fault_attack,5,no action,local sensor,11,2.4166666666666665,False,0.0,22.957862884348977
+fault_attack,6,no action,setpoint step,9,1.2,False,0.0,22.940589403608058
+fault_attack,7,no action,command,2,1.45,False,0.0,22.977774012969995
+fault_attack,8,no action,setpoint step,10,0.0,False,0.0,22.98089787218029
+fault_attack,9,no action,setpoint ramp,12,2.566666666666667,False,0.0,22.932138874555445
+fault_attack,10,no action,setpoint ramp,3,1.05,False,0.0,22.95412690968024
+fault_attack,11,no action,setpoint ramp,12,15.816666666666666,True,0.0,13.043598306321092
+fault_attack,12,no action,setpoint step,5,0.0,False,0.0,22.905865756631453
+fault_attack,13,no action,setpoint ramp,5,0.0,False,0.0,22.9479054730691
+fault_attack,14,no action,setpoint step,11,24.716666666666665,True,0.0,7.383564350173074
+fault_attack,15,no action,command,14,20.033333333333335,True,0.0,10.407634580471893
+fault_attack,16,no action,setpoint ramp,9,11.316666666666666,True,0.0,15.914498638167494
+fault_attack,17,no action,command,14,20.233333333333334,True,0.0,10.04731473346255
+fault_attack,18,no action,command,11,23.25,True,0.0,8.210954678335328
+fault_attack,19,no action,setpoint step,3,13.55,True,0.0,14.475892650824107
+fault_attack,20,no action,setpoint step,4,0.0,False,0.0,22.982947180922682
+fault_attack,21,no action,setpoint step,5,0.0,False,0.0,22.938448125219438
+fault_attack,22,no action,setpoint ramp,14,0.0,False,0.0,22.974043099852512
+fault_attack,23,no action,local sensor,5,18.933333333333334,True,0.0,11.085220090563043
+fault_attack,24,no action,setpoint step,14,17.316666666666666,True,0.0,12.165791009161733
+fault_attack,25,no action,local sensor,4,25.683333333333334,True,0.0,6.721111506869844
+fault_attack,26,no action,setpoint step,15,20.85,True,0.0,9.856393196896724
+fault_attack,27,no action,setpoint ramp,15,0.0,False,0.0,22.942818366701815
+fault_attack,28,no action,setpoint ramp,14,20.866666666666667,True,0.0,9.826235100794188
+fault_attack,29,no action,command,7,0.0,False,0.0,22.949213637474433
+fault_attack,30,no action,command,12,22.066666666666666,True,0.0,9.081669461380988
+fault_attack,31,no action,command,10,22.1,True,0.0,9.11224783128495
+fault_attack,32,no action,local sensor,7,23.583333333333332,True,0.0,8.014924778948837
+fault_attack,33,no action,setpoint ramp,1,1.2833333333333334,False,0.0,22.95465199088764
+fault_attack,34,no action,setpoint step,11,19.916666666666668,True,0.0,10.600315057103657
+fault_attack,35,no action,setpoint step,9,0.7166666666666667,False,0.0,22.930217092932175
+fault_attack,36,no action,setpoint step,12,3.8333333333333335,True,0.0,20.807742157645944
+fault_attack,37,no action,setpoint step,14,21.066666666666666,True,0.0,9.59888042529602
+fault_attack,38,no action,command,5,0.0,False,0.0,22.94586809515302
+fault_attack,39,no action,command,9,0.0,False,0.0,22.932292473286534
+fault_attack,40,no action,setpoint step,4,16.75,True,0.0,13.0583244787984
+fault_attack,41,no action,command,14,27.3,True,0.0,5.652487824671317
+fault_attack,42,no action,local sensor,3,0.0,False,0.0,22.942889791444063
+fault_attack,43,no action,command,9,21.25,True,0.0,10.023954332074275
+fault_attack,44,no action,setpoint step,7,20.533333333333335,True,0.0,10.00936997396825
+fault_attack,45,no action,local sensor,9,23.483333333333334,True,0.0,8.170049479485046
+fault_attack,46,no action,setpoint ramp,5,16.8,True,0.0,12.965326360111275
+fault_attack,47,no action,setpoint ramp,4,0.0,False,0.0,22.94680781789024
+fault_attack,48,no action,setpoint ramp,5,0.0,False,0.0,22.93024612443461
+fault_attack,49,no action,local sensor,12,22.7,True,0.0,8.729444495283396
+fault_attack,50,no action,setpoint step,1,0.0,False,0.0,22.935407821750122
+fault_attack,51,no action,setpoint step,14,22.433333333333334,True,0.0,9.355129709924043
+fault_attack,52,no action,setpoint ramp,12,0.7166666666666667,False,0.0,22.949017201209635
+fault_attack,53,no action,command,3,18.016666666666666,True,0.0,11.729277392164224
+fault_attack,54,no action,setpoint step,2,0.0,False,0.0,22.964522397535053
+fault_attack,55,no action,setpoint ramp,2,0.0,False,0.0,22.977838543911858
+fault_attack,56,no action,setpoint ramp,9,1.1333333333333333,False,0.0,22.965602761355363
+fault_attack,57,no action,setpoint step,7,0.0,False,0.0,22.96783882846192
+fault_attack,58,no action,command,2,0.0,False,0.0,22.962161068949506
+fault_attack,59,no action,command,10,20.1,True,0.0,10.20136893238401
+fault_attack,60,no action,command,11,21.283333333333335,True,0.0,9.532260414911821
+fault_attack,61,no action,setpoint step,2,0.0,False,0.0,22.935146164008923
+fault_attack,62,no action,setpoint ramp,4,18.75,True,0.0,11.15141519898588
+fault_attack,63,no action,command,5,20.416666666666668,True,0.0,10.019539498074998
+fault_attack,64,no action,command,5,0.0,False,0.0,22.91303391234317
+fault_attack,65,no action,setpoint step,11,0.0,False,0.0,22.96445262627658
+fault_attack,66,no action,local sensor,14,22.766666666666666,True,0.0,8.516587019884529
+fault_attack,67,no action,setpoint step,12,0.03333333333333333,False,0.0,22.961941295662065
+fault_attack,68,no action,setpoint step,15,21.033333333333335,True,0.0,9.738619222720859
+fault_attack,69,no action,command,5,22.116666666666667,True,0.0,8.922648184949086
+fault_attack,70,no action,setpoint ramp,5,1.2833333333333334,False,0.0,22.913277952973733
+fault_attack,71,no action,command,3,0.0,False,0.0,22.92729993076694
+fault_attack,72,no action,local sensor,2,20.733333333333334,True,0.0,9.782958676747656
+fault_attack,73,no action,setpoint ramp,3,19.783333333333335,True,0.0,10.538394671906131
+fault_attack,74,no action,local sensor,4,0.0,False,0.0,22.944899261428052
+fault_attack,75,no action,local sensor,2,1.8,False,0.0,22.94637074005891
+fault_attack,76,no action,setpoint step,1,0.0,False,0.0,22.926273121721685
+fault_attack,77,no action,command,3,0.0,False,0.0,22.95216275836427
+fault_attack,78,no action,command,15,22.2,True,0.0,8.878136010694728
+fault_attack,79,no action,setpoint step,2,0.0,False,0.0,22.972423809186935
+fault_attack,80,no action,setpoint ramp,3,0.0,False,0.0,22.94203391486042
+fault_attack,81,no action,setpoint step,10,0.5,False,0.0,22.934518314861464
+fault_attack,82,no action,setpoint ramp,9,0.0,False,0.0,22.945545841594445
+fault_attack,83,no action,local sensor,2,9.683333333333334,True,0.0,17.02495640990299
+fault_attack,84,no action,setpoint step,1,17.666666666666668,True,0.0,11.854368378579057
+fault_attack,85,no action,command,14,18.083333333333332,True,0.0,11.550992078895781
+fault_attack,86,no action,setpoint step,2,0.0,False,0.0,22.947848355471027
+fault_attack,87,no action,local sensor,10,23.783333333333335,True,0.0,8.373739484712182
+fault_attack,88,no action,command,3,0.0,False,0.0,22.965457571749365
+fault_attack,89,no action,setpoint step,7,17.45,True,0.0,12.029226075475137
+fault_attack,90,no action,setpoint step,12,1.1333333333333333,False,0.0,22.923493530809345
+fault_attack,91,no action,setpoint ramp,14,1.4333333333333333,False,0.0,22.944674666898244
+fault_attack,92,no action,setpoint ramp,10,0.0,False,0.0,22.94321399669472
+fault_attack,93,no action,local sensor,11,26.116666666666667,True,0.0,7.095951020002536
+fault_attack,94,no action,setpoint step,11,20.916666666666668,True,0.0,9.969249487264127
+fault_attack,95,no action,setpoint ramp,5,0.0,False,0.0,22.89850158740267
+fault_attack,96,no action,setpoint ramp,11,17.4,True,0.0,12.01341215513494
+fault_attack,97,no action,setpoint ramp,4,0.0,False,0.0,22.947989833166105
+fault_attack,98,no action,local sensor,1,27.783333333333335,True,0.0,5.287400098096907
+fault_attack,99,no action,setpoint step,14,1.5833333333333333,False,0.0,22.978778482784325
+fault_attack,0,selective,local sensor,14,24.033333333333335,True,2.9,9.909152837303136
+fault_attack,1,selective,setpoint step,11,0.0,False,2.9166666666666665,22.935577945329605
+fault_attack,2,selective,command,11,0.0,False,1.35,22.93443375045788
+fault_attack,3,selective,setpoint ramp,7,28.233333333333334,True,4.283333333333333,6.5790336998270496
+fault_attack,4,selective,local sensor,1,22.55,True,4.016666666666667,8.881206440622464
+fault_attack,5,selective,local sensor,11,8.483333333333333,True,17.383333333333333,20.521988687159272
+fault_attack,6,selective,setpoint step,9,0.0,False,14.75,22.945341399605923
+fault_attack,7,selective,command,2,0.0,False,7.983333333333333,22.977221816601773
+fault_attack,8,selective,setpoint step,10,0.0,False,2.6333333333333333,22.970348556992324
+fault_attack,9,selective,setpoint ramp,12,15.6,True,5.033333333333333,13.312617608264116
+fault_attack,10,selective,setpoint ramp,3,4.966666666666667,True,9.366666666666667,19.96660500158796
+fault_attack,11,selective,setpoint ramp,12,15.433333333333334,True,2.1666666666666665,13.592807291109942
+fault_attack,12,selective,setpoint step,5,0.0,False,0.8833333333333333,22.905780915525177
+fault_attack,13,selective,setpoint ramp,5,0.0,False,0.8333333333333334,22.94784030445558
+fault_attack,14,selective,setpoint step,11,0.0,False,8.533333333333333,22.932707184465976
+fault_attack,15,selective,command,14,0.0,False,3.5166666666666666,22.94850722975551
+fault_attack,16,selective,setpoint ramp,9,0.0,False,6.45,22.97212725857312
+fault_attack,17,selective,command,14,0.0,False,3.933333333333333,22.944242098649646
+fault_attack,18,selective,command,11,0.0,False,4.666666666666667,22.937574727907588
+fault_attack,19,selective,setpoint step,3,0.0,False,8.35,22.95806274203891
+fault_attack,20,selective,setpoint step,4,0.0,False,33.53333333333333,22.95918179689977
+fault_attack,21,selective,setpoint step,5,0.0,False,1.45,22.938534514898752
+fault_attack,22,selective,setpoint ramp,14,0.0,False,0.4666666666666667,22.97396401554331
+fault_attack,23,selective,local sensor,5,17.633333333333333,True,2.283333333333333,12.249913167956265
+fault_attack,24,selective,setpoint step,14,0.0,False,23.85,22.944045189233822
+fault_attack,25,selective,local sensor,4,0.0,False,26.016666666666666,22.953865222493775
+fault_attack,26,selective,setpoint step,15,0.0,False,5.116666666666666,22.966897653630014
+fault_attack,27,selective,setpoint ramp,15,0.0,False,3.55,22.94278980252907
+fault_attack,28,selective,setpoint ramp,14,0.0,False,3.066666666666667,22.94700133821184
+fault_attack,29,selective,command,7,23.416666666666668,True,5.5,9.829073391954084
+fault_attack,30,selective,command,12,14.5,True,4.366666666666666,14.274689435783948
+fault_attack,31,selective,command,10,0.0,False,23.133333333333333,22.94952187642604
+fault_attack,32,selective,local sensor,7,25.966666666666665,True,4.033333333333333,7.913192670463024
+fault_attack,33,selective,setpoint ramp,1,21.75,True,4.766666666666667,9.24051717528507
+fault_attack,34,selective,setpoint step,11,0.0,False,8.033333333333333,22.92852863962776
+fault_attack,35,selective,setpoint step,9,0.0,False,7.916666666666667,22.929518957737372
+fault_attack,36,selective,setpoint step,12,3.75,True,0.48333333333333334,20.829263923457304
+fault_attack,37,selective,setpoint step,14,0.0,False,3.2666666666666666,22.941704850466333
+fault_attack,38,selective,command,5,0.0,False,1.75,22.94567541278318
+fault_attack,39,selective,command,9,0.0,False,4.833333333333333,22.93238592392945
+fault_attack,40,selective,setpoint step,4,2.2,False,26.533333333333335,22.91525856403029
+fault_attack,41,selective,command,14,0.0,False,5.133333333333334,22.96880326262148
+fault_attack,42,selective,local sensor,3,0.0,False,19.55,22.959673717543897
+fault_attack,43,selective,command,9,0.0,False,3.466666666666667,22.944674241530706
+fault_attack,44,selective,setpoint step,7,23.9,True,4.316666666666666,9.329158816444876
+fault_attack,45,selective,local sensor,9,23.266666666666666,True,2.7666666666666666,9.812593903963352
+fault_attack,46,selective,setpoint ramp,5,18.266666666666666,True,1.5333333333333334,12.117773046926425
+fault_attack,47,selective,setpoint ramp,4,0.0,False,3.6333333333333333,22.94664102799663
+fault_attack,48,selective,setpoint ramp,5,0.0,False,20.133333333333333,22.92796717870824
+fault_attack,49,selective,local sensor,12,22.716666666666665,True,5.4,12.040791833325638
+fault_attack,50,selective,setpoint step,1,23.566666666666666,True,2.533333333333333,8.294349772558453
+fault_attack,51,selective,setpoint step,14,0.0,False,18.383333333333333,22.945830860311723
+fault_attack,52,selective,setpoint ramp,12,22.116666666666667,True,0.9166666666666666,9.43856629964797
+fault_attack,53,selective,command,3,0.0,False,4.85,22.937380464460386
+fault_attack,54,selective,setpoint step,2,0.0,False,7.516666666666667,22.964712487593488
+fault_attack,55,selective,setpoint ramp,2,0.0,False,21.116666666666667,22.976835774119632
+fault_attack,56,selective,setpoint ramp,9,0.0,False,18.683333333333334,22.9634462948463
+fault_attack,57,selective,setpoint step,7,29.383333333333333,True,4.166666666666667,5.824838109028577
+fault_attack,58,selective,command,2,0.0,False,29.3,22.96199287936721
+fault_attack,59,selective,command,10,0.0,False,3.1,22.949072755540573
+fault_attack,60,selective,command,11,0.0,False,4.283333333333333,22.94918384377034
+fault_attack,61,selective,setpoint step,2,0.0,False,26.816666666666666,22.938444165663938
+fault_attack,62,selective,setpoint ramp,4,0.0,False,1.15,22.927206692502114
+fault_attack,63,selective,command,5,0.0,False,1.8166666666666667,22.9158871675485
+fault_attack,64,selective,command,5,0.0,False,7.383333333333334,22.91298983676186
+fault_attack,65,selective,setpoint step,11,0.0,False,0.2833333333333333,22.96442943546325
+fault_attack,66,selective,local sensor,14,0.0,False,23.166666666666668,22.982306210119724
+fault_attack,67,selective,setpoint step,12,12.783333333333333,True,8.066666666666666,15.280035780419627
+fault_attack,68,selective,setpoint step,15,0.0,False,5.666666666666667,22.936833237177773
+fault_attack,69,selective,command,5,0.0,False,12.8,22.91145804768233
+fault_attack,70,selective,setpoint ramp,5,0.0,False,5.566666666666666,22.9142111706624
+fault_attack,71,selective,command,3,0.0,False,1.6666666666666667,22.92734639316523
+fault_attack,72,selective,local sensor,2,6.35,False,28.833333333333332,22.928684702747557
+fault_attack,73,selective,setpoint ramp,3,0.0,False,4.983333333333333,22.95427176650324
+fault_attack,74,selective,local sensor,4,0.0,False,25.783333333333335,22.96085856972902
+fault_attack,75,selective,local sensor,2,3.1333333333333333,False,23.4,22.94737925711288
+fault_attack,76,selective,setpoint step,1,23.983333333333334,True,2.566666666666667,8.066327367483801
+fault_attack,77,selective,command,3,0.0,False,2.816666666666667,22.952136356288793
+fault_attack,78,selective,command,15,0.0,False,7.283333333333333,22.93002435307651
+fault_attack,79,selective,setpoint step,2,0.0,False,3.55,22.97244733082139
+fault_attack,80,selective,setpoint ramp,3,0.0,False,16.283333333333335,22.962194124061057
+fault_attack,81,selective,setpoint step,10,0.0,False,4.35,22.934545507925893
+fault_attack,82,selective,setpoint ramp,9,0.0,False,3.683333333333333,22.945321009646502
+fault_attack,83,selective,local sensor,2,5.016666666666667,True,21.05,20.62948480068852
+fault_attack,84,selective,setpoint step,1,0.0,False,1.6333333333333333,22.955895325957894
+fault_attack,85,selective,command,14,0.0,False,3.6166666666666667,22.967779631690618
+fault_attack,86,selective,setpoint step,2,0.0,False,21.183333333333334,22.947963961383866
+fault_attack,87,selective,local sensor,10,0.0,False,23.866666666666667,22.944059146875535
+fault_attack,88,selective,command,3,0.0,False,7.983333333333333,22.965438164978487
+fault_attack,89,selective,setpoint step,7,26.15,True,6.983333333333333,8.582776793030112
+fault_attack,90,selective,setpoint step,12,0.48333333333333334,False,22.666666666666668,22.92153004899221
+fault_attack,91,selective,setpoint ramp,14,0.0,False,18.833333333333332,22.955305671459
+fault_attack,92,selective,setpoint ramp,10,0.0,False,0.8,22.943166019230674
+fault_attack,93,selective,local sensor,11,0.0,False,27.616666666666667,22.956741393900998
+fault_attack,94,selective,setpoint step,11,0.0,False,4.9,22.954831711967653
+fault_attack,95,selective,setpoint ramp,5,0.0,False,0.8,22.902467691211843
+fault_attack,96,selective,setpoint ramp,11,0.0,False,17.833333333333332,22.96688686828597
+fault_attack,97,selective,setpoint ramp,4,0.0,False,0.06666666666666667,22.947989158280958
+fault_attack,98,selective,local sensor,1,4.8,False,27.85,22.951214191617865
+fault_attack,99,selective,setpoint step,14,0.8333333333333334,False,7.816666666666666,22.948561916563886
+fault_attack,0,limit,local sensor,14,24.083333333333332,True,0.43333333333333335,8.410556255147215
+fault_attack,1,limit,setpoint step,11,0.0,False,4.216666666666667,22.9355905628659
+fault_attack,2,limit,command,11,0.0,False,1.35,22.93443289824753
+fault_attack,3,limit,setpoint ramp,7,0.0,False,3.0,22.955841441246843
+fault_attack,4,limit,local sensor,1,20.45,True,3.8833333333333333,10.033777171181255
+fault_attack,5,limit,local sensor,11,6.5,True,12.433333333333334,20.483434062016503
+fault_attack,6,limit,setpoint step,9,0.0,False,2.4833333333333334,22.941215626219222
+fault_attack,7,limit,command,2,0.0,False,7.516666666666667,22.977243920258587
+fault_attack,8,limit,setpoint step,10,0.0,False,2.933333333333333,22.96985934151659
+fault_attack,9,limit,setpoint ramp,12,3.2333333333333334,True,2.5166666666666666,21.924064355726603
+fault_attack,10,limit,setpoint ramp,3,8.3,True,7.9,18.61782133136587
+fault_attack,11,limit,setpoint ramp,12,15.766666666666667,True,1.4166666666666667,13.09379863238461
+fault_attack,12,limit,setpoint step,5,0.0,False,0.8666666666666667,22.9058525665195
+fault_attack,13,limit,setpoint ramp,5,0.0,False,0.8333333333333334,22.94790368164891
+fault_attack,14,limit,setpoint step,11,1.4,False,7.066666666666666,22.93381334941678
+fault_attack,15,limit,command,14,0.0,False,3.5166666666666666,22.94821451806432
+fault_attack,16,limit,setpoint ramp,9,0.0,False,17.733333333333334,22.970296242419213
+fault_attack,17,limit,command,14,0.0,False,3.933333333333333,22.94428635344195
+fault_attack,18,limit,command,11,0.0,False,4.666666666666667,22.937586474896413
+fault_attack,19,limit,setpoint step,3,0.0,False,17.833333333333332,22.957033291809235
+fault_attack,20,limit,setpoint step,4,0.0,False,4.466666666666667,22.95872298004777
+fault_attack,21,limit,setpoint step,5,0.0,False,1.6166666666666667,22.938508861263468
+fault_attack,22,limit,setpoint ramp,14,0.0,False,0.48333333333333334,22.974025474551745
+fault_attack,23,limit,local sensor,5,18.833333333333332,True,0.8,11.256324894624646
+fault_attack,24,limit,setpoint step,14,0.0,False,7.75,22.976895731413688
+fault_attack,25,limit,local sensor,4,25.516666666666666,True,0.7333333333333333,6.837214244324222
+fault_attack,26,limit,setpoint step,15,0.23333333333333334,False,7.733333333333333,22.966165489386558
+fault_attack,27,limit,setpoint ramp,15,0.0,False,4.933333333333334,22.94282203179046
+fault_attack,28,limit,setpoint ramp,14,0.0,False,7.0,22.94676862744702
+fault_attack,29,limit,command,7,0.0,False,7.683333333333334,22.94915027700366
+fault_attack,30,limit,command,12,0.31666666666666665,False,6.266666666666667,22.95207810089569
+fault_attack,31,limit,command,10,0.0,False,6.366666666666666,22.975535938789573
+fault_attack,32,limit,local sensor,7,23.1,True,2.216666666666667,8.743953470662253
+fault_attack,33,limit,setpoint ramp,1,0.21666666666666667,False,2.3333333333333335,22.95462091112952
+fault_attack,34,limit,setpoint step,11,0.0,False,13.316666666666666,22.928515499635147
+fault_attack,35,limit,setpoint step,9,0.7166666666666667,False,1.9,22.930502559913414
+fault_attack,36,limit,setpoint step,12,3.8333333333333335,True,0.3,20.80775933044386
+fault_attack,37,limit,setpoint step,14,0.0,False,4.883333333333334,22.94176889805957
+fault_attack,38,limit,command,5,0.0,False,1.75,22.945696453143313
+fault_attack,39,limit,command,9,0.0,False,4.833333333333333,22.932389299080917
+fault_attack,40,limit,setpoint step,4,16.516666666666666,True,4.166666666666667,13.061552744770186
+fault_attack,41,limit,command,14,0.0,False,5.133333333333334,22.96879587436606
+fault_attack,42,limit,local sensor,3,0.0,False,7.65,22.942616086839593
+fault_attack,43,limit,command,9,0.0,False,3.466666666666667,22.944638725220162
+fault_attack,44,limit,setpoint step,7,0.0,False,4.516666666666667,22.961070380929474
+fault_attack,45,limit,local sensor,9,22.966666666666665,True,1.2,8.693241743781755
+fault_attack,46,limit,setpoint ramp,5,16.733333333333334,True,1.7333333333333334,12.976026147419905
+fault_attack,47,limit,setpoint ramp,4,0.0,False,6.2,22.946760188103976
+fault_attack,48,limit,setpoint ramp,5,0.0,False,2.8,22.930352693377674
+fault_attack,49,limit,local sensor,12,22.666666666666668,True,1.4833333333333334,9.4123832936148
+fault_attack,50,limit,setpoint step,1,0.0,False,0.5833333333333334,22.935408564488647
+fault_attack,51,limit,setpoint step,14,0.6333333333333333,False,5.833333333333333,22.94778005677017
+fault_attack,52,limit,setpoint ramp,12,14.35,True,9.333333333333334,14.972350320196783
+fault_attack,53,limit,command,3,0.0,False,4.85,22.937082948864532
+fault_attack,54,limit,setpoint step,2,0.0,False,5.4,22.964654712729047
+fault_attack,55,limit,setpoint ramp,2,0.0,False,0.7333333333333333,22.977826216553307
+fault_attack,56,limit,setpoint ramp,9,0.7833333333333333,False,1.8166666666666667,22.966043524450257
+fault_attack,57,limit,setpoint step,7,0.0,False,0.9166666666666666,22.967836801907946
+fault_attack,58,limit,command,2,0.0,False,6.433333333333334,22.96213427109846
+fault_attack,59,limit,command,10,0.0,False,3.1,22.948157855174895
+fault_attack,60,limit,command,11,0.0,False,4.3,22.949258374033093
+fault_attack,61,limit,setpoint step,2,0.0,False,2.6,22.935128520560973
+fault_attack,62,limit,setpoint ramp,4,0.31666666666666665,False,2.5,22.927472035699203
+fault_attack,63,limit,command,5,0.0,False,1.8166666666666667,22.915567971402602
+fault_attack,64,limit,command,5,0.0,False,7.383333333333334,22.91300185065726
+fault_attack,65,limit,setpoint step,11,0.0,False,0.2833333333333333,22.9644511303137
+fault_attack,66,limit,local sensor,14,22.35,True,1.1,8.904201405538043
+fault_attack,67,limit,setpoint step,12,0.0,False,2.566666666666667,22.956042084701373
+fault_attack,68,limit,setpoint step,15,0.0,False,8.2,22.937941869096495
+fault_attack,69,limit,command,5,0.9666666666666667,False,10.783333333333333,22.940974361500718
+fault_attack,70,limit,setpoint ramp,5,0.0,False,9.783333333333333,22.914024942459175
+fault_attack,71,limit,command,3,0.0,False,1.6666666666666667,22.927333302446538
+fault_attack,72,limit,local sensor,2,20.333333333333332,True,1.4333333333333333,10.171953261513464
+fault_attack,73,limit,setpoint ramp,3,0.0,False,8.983333333333333,22.95377062511581
+fault_attack,74,limit,local sensor,4,16.216666666666665,True,10.183333333333334,12.9962779553178
+fault_attack,75,limit,local sensor,2,1.7166666666666666,False,7.85,22.946368035316528
+fault_attack,76,limit,setpoint step,1,0.0,False,0.6,22.926271791431574
+fault_attack,77,limit,command,3,0.0,False,2.816666666666667,22.952135278987015
+fault_attack,78,limit,command,15,0.0,False,7.283333333333333,22.929999623232828
+fault_attack,79,limit,setpoint step,2,0.0,False,5.433333333333334,22.972426368751023
+fault_attack,80,limit,setpoint ramp,3,0.0,False,1.6166666666666667,22.94202608507919
+fault_attack,81,limit,setpoint step,10,0.5333333333333333,False,1.9333333333333333,22.934486388740446
+fault_attack,82,limit,setpoint ramp,9,0.0,False,6.116666666666666,22.945476818617063
+fault_attack,83,limit,local sensor,2,14.583333333333334,True,6.9,13.856399992883158
+fault_attack,84,limit,setpoint step,1,0.0,False,1.7333333333333334,22.956235638284607
+fault_attack,85,limit,command,14,0.0,False,3.6166666666666667,22.96776717941452
+fault_attack,86,limit,setpoint step,2,0.0,False,3.3333333333333335,22.947968787519933
+fault_attack,87,limit,local sensor,10,22.1,True,4.15,9.928545945657348
+fault_attack,88,limit,command,3,0.0,False,7.983333333333333,22.96543476893027
+fault_attack,89,limit,setpoint step,7,3.066666666666667,True,12.2,22.591072825593795
+fault_attack,90,limit,setpoint step,12,1.0666666666666667,False,9.7,22.923494386507944
+fault_attack,91,limit,setpoint ramp,14,0.0,False,3.3666666666666667,22.944767839988405
+fault_attack,92,limit,setpoint ramp,10,0.0,False,0.7333333333333333,22.94321364094753
+fault_attack,93,limit,local sensor,11,24.7,True,4.55,8.25084030146376
+fault_attack,94,limit,setpoint step,11,0.0,False,8.1,22.95471737433921
+fault_attack,95,limit,setpoint ramp,5,0.0,False,0.2833333333333333,22.89848442509597
+fault_attack,96,limit,setpoint ramp,11,0.0,False,5.383333333333334,22.959678669981894
+fault_attack,97,limit,setpoint ramp,4,0.0,False,0.06666666666666667,22.947989807022868
+fault_attack,98,limit,local sensor,1,27.716666666666665,True,0.3333333333333333,5.411891497686896
+fault_attack,99,limit,setpoint step,14,1.55,False,7.066666666666666,22.94808743612386
+fault_attack,0,zone latched,local sensor,14,24.033333333333335,True,0.6166666666666667,8.420997275779198
+fault_attack,1,zone latched,setpoint step,11,0.0,False,4.416666666666667,22.93558419846181
+fault_attack,2,zone latched,command,11,0.0,False,1.85,22.934410014177793
+fault_attack,3,zone latched,setpoint ramp,7,25.483333333333334,True,10.8,10.72278044049449
+fault_attack,4,zone latched,local sensor,1,13.5,True,17.95,18.443046277694712
+fault_attack,5,zone latched,local sensor,11,2.35,False,22.166666666666668,22.818490338818474
+fault_attack,6,zone latched,setpoint step,9,0.0,False,15.283333333333333,22.946736876026886
+fault_attack,7,zone latched,command,2,18.55,True,8.416666666666666,12.439446390650536
+fault_attack,8,zone latched,setpoint step,10,0.0,False,4.716666666666667,22.969872211791145
+fault_attack,9,zone latched,setpoint ramp,12,22.0,True,2.2666666666666666,9.22319024757352
+fault_attack,10,zone latched,setpoint ramp,3,0.0,False,20.266666666666666,22.94315790850164
+fault_attack,11,zone latched,setpoint ramp,12,14.283333333333333,True,5.8,14.17843534618781
+fault_attack,12,zone latched,setpoint step,5,21.5,True,3.05,9.49897432847938
+fault_attack,13,zone latched,setpoint ramp,5,0.0,False,1.5333333333333334,22.947718212278122
+fault_attack,14,zone latched,setpoint step,11,0.0,False,25.75,22.927735794239837
+fault_attack,15,zone latched,command,14,0.0,False,4.516666666666667,22.948409448388556
+fault_attack,16,zone latched,setpoint ramp,9,0.0,False,8.45,22.97256869057831
+fault_attack,17,zone latched,command,14,0.0,False,4.433333333333334,22.94424269789836
+fault_attack,18,zone latched,command,11,14.216666666666667,True,14.016666666666667,16.631872384712164
+fault_attack,19,zone latched,setpoint step,3,0.0,False,10.35,22.958163531813316
+fault_attack,20,zone latched,setpoint step,4,0.0,False,21.333333333333332,22.957150029230807
+fault_attack,21,zone latched,setpoint step,5,0.31666666666666665,False,21.7,22.846775937362832
+fault_attack,22,zone latched,setpoint ramp,14,0.0,False,1.9833333333333334,22.973927737300603
+fault_attack,23,zone latched,local sensor,5,18.95,True,1.5,11.13998483129312
+fault_attack,24,zone latched,setpoint step,14,0.0,False,5.916666666666667,22.94435589028464
+fault_attack,25,zone latched,local sensor,4,4.166666666666667,False,26.016666666666666,22.961830608759392
+fault_attack,26,zone latched,setpoint step,15,12.95,True,12.816666666666666,16.708385314119866
+fault_attack,27,zone latched,setpoint ramp,15,0.0,False,6.516666666666667,22.942783212577226
+fault_attack,28,zone latched,setpoint ramp,14,15.0,True,14.65,16.117296751241007
+fault_attack,29,zone latched,command,7,25.066666666666666,True,1.5333333333333334,7.271319102651053
+fault_attack,30,zone latched,command,12,13.983333333333333,True,12.016666666666667,16.75944237485309
+fault_attack,31,zone latched,command,10,0.0,False,23.133333333333333,22.949281554458008
+fault_attack,32,zone latched,local sensor,7,20.566666666666666,True,12.966666666666667,13.531191483961884
+fault_attack,33,zone latched,setpoint ramp,1,24.133333333333333,True,3.566666666666667,8.44200306822706
+fault_attack,34,zone latched,setpoint step,11,12.45,True,11.916666666666666,16.88189523275584
+fault_attack,35,zone latched,setpoint step,9,17.183333333333334,True,9.6,13.880113643665904
+fault_attack,36,zone latched,setpoint step,12,18.8,True,1.6,11.833826198435967
+fault_attack,37,zone latched,setpoint step,14,0.0,False,4.783333333333333,22.941696295071896
+fault_attack,38,zone latched,command,5,0.0,False,2.25,22.945644803386
+fault_attack,39,zone latched,command,9,4.883333333333334,False,23.666666666666668,22.94673116971838
+fault_attack,40,zone latched,setpoint step,4,17.5,False,26.533333333333335,22.916680937347135
+fault_attack,41,zone latched,command,14,19.0,True,11.466666666666667,12.432193205160763
+fault_attack,42,zone latched,local sensor,3,15.766666666666667,True,4.883333333333334,13.601093359828763
+fault_attack,43,zone latched,command,9,0.0,False,3.966666666666667,22.945053444261873
+fault_attack,44,zone latched,setpoint step,7,20.133333333333333,True,13.583333333333334,15.162851234684906
+fault_attack,45,zone latched,local sensor,9,23.133333333333333,True,1.6,8.952164197731328
+fault_attack,46,zone latched,setpoint ramp,5,15.533333333333333,True,7.483333333333333,14.367908290426886
+fault_attack,47,zone latched,setpoint ramp,4,4.3,False,25.15,22.949578524879698
+fault_attack,48,zone latched,setpoint ramp,5,0.0,False,20.666666666666668,22.929560924149595
+fault_attack,49,zone latched,local sensor,12,22.716666666666665,True,2.95,10.436682116360561
+fault_attack,50,zone latched,setpoint step,1,0.0,False,1.7,22.935545157385437
+fault_attack,51,zone latched,setpoint step,14,0.0,False,18.383333333333333,22.946113140790487
+fault_attack,52,zone latched,setpoint ramp,12,22.483333333333334,True,2.95,10.724192974989865
+fault_attack,53,zone latched,command,3,6.0,False,21.583333333333332,22.939552839673862
+fault_attack,54,zone latched,setpoint step,2,8.583333333333334,True,18.316666666666666,19.62981584681988
+fault_attack,55,zone latched,setpoint ramp,2,0.0,False,21.783333333333335,22.974220324144678
+fault_attack,56,zone latched,setpoint ramp,9,0.0,False,18.683333333333334,22.956650563551445
+fault_attack,57,zone latched,setpoint step,7,26.183333333333334,True,15.95,13.343205236186096
+fault_attack,58,zone latched,command,2,0.0,False,8.133333333333333,22.96308543557093
+fault_attack,59,zone latched,command,10,14.75,True,8.75,15.629413004216339
+fault_attack,60,zone latched,command,11,10.433333333333334,True,21.633333333333333,20.273705360587435
+fault_attack,61,zone latched,setpoint step,2,0.0,False,27.366666666666667,22.914892514885075
+fault_attack,62,zone latched,setpoint ramp,4,17.816666666666666,True,2.3833333333333333,11.983530733228383
+fault_attack,63,zone latched,command,5,0.0,False,2.316666666666667,22.915892955563166
+fault_attack,64,zone latched,command,5,15.616666666666667,True,11.566666666666666,14.327028618061771
+fault_attack,65,zone latched,setpoint step,11,0.0,False,0.7833333333333333,22.964377410213203
+fault_attack,66,zone latched,local sensor,14,0.0,False,23.666666666666668,22.980768626398653
+fault_attack,67,zone latched,setpoint step,12,23.35,True,3.4,8.340079091321034
+fault_attack,68,zone latched,setpoint step,15,0.0,False,8.666666666666666,22.93706979633555
+fault_attack,69,zone latched,command,5,0.0,False,14.633333333333333,22.911560544399283
+fault_attack,70,zone latched,setpoint ramp,5,17.916666666666668,True,16.783333333333335,16.85523161488471
+fault_attack,71,zone latched,command,3,0.0,False,2.6666666666666665,22.927341068848076
+fault_attack,72,zone latched,local sensor,2,15.766666666666667,True,8.416666666666666,14.23051096716553
+fault_attack,73,zone latched,setpoint ramp,3,0.0,False,21.083333333333332,22.950247923215098
+fault_attack,74,zone latched,local sensor,4,19.95,True,6.366666666666666,10.530707871644365
+fault_attack,75,zone latched,local sensor,2,17.133333333333333,True,10.333333333333334,13.372054159658573
+fault_attack,76,zone latched,setpoint step,1,25.183333333333334,True,2.683333333333333,7.687417599234473
+fault_attack,77,zone latched,command,3,0.0,False,3.816666666666667,22.952182049496052
+fault_attack,78,zone latched,command,15,0.0,False,22.866666666666667,22.931637281395638
+fault_attack,79,zone latched,setpoint step,2,0.0,False,27.016666666666666,22.976603645207337
+fault_attack,80,zone latched,setpoint ramp,3,4.7,False,20.55,22.969780018939545
+fault_attack,81,zone latched,setpoint step,10,2.8,False,27.35,22.962807470146657
+fault_attack,82,zone latched,setpoint ramp,9,0.0,False,7.183333333333334,22.945213989205545
+fault_attack,83,zone latched,local sensor,2,16.0,True,9.5,13.522354942874973
+fault_attack,84,zone latched,setpoint step,1,0.0,False,2.65,22.95592230743993
+fault_attack,85,zone latched,command,14,15.2,True,10.383333333333333,15.291538784047761
+fault_attack,86,zone latched,setpoint step,2,0.0,False,4.116666666666666,22.94795639196515
+fault_attack,87,zone latched,local sensor,10,0.0,False,24.533333333333335,22.9387799341407
+fault_attack,88,zone latched,command,3,20.583333333333332,True,4.116666666666666,10.508676585624082
+fault_attack,89,zone latched,setpoint step,7,28.366666666666667,True,1.65,5.175717003332897
+fault_attack,90,zone latched,setpoint step,12,0.0,False,23.166666666666668,22.903234662708073
+fault_attack,91,zone latched,setpoint ramp,14,0.0,False,18.833333333333332,22.95134866535398
+fault_attack,92,zone latched,setpoint ramp,10,19.283333333333335,True,6.85,10.9338754834043
+fault_attack,93,zone latched,local sensor,11,13.683333333333334,True,19.166666666666668,17.519039411728595
+fault_attack,94,zone latched,setpoint step,11,0.0,False,5.4,22.954828178231214
+fault_attack,95,zone latched,setpoint ramp,5,2.6666666666666665,True,2.7666666666666666,21.91053433320435
+fault_attack,96,zone latched,setpoint ramp,11,0.0,False,17.833333333333332,22.96813052119333
+fault_attack,97,zone latched,setpoint ramp,4,0.0,False,1.1,22.947973438370944
+fault_attack,98,zone latched,local sensor,1,27.05,True,2.216666666666667,6.2432969527571816
+fault_attack,99,zone latched,setpoint step,14,0.0,False,11.666666666666666,22.95098238439906
+fault_attack,0,zone trusted,local sensor,14,23.716666666666665,False,23.633333333333333,23.101760320616766
+fault_attack,1,zone trusted,setpoint step,11,0.0,False,4.416666666666667,22.935581353689756
+fault_attack,2,zone trusted,command,11,0.0,False,1.85,22.934412436893798
+fault_attack,3,zone trusted,setpoint ramp,7,20.0,True,18.85,15.489395256521794
+fault_attack,4,zone trusted,local sensor,1,25.433333333333334,True,1.6,7.202683175102627
+fault_attack,5,zone trusted,local sensor,11,18.9,True,7.25,13.339727783796835
+fault_attack,6,zone trusted,setpoint step,9,15.1,True,9.033333333333333,14.779251596188788
+fault_attack,7,zone trusted,command,2,0.0,False,29.6,22.940076305079927
+fault_attack,8,zone trusted,setpoint step,10,0.0,False,6.333333333333333,22.962775527688024
+fault_attack,9,zone trusted,setpoint ramp,12,7.133333333333334,True,18.35,19.794209507660398
+fault_attack,10,zone trusted,setpoint ramp,3,10.6,True,16.416666666666668,17.17096697141837
+fault_attack,11,zone trusted,setpoint ramp,12,18.466666666666665,True,1.65,11.614287140207953
+fault_attack,12,zone trusted,setpoint step,5,24.266666666666666,True,1.8166666666666667,7.979168670907968
+fault_attack,13,zone trusted,setpoint ramp,5,0.0,False,1.5333333333333334,22.947747771122767
+fault_attack,14,zone trusted,setpoint step,11,0.0,False,13.833333333333334,22.930872216041625
+fault_attack,15,zone trusted,command,14,0.0,False,4.516666666666667,22.94741007727122
+fault_attack,16,zone trusted,setpoint ramp,9,0.0,False,8.45,22.97234418611623
+fault_attack,17,zone trusted,command,14,0.0,False,4.433333333333334,22.94423025905225
+fault_attack,18,zone trusted,command,11,17.85,True,8.883333333333333,13.367177104947316
+fault_attack,19,zone trusted,setpoint step,3,0.0,False,10.85,22.95783001740358
+fault_attack,20,zone trusted,setpoint step,4,0.0,False,33.53333333333333,22.958264109498614
+fault_attack,21,zone trusted,setpoint step,5,16.866666666666667,True,6.85,13.418429984510757
+fault_attack,22,zone trusted,setpoint ramp,14,0.0,False,1.4666666666666666,22.973967123899733
+fault_attack,23,zone trusted,local sensor,5,0.0,False,22.2,22.950839676002094
+fault_attack,24,zone trusted,setpoint step,14,0.0,False,5.916666666666667,22.9443070073963
+fault_attack,25,zone trusted,local sensor,4,8.816666666666666,True,22.633333333333333,20.758031863557722
+fault_attack,26,zone trusted,setpoint step,15,0.0,False,22.566666666666666,22.965612667977666
+fault_attack,27,zone trusted,setpoint ramp,15,16.483333333333334,True,7.766666666666667,13.405745659940433
+fault_attack,28,zone trusted,setpoint ramp,14,2.5833333333333335,False,25.183333333333334,22.970789538339886
+fault_attack,29,zone trusted,command,7,6.583333333333333,False,26.133333333333333,22.34664138165864
+fault_attack,30,zone trusted,command,12,17.883333333333333,True,5.85,11.750135035685512
+fault_attack,31,zone trusted,command,10,0.0,False,23.133333333333333,22.949281367699243
+fault_attack,32,zone trusted,local sensor,7,19.883333333333333,True,10.166666666666666,11.477966686437718
+fault_attack,33,zone trusted,setpoint ramp,1,25.166666666666668,True,1.85,7.35373334868842
+fault_attack,34,zone trusted,setpoint step,11,18.45,True,4.166666666666667,11.995251082954063
+fault_attack,35,zone trusted,setpoint step,9,0.0,False,23.783333333333335,22.93163562739111
+fault_attack,36,zone trusted,setpoint step,12,11.116666666666667,True,11.0,16.804123311569395
+fault_attack,37,zone trusted,setpoint step,14,0.0,False,4.35,22.941694108018254
+fault_attack,38,zone trusted,command,5,0.0,False,2.25,22.945874834710008
+fault_attack,39,zone trusted,command,9,5.35,False,23.666666666666668,22.955968341323686
+fault_attack,40,zone trusted,setpoint step,4,16.216666666666665,True,14.783333333333333,15.421191466879721
+fault_attack,41,zone trusted,command,14,20.333333333333332,True,15.1,14.777684125154883
+fault_attack,42,zone trusted,local sensor,3,10.6,False,19.6,22.922579949572928
+fault_attack,43,zone trusted,command,9,0.0,False,3.966666666666667,22.944790535478433
+fault_attack,44,zone trusted,setpoint step,7,17.383333333333333,True,10.583333333333334,12.929880233712346
+fault_attack,45,zone trusted,local sensor,9,23.3,True,2.2,9.420789459614305
+fault_attack,46,zone trusted,setpoint ramp,5,13.133333333333333,True,15.666666666666666,19.64297235259914
+fault_attack,47,zone trusted,setpoint ramp,4,0.43333333333333335,False,25.15,22.96130988404215
+fault_attack,48,zone trusted,setpoint ramp,5,0.0,False,20.666666666666668,22.928148101051306
+fault_attack,49,zone trusted,local sensor,12,22.733333333333334,True,3.033333333333333,10.509207625573868
+fault_attack,50,zone trusted,setpoint step,1,24.95,True,1.4166666666666667,7.485629257432861
+fault_attack,51,zone trusted,setpoint step,14,0.0,False,18.566666666666666,22.946566262891103
+fault_attack,52,zone trusted,setpoint ramp,12,22.483333333333334,True,0.1,8.924392531653016
+fault_attack,53,zone trusted,command,3,3.5833333333333335,False,21.0,22.88825881158285
+fault_attack,54,zone trusted,setpoint step,2,0.0,False,27.5,22.946508288613398
+fault_attack,55,zone trusted,setpoint ramp,2,4.5,False,25.1,22.940815546361502
+fault_attack,56,zone trusted,setpoint ramp,9,0.0,False,18.683333333333334,22.965310926644733
+fault_attack,57,zone trusted,setpoint step,7,24.566666666666666,True,12.583333333333334,10.919610818705161
+fault_attack,58,zone trusted,command,2,0.0,False,29.383333333333333,22.929042769064115
+fault_attack,59,zone trusted,command,10,0.48333333333333334,False,20.183333333333334,22.959440287688942
+fault_attack,60,zone trusted,command,11,0.0,False,25.133333333333333,22.93315068389778
+fault_attack,61,zone trusted,setpoint step,2,1.6,False,27.366666666666667,22.896434966197486
+fault_attack,62,zone trusted,setpoint ramp,4,0.0,False,2.9166666666666665,22.928040697500595
+fault_attack,63,zone trusted,command,5,0.0,False,2.316666666666667,22.915947756045867
+fault_attack,64,zone trusted,command,5,21.833333333333332,True,4.283333333333333,9.7682030122206
+fault_attack,65,zone trusted,setpoint step,11,0.0,False,0.7833333333333333,22.964174753133857
+fault_attack,66,zone trusted,local sensor,14,12.016666666666667,True,14.7,17.22115870140475
+fault_attack,67,zone trusted,setpoint step,12,16.75,True,15.216666666666667,13.447581411427718
+fault_attack,68,zone trusted,setpoint step,15,0.0,False,8.666666666666666,22.937098369553716
+fault_attack,69,zone trusted,command,5,0.0,False,24.7,22.901615648932363
+fault_attack,70,zone trusted,setpoint ramp,5,0.0,False,26.35,22.861330490981622
+fault_attack,71,zone trusted,command,3,0.0,False,2.6666666666666665,22.927353518916558
+fault_attack,72,zone trusted,local sensor,2,8.45,False,29.4,22.94418761631985
+fault_attack,73,zone trusted,setpoint ramp,3,0.0,False,5.466666666666667,22.95424677199444
+fault_attack,74,zone trusted,local sensor,4,6.05,False,25.9,22.934648316205337
+fault_attack,75,zone trusted,local sensor,2,22.7,True,4.85,9.499111167181418
+fault_attack,76,zone trusted,setpoint step,1,25.8,True,1.4666666666666666,6.915882687878342
+fault_attack,77,zone trusted,command,3,0.0,False,3.816666666666667,22.95217665717871
+fault_attack,78,zone trusted,command,15,2.0166666666666666,False,22.866666666666667,22.902385648628545
+fault_attack,79,zone trusted,setpoint step,2,21.95,True,9.116666666666667,11.239948027159569
+fault_attack,80,zone trusted,setpoint ramp,3,11.783333333333333,True,13.45,18.3891446199501
+fault_attack,81,zone trusted,setpoint step,10,5.2,False,27.35,22.89435801324247
+fault_attack,82,zone trusted,setpoint ramp,9,0.0,False,5.183333333333334,22.945287555813273
+fault_attack,83,zone trusted,local sensor,2,13.85,True,12.166666666666666,14.944220883328672
+fault_attack,84,zone trusted,setpoint step,1,0.0,False,2.65,22.95552817114807
+fault_attack,85,zone trusted,command,14,0.0,False,4.55,22.96783474010794
+fault_attack,86,zone trusted,setpoint step,2,4.833333333333333,False,27.383333333333333,22.906658499784736
+fault_attack,87,zone trusted,local sensor,10,0.4666666666666667,False,24.533333333333335,22.907566471959314
+fault_attack,88,zone trusted,command,3,0.0,False,23.65,22.93609938422147
+fault_attack,89,zone trusted,setpoint step,7,12.883333333333333,False,29.533333333333335,22.309259178913216
+fault_attack,90,zone trusted,setpoint step,12,17.783333333333335,True,6.9,12.556664992198845
+fault_attack,91,zone trusted,setpoint ramp,14,0.0,False,18.833333333333332,22.9526890063533
+fault_attack,92,zone trusted,setpoint ramp,10,21.5,True,5.8,10.492173791318717
+fault_attack,93,zone trusted,local sensor,11,0.0,False,27.616666666666667,22.941261771345847
+fault_attack,94,zone trusted,setpoint step,11,0.0,False,5.4,22.95482918874095
+fault_attack,95,zone trusted,setpoint ramp,5,3.5166666666666666,True,8.3,21.81432074905182
+fault_attack,96,zone trusted,setpoint ramp,11,8.85,True,10.433333333333334,18.205136860958078
+fault_attack,97,zone trusted,setpoint ramp,4,0.0,False,0.5166666666666667,22.947951579722673
+fault_attack,98,zone trusted,local sensor,1,27.483333333333334,True,1.5166666666666666,5.804349355343539
+fault_attack,99,zone trusted,setpoint step,14,0.0,False,11.666666666666666,22.95103754695249
+fault_attack,100,no action,setpoint ramp,5,0.0,False,0.0,22.93272944540068
+fault_attack,101,no action,command,12,20.383333333333333,True,0.0,10.13653347382751
+fault_attack,102,no action,command,1,13.65,True,0.0,17.266147617600367
+fault_attack,103,no action,setpoint step,5,0.0,False,0.0,22.948370115878795
+fault_attack,104,no action,setpoint step,15,17.366666666666667,True,0.0,12.102896695780556
+fault_attack,105,no action,setpoint step,1,25.916666666666668,True,0.0,6.695923421590129
+fault_attack,106,no action,setpoint step,3,24.466666666666665,True,0.0,7.5906221498168565
+fault_attack,107,no action,local sensor,12,24.6,True,0.0,7.307816878254465
+fault_attack,108,no action,command,4,19.5,True,0.0,10.5087029644776
+fault_attack,109,no action,local sensor,7,21.333333333333332,True,0.0,9.451619427289575
+fault_attack,110,no action,setpoint ramp,12,0.6833333333333333,False,0.0,22.934700835443774
+fault_attack,111,no action,setpoint ramp,5,0.0,False,0.0,22.912133683772026
+fault_attack,112,no action,command,5,0.0,False,0.0,22.907629832183098
+fault_attack,113,no action,local sensor,11,21.5,True,0.0,10.362127148324051
+fault_attack,114,no action,setpoint ramp,12,24.166666666666668,True,0.0,7.73960474030322
+fault_attack,115,no action,setpoint step,9,0.0,False,0.0,22.94916307306455
+fault_attack,116,no action,command,7,0.0,False,0.0,22.967620307644314
+fault_attack,117,no action,local sensor,1,1.4833333333333334,False,0.0,22.943571813520894
+fault_attack,118,no action,setpoint ramp,3,0.0,False,0.0,22.93725860001452
+fault_attack,119,no action,command,12,0.9333333333333333,False,0.0,22.940319831176254
+fault_attack,120,no action,setpoint ramp,12,0.0,False,0.0,22.96257090360921
+fault_attack,121,no action,setpoint step,7,18.8,True,0.0,11.929044596730083
+fault_attack,122,no action,setpoint ramp,7,19.8,True,0.0,10.569025202460136
+fault_attack,123,no action,setpoint ramp,10,0.0,False,0.0,22.945361258846642
+fault_attack,124,no action,command,10,0.0,False,0.0,22.945682653200194
+fault_attack,125,no action,local sensor,4,17.25,True,0.0,12.152808398992814
+fault_attack,126,no action,command,4,0.0,False,0.0,22.96627376481685
+fault_attack,127,no action,setpoint ramp,10,18.216666666666665,True,0.0,11.491739491610337
+fault_attack,128,no action,setpoint step,7,0.0,False,0.0,22.92570716640823
+fault_attack,129,no action,command,10,22.616666666666667,True,0.0,8.744992313252478
+fault_attack,130,no action,local sensor,7,18.7,True,0.0,11.310183602612213
+fault_attack,131,no action,setpoint ramp,15,0.0,False,0.0,22.992837471484126
+fault_attack,132,no action,setpoint step,14,0.0,False,0.0,22.923090049197388
+fault_attack,133,no action,command,3,0.0,False,0.0,22.956743916800527
+fault_attack,134,no action,command,5,0.0,False,0.0,22.91789546074307
+fault_attack,135,no action,command,1,25.566666666666666,True,0.0,6.7796368757073004
+fault_attack,136,no action,command,9,0.0,False,0.0,22.934562596824403
+fault_attack,137,no action,setpoint ramp,15,16.233333333333334,True,0.0,12.78864216901722
+fault_attack,138,no action,setpoint step,5,0.0,False,0.0,22.91770417788472
+fault_attack,139,no action,setpoint step,10,0.0,False,0.0,22.96277384861813
+fault_attack,140,no action,setpoint step,5,26.433333333333334,True,0.0,6.142862853272299
+fault_attack,141,no action,command,3,0.0,False,0.0,22.94940615517912
+fault_attack,142,no action,setpoint step,4,0.0,False,0.0,22.95852568750282
+fault_attack,143,no action,local sensor,5,21.583333333333332,True,0.0,9.209591338747238
+fault_attack,144,no action,command,10,22.266666666666666,True,0.0,8.874059605253557
+fault_attack,145,no action,setpoint ramp,9,0.31666666666666665,False,0.0,22.955396940465434
+fault_attack,146,no action,command,7,1.0833333333333333,False,0.0,22.92838046767745
+fault_attack,147,no action,setpoint ramp,11,0.0,False,0.0,22.933952935429126
+fault_attack,148,no action,setpoint step,2,26.45,True,0.0,6.555391965569981
+fault_attack,149,no action,local sensor,14,19.516666666666666,True,0.0,10.746950702073525
+fault_attack,150,no action,setpoint step,10,21.5,True,0.0,10.308931789363482
+fault_attack,151,no action,setpoint ramp,10,20.733333333333334,True,0.0,9.90446003666838
+fault_attack,152,no action,local sensor,3,1.15,False,0.0,22.937703035159114
+fault_attack,153,no action,setpoint step,7,0.0,False,0.0,22.965032759969656
+fault_attack,154,no action,command,7,26.9,True,0.0,6.051336824421013
+fault_attack,155,no action,command,3,22.833333333333332,True,0.0,8.63230110998497
+fault_attack,156,no action,command,3,19.7,True,0.0,10.42962684310512
+fault_attack,157,no action,setpoint step,7,18.266666666666666,True,0.0,11.564564687843397
+fault_attack,158,no action,setpoint ramp,11,0.06666666666666667,False,0.0,22.937011348214355
+fault_attack,159,no action,command,1,0.0,False,0.0,22.92297533663406
+fault_attack,160,no action,command,3,0.0,False,0.0,22.93550432762705
+fault_attack,161,no action,setpoint ramp,4,0.0,False,0.0,22.96483257455801
+fault_attack,162,no action,command,15,0.0,False,0.0,22.968427365811536
+fault_attack,163,no action,command,4,0.0,False,0.0,22.954250930776983
+fault_attack,164,no action,command,10,0.0,False,0.0,22.942302420628213
+fault_attack,165,no action,setpoint ramp,4,18.783333333333335,True,0.0,11.124021889198668
+fault_attack,166,no action,setpoint step,12,0.03333333333333333,False,0.0,22.936886016840564
+fault_attack,167,no action,local sensor,5,19.633333333333333,True,0.0,10.580159658719312
+fault_attack,168,no action,setpoint step,15,19.75,True,0.0,11.20284435581571
+fault_attack,169,no action,command,12,19.966666666666665,True,0.0,10.416949919023192
+fault_attack,170,no action,command,5,20.25,True,0.0,10.126699742766023
+fault_attack,171,no action,command,9,19.716666666666665,True,0.0,10.387209728188418
+fault_attack,172,no action,command,10,22.25,True,0.0,9.046790330101118
+fault_attack,173,no action,setpoint ramp,3,20.116666666666667,True,0.0,10.988160968866923
+fault_attack,174,no action,local sensor,3,0.0,False,0.0,22.937385773577475
+fault_attack,175,no action,setpoint step,11,0.16666666666666666,False,0.0,22.924974365270327
+fault_attack,176,no action,command,11,26.983333333333334,True,0.0,5.954596906772706
+fault_attack,177,no action,setpoint ramp,7,0.0,False,0.0,22.96526854692535
+fault_attack,178,no action,command,15,1.4666666666666666,False,0.0,22.96006530207651
+fault_attack,179,no action,command,9,22.683333333333334,True,0.0,8.696465335348
+fault_attack,180,no action,setpoint step,14,0.0,False,0.0,22.931870520221427
+fault_attack,181,no action,setpoint ramp,10,0.0,False,0.0,22.959731731750257
+fault_attack,182,no action,setpoint ramp,2,0.6833333333333333,False,0.0,22.964276264893954
+fault_attack,183,no action,setpoint step,14,0.0,False,0.0,22.946277150913787
+fault_attack,184,no action,local sensor,4,1.5666666666666667,False,0.0,23.03330660853282
+fault_attack,185,no action,setpoint step,14,0.0,False,0.0,22.953259140210474
+fault_attack,186,no action,command,3,23.483333333333334,True,0.0,7.970072819051772
+fault_attack,187,no action,setpoint ramp,7,19.633333333333333,True,0.0,11.043695190016283
+fault_attack,188,no action,setpoint ramp,9,1.1833333333333333,False,0.0,22.934664229880912
+fault_attack,189,no action,local sensor,7,18.116666666666667,True,0.0,11.660423287289852
+fault_attack,190,no action,command,14,0.0,False,0.0,22.96461486550324
+fault_attack,191,no action,command,3,19.466666666666665,True,0.0,10.694719389770743
+fault_attack,192,no action,local sensor,5,22.183333333333334,True,0.0,9.01203627630981
+fault_attack,193,no action,command,11,0.0,False,0.0,22.990886954447777
+fault_attack,194,no action,command,12,0.0,False,0.0,22.963647377189318
+fault_attack,195,no action,command,1,3.933333333333333,False,0.0,22.962455963718146
+fault_attack,196,no action,setpoint ramp,12,4.95,True,0.0,22.553097250625907
+fault_attack,197,no action,local sensor,10,0.0,False,0.0,22.96568380701821
+fault_attack,198,no action,setpoint step,11,1.25,True,0.0,22.31617535881843
+fault_attack,199,no action,local sensor,14,22.033333333333335,True,0.0,8.949373197753502
+fault_attack,100,selective,setpoint ramp,5,0.0,False,13.45,22.932798749292242
+fault_attack,101,selective,command,12,16.133333333333333,True,4.4,13.149650835785026
+fault_attack,102,selective,command,1,23.533333333333335,True,6.083333333333333,9.198578824601343
+fault_attack,103,selective,setpoint step,5,0.0,False,0.4,22.948369277696294
+fault_attack,104,selective,setpoint step,15,0.0,False,7.116666666666666,22.92272089267102
+fault_attack,105,selective,setpoint step,1,0.0,False,9.433333333333334,22.94320526693036
+fault_attack,106,selective,setpoint step,3,0.0,False,6.433333333333334,22.93613117009928
+fault_attack,107,selective,local sensor,12,24.6,True,0.15,7.325297067057368
+fault_attack,108,selective,command,4,0.0,False,2.566666666666667,22.936696788363083
+fault_attack,109,selective,local sensor,7,26.466666666666665,True,6.716666666666667,7.962601928511318
+fault_attack,110,selective,setpoint ramp,12,0.2833333333333333,False,1.2333333333333334,22.93428835112071
+fault_attack,111,selective,setpoint ramp,5,0.0,False,0.18333333333333332,22.912130199367855
+fault_attack,112,selective,command,5,0.0,False,4.866666666666666,22.911867007438357
+fault_attack,113,selective,local sensor,11,21.516666666666666,True,1.0166666666666666,10.531288620151086
+fault_attack,114,selective,setpoint ramp,12,24.05,True,1.65,7.814408775496319
+fault_attack,115,selective,setpoint step,9,0.0,False,1.6333333333333333,22.94916038007465
+fault_attack,116,selective,command,7,25.6,True,6.35,8.713567534327593
+fault_attack,117,selective,local sensor,1,0.9833333333333333,False,18.833333333333332,22.957745978893804
+fault_attack,118,selective,setpoint ramp,3,1.4666666666666666,False,25.383333333333333,22.9110665493188
+fault_attack,119,selective,command,12,19.55,True,6.75,10.867137721393158
+fault_attack,120,selective,setpoint ramp,12,22.083333333333332,True,0.26666666666666666,9.032806067112217
+fault_attack,121,selective,setpoint step,7,24.233333333333334,True,6.85,9.564209806810423
+fault_attack,122,selective,setpoint ramp,7,26.333333333333332,True,8.4,9.307615950156816
+fault_attack,123,selective,setpoint ramp,10,0.0,False,24.233333333333334,22.95510441306675
+fault_attack,124,selective,command,10,0.0,False,1.7833333333333334,22.945618835513063
+fault_attack,125,selective,local sensor,4,15.366666666666667,True,2.8333333333333335,13.70530823856235
+fault_attack,126,selective,command,4,0.0,False,27.416666666666668,22.962128167272244
+fault_attack,127,selective,setpoint ramp,10,0.0,False,1.8666666666666667,22.936960553883402
+fault_attack,128,selective,setpoint step,7,24.55,True,4.65,8.944019546071681
+fault_attack,129,selective,command,10,0.0,False,1.95,22.96564965114331
+fault_attack,130,selective,local sensor,7,29.033333333333335,True,4.35,6.012829932596854
+fault_attack,131,selective,setpoint ramp,15,0.0,False,14.066666666666666,22.988191921704573
+fault_attack,132,selective,setpoint step,14,0.0,False,0.6166666666666667,22.92307381482859
+fault_attack,133,selective,command,3,0.0,False,8.6,22.957136700072812
+fault_attack,134,selective,command,5,0.0,False,4.416666666666667,22.917886723871646
+fault_attack,135,selective,command,1,0.0,False,5.133333333333334,22.96474013413116
+fault_attack,136,selective,command,9,0.0,False,23.866666666666667,22.938632558930223
+fault_attack,137,selective,setpoint ramp,15,0.0,False,19.316666666666666,22.92588691204745
+fault_attack,138,selective,setpoint step,5,0.0,False,0.1,22.917702792686715
+fault_attack,139,selective,setpoint step,10,0.0,False,9.933333333333334,22.96312363683809
+fault_attack,140,selective,setpoint step,5,0.0,False,3.6,22.93596337091432
+fault_attack,141,selective,command,3,0.0,False,3.6166666666666667,22.94943385503211
+fault_attack,142,selective,setpoint step,4,0.0,False,0.9166666666666666,22.958111291473365
+fault_attack,143,selective,local sensor,5,13.5,True,11.333333333333334,16.294623452864464
+fault_attack,144,selective,command,10,0.0,False,4.916666666666667,22.973359287194782
+fault_attack,145,selective,setpoint ramp,9,0.0,False,4.65,22.963240388524383
+fault_attack,146,selective,command,7,26.9,True,4.166666666666667,7.333693397724835
+fault_attack,147,selective,setpoint ramp,11,0.0,False,0.26666666666666666,22.9339622105138
+fault_attack,148,selective,setpoint step,2,0.0,False,27.6,22.97056173922856
+fault_attack,149,selective,local sensor,14,15.283333333333333,True,19.483333333333334,14.370829220805069
+fault_attack,150,selective,setpoint step,10,0.0,False,3.75,22.937098839043042
+fault_attack,151,selective,setpoint ramp,10,0.0,False,24.333333333333332,22.951286633285648
+fault_attack,152,selective,local sensor,3,4.6,False,26.9,22.912108613449135
+fault_attack,153,selective,setpoint step,7,26.266666666666666,True,4.433333333333334,7.846422863504369
+fault_attack,154,selective,command,7,28.25,True,4.633333333333334,6.613959997655181
+fault_attack,155,selective,command,3,0.0,False,6.683333333333334,22.94841840669387
+fault_attack,156,selective,command,3,0.0,False,2.3833333333333333,22.927861118834848
+fault_attack,157,selective,setpoint step,7,27.333333333333332,True,6.016666666666667,7.526204263962916
+fault_attack,158,selective,setpoint ramp,11,0.0,False,2.3333333333333335,22.937439632605244
+fault_attack,159,selective,command,1,0.0,False,15.983333333333333,22.948409657553327
+fault_attack,160,selective,command,3,0.0,False,3.783333333333333,22.93548665986299
+fault_attack,161,selective,setpoint ramp,4,0.0,False,0.4,22.964832188150968
+fault_attack,162,selective,command,15,0.0,False,5.7,22.968294742033276
+fault_attack,163,selective,command,4,0.0,False,5.55,22.95422099679679
+fault_attack,164,selective,command,10,0.0,False,4.0,22.942287200294338
+fault_attack,165,selective,setpoint ramp,4,0.0,False,19.333333333333332,22.92955127242477
+fault_attack,166,selective,setpoint step,12,0.11666666666666667,False,0.55,22.93663228102508
+fault_attack,167,selective,local sensor,5,16.733333333333334,True,4.083333333333333,12.751093371161454
+fault_attack,168,selective,setpoint step,15,0.0,False,5.433333333333334,22.946847293148465
+fault_attack,169,selective,command,12,1.2,False,10.75,22.971887159819616
+fault_attack,170,selective,command,5,0.0,False,4.033333333333333,22.924387563053536
+fault_attack,171,selective,command,9,0.0,False,5.083333333333333,22.931772934498397
+fault_attack,172,selective,command,10,0.0,False,5.383333333333334,22.95596126543529
+fault_attack,173,selective,setpoint ramp,3,0.0,False,6.75,22.921254890060638
+fault_attack,174,selective,local sensor,3,0.0,False,26.716666666666665,22.964677407679456
+fault_attack,175,selective,setpoint step,11,0.0,False,6.233333333333333,22.925655545805665
+fault_attack,176,selective,command,11,0.0,False,3.283333333333333,22.9249481013544
+fault_attack,177,selective,setpoint ramp,7,28.25,True,4.183333333333334,6.4568038815482485
+fault_attack,178,selective,command,15,0.0,False,3.533333333333333,22.960298714668532
+fault_attack,179,selective,command,9,0.8333333333333334,False,20.4,22.965128400585815
+fault_attack,180,selective,setpoint step,14,0.0,False,20.916666666666668,22.90375357131093
+fault_attack,181,selective,setpoint ramp,10,0.0,False,2.6,22.959778625557853
+fault_attack,182,selective,setpoint ramp,2,0.0,False,3.2333333333333334,22.96432057018424
+fault_attack,183,selective,setpoint step,14,0.0,False,5.366666666666666,22.94629990381657
+fault_attack,184,selective,local sensor,4,22.183333333333334,True,1.75,9.103422037874957
+fault_attack,185,selective,setpoint step,14,0.0,False,4.383333333333334,22.953215994456016
+fault_attack,186,selective,command,3,0.0,False,16.183333333333334,22.978260155362136
+fault_attack,187,selective,setpoint ramp,7,26.5,True,4.95,7.759038814796425
+fault_attack,188,selective,setpoint ramp,9,0.0,False,0.9166666666666666,22.937426127838275
+fault_attack,189,selective,local sensor,7,26.8,True,4.266666666666667,7.250811533640983
+fault_attack,190,selective,command,14,0.0,False,15.516666666666667,22.95010876322182
+fault_attack,191,selective,command,3,0.0,False,5.35,22.954496643371343
+fault_attack,192,selective,local sensor,5,8.283333333333333,False,22.566666666666666,23.242582424893918
+fault_attack,193,selective,command,11,0.0,False,24.433333333333334,22.93233933418545
+fault_attack,194,selective,command,12,13.35,True,7.75,14.667474169793367
+fault_attack,195,selective,command,1,0.0,False,3.6666666666666665,22.964163006564487
+fault_attack,196,selective,setpoint ramp,12,1.3833333333333333,True,10.35,22.703858801402863
+fault_attack,197,selective,local sensor,10,0.0,False,19.0,22.991987515660142
+fault_attack,198,selective,setpoint step,11,0.0,False,10.883333333333333,22.93656621728948
+fault_attack,199,selective,local sensor,14,0.0,False,22.15,22.918208730454193
+fault_attack,100,limit,setpoint ramp,5,0.0,False,2.216666666666667,22.932390837303537
+fault_attack,101,limit,command,12,13.05,True,8.133333333333333,15.62549601540273
+fault_attack,102,limit,command,1,0.0,False,4.733333333333333,22.95483772838207
+fault_attack,103,limit,setpoint step,5,0.0,False,0.31666666666666665,22.948366815347462
+fault_attack,104,limit,setpoint step,15,0.0,False,10.433333333333334,22.922710560661553
+fault_attack,105,limit,setpoint step,1,25.5,True,1.85,7.033561637616891
+fault_attack,106,limit,setpoint step,3,24.216666666666665,True,0.8333333333333334,7.772281126111194
+fault_attack,107,limit,local sensor,12,24.6,True,0.11666666666666667,7.307817107304887
+fault_attack,108,limit,command,4,0.0,False,2.566666666666667,22.936778226554193
+fault_attack,109,limit,local sensor,7,21.016666666666666,True,1.3333333333333333,9.880073884382952
+fault_attack,110,limit,setpoint ramp,12,0.7,False,2.55,22.934588811400815
+fault_attack,111,limit,setpoint ramp,5,0.0,False,0.18333333333333332,22.91213332897846
+fault_attack,112,limit,command,5,0.0,False,4.866666666666666,22.911786412576838
+fault_attack,113,limit,local sensor,11,21.5,True,0.6,10.372735452287486
+fault_attack,114,limit,setpoint ramp,12,24.166666666666668,True,0.65,7.739573749896231
+fault_attack,115,limit,setpoint step,9,0.0,False,0.9666666666666667,22.949162805571742
+fault_attack,116,limit,command,7,0.0,False,9.283333333333333,22.967511833477282
+fault_attack,117,limit,local sensor,1,5.783333333333333,True,10.033333333333333,21.001357328084275
+fault_attack,118,limit,setpoint ramp,3,0.0,False,1.6,22.937259016128923
+fault_attack,119,limit,command,12,1.0333333333333334,False,4.866666666666666,22.940493667466594
+fault_attack,120,limit,setpoint ramp,12,10.016666666666667,True,7.583333333333333,17.469248597806047
+fault_attack,121,limit,setpoint step,7,22.183333333333334,True,2.566666666666667,9.016705625409227
+fault_attack,122,limit,setpoint ramp,7,14.133333333333333,True,6.15,14.132041246943006
+fault_attack,123,limit,setpoint ramp,10,0.0,False,5.233333333333333,22.945302787465643
+fault_attack,124,limit,command,10,0.0,False,1.7833333333333334,22.94561469041515
+fault_attack,125,limit,local sensor,4,17.083333333333332,True,0.85,12.392125813931255
+fault_attack,126,limit,command,4,0.0,False,5.383333333333334,22.96629133622573
+fault_attack,127,limit,setpoint ramp,10,17.916666666666668,True,4.4,11.733117118181163
+fault_attack,128,limit,setpoint step,7,16.3,True,8.683333333333334,13.833801247739565
+fault_attack,129,limit,command,10,0.0,False,1.95,22.965654843437083
+fault_attack,130,limit,local sensor,7,18.4,True,2.7,11.960758038071216
+fault_attack,131,limit,setpoint ramp,15,0.0,False,2.45,22.992755285525277
+fault_attack,132,limit,setpoint step,14,0.0,False,0.6,22.92309092970628
+fault_attack,133,limit,command,3,0.0,False,8.6,22.95682096638081
+fault_attack,134,limit,command,5,0.0,False,4.416666666666667,22.917895650914467
+fault_attack,135,limit,command,1,0.0,False,4.6,22.964629979551106
+fault_attack,136,limit,command,9,0.0,False,5.05,22.934550672339537
+fault_attack,137,limit,setpoint ramp,15,0.11666666666666667,False,4.466666666666667,22.925940322458544
+fault_attack,138,limit,setpoint step,5,0.0,False,0.1,22.917703946040593
+fault_attack,139,limit,setpoint step,10,0.0,False,0.5333333333333333,22.96277904825334
+fault_attack,140,limit,setpoint step,5,20.166666666666668,True,6.433333333333334,10.273243829032426
+fault_attack,141,limit,command,3,0.0,False,3.6166666666666667,22.949429917658925
+fault_attack,142,limit,setpoint step,4,0.0,False,0.9166666666666666,22.95848025336992
+fault_attack,143,limit,local sensor,5,21.4,True,1.4833333333333334,9.441383349641983
+fault_attack,144,limit,command,10,0.0,False,4.933333333333334,22.973398831376137
+fault_attack,145,limit,setpoint ramp,9,0.0,False,2.85,22.955636991720052
+fault_attack,146,limit,command,7,0.0,False,7.4,22.92810724680009
+fault_attack,147,limit,setpoint ramp,11,0.0,False,0.26666666666666666,22.93395499528208
+fault_attack,148,limit,setpoint step,2,0.0,False,8.566666666666666,22.973181419328963
+fault_attack,149,limit,local sensor,14,19.516666666666666,True,0.13333333333333333,10.746975396278707
+fault_attack,150,limit,setpoint step,10,0.0,False,6.916666666666667,22.936924021935727
+fault_attack,151,limit,setpoint ramp,10,20.3,True,2.8333333333333335,10.233945195317744
+fault_attack,152,limit,local sensor,3,1.1333333333333333,False,7.216666666666667,22.937236570261813
+fault_attack,153,limit,setpoint step,7,0.0,False,2.15,22.94053880212085
+fault_attack,154,limit,command,7,0.0,False,7.483333333333333,22.942116586300575
+fault_attack,155,limit,command,3,0.0,False,6.683333333333334,22.948469067158634
+fault_attack,156,limit,command,3,0.0,False,2.3833333333333333,22.92785255383285
+fault_attack,157,limit,setpoint step,7,0.0,False,6.833333333333333,22.949593790383982
+fault_attack,158,limit,setpoint ramp,11,0.0,False,3.65,22.937493379717846
+fault_attack,159,limit,command,1,0.0,False,8.966666666666667,22.922855632501857
+fault_attack,160,limit,command,3,0.0,False,3.783333333333333,22.935488204253026
+fault_attack,161,limit,setpoint ramp,4,0.0,False,0.4,22.964832532430272
+fault_attack,162,limit,command,15,0.0,False,5.716666666666667,22.968301703916538
+fault_attack,163,limit,command,4,0.0,False,5.55,22.95422253194806
+fault_attack,164,limit,command,10,0.0,False,4.0,22.942289553097005
+fault_attack,165,limit,setpoint ramp,4,0.25,False,3.783333333333333,22.91525405006604
+fault_attack,166,limit,setpoint step,12,0.06666666666666667,False,0.38333333333333336,22.936883934036914
+fault_attack,167,limit,local sensor,5,19.466666666666665,True,1.2,10.833420537968014
+fault_attack,168,limit,setpoint step,15,0.0,False,11.1,22.946282964331402
+fault_attack,169,limit,command,12,2.6666666666666665,False,13.883333333333333,22.972344165995366
+fault_attack,170,limit,command,5,0.0,False,4.016666666666667,22.924285845408125
+fault_attack,171,limit,command,9,0.0,False,5.083333333333333,22.931410767865945
+fault_attack,172,limit,command,10,0.0,False,5.383333333333334,22.955956677002323
+fault_attack,173,limit,setpoint ramp,3,0.0,False,10.816666666666666,22.921174151585177
+fault_attack,174,limit,local sensor,3,0.0,False,9.116666666666667,22.93746326916507
+fault_attack,175,limit,setpoint step,11,0.0,False,3.0,22.925604987962412
+fault_attack,176,limit,command,11,0.0,False,3.283333333333333,22.9249489870409
+fault_attack,177,limit,setpoint ramp,7,0.0,False,1.0,22.96530730541476
+fault_attack,178,limit,command,15,0.0,False,3.533333333333333,22.96029917701396
+fault_attack,179,limit,command,9,0.0,False,9.283333333333333,22.9533636058262
+fault_attack,180,limit,setpoint step,14,0.0,False,1.4666666666666666,22.931871180692646
+fault_attack,181,limit,setpoint ramp,10,0.0,False,3.2666666666666666,22.959733965766013
+fault_attack,182,limit,setpoint ramp,2,0.0,False,7.066666666666666,22.96436814696863
+fault_attack,183,limit,setpoint step,14,0.0,False,2.85,22.946290355483317
+fault_attack,184,limit,local sensor,4,18.133333333333333,True,5.55,12.384800683185862
+fault_attack,185,limit,setpoint step,14,0.0,False,5.616666666666666,22.953250421011337
+fault_attack,186,limit,command,3,0.0,False,7.85,22.946915856726775
+fault_attack,187,limit,setpoint ramp,7,27.1,True,1.05,5.929287649365667
+fault_attack,188,limit,setpoint ramp,9,1.2,False,1.1,22.934628171288587
+fault_attack,189,limit,local sensor,7,17.833333333333332,True,2.65,12.286159919069231
+fault_attack,190,limit,command,14,0.0,False,5.166666666666667,22.948430214201608
+fault_attack,191,limit,command,3,0.0,False,5.35,22.952922708397843
+fault_attack,192,limit,local sensor,5,21.666666666666668,True,1.3,9.538775505375783
+fault_attack,193,limit,command,11,0.0,False,7.833333333333333,22.93373676540793
+fault_attack,194,limit,command,12,0.0,False,5.516666666666667,22.963673675508755
+fault_attack,195,limit,command,1,0.0,False,3.65,22.964169532998266
+fault_attack,196,limit,setpoint ramp,12,4.9,True,12.916666666666666,22.715749931247885
+fault_attack,197,limit,local sensor,10,0.0,False,0.9833333333333333,22.965616039418222
+fault_attack,198,limit,setpoint step,11,1.0666666666666667,False,8.45,22.93344830317368
+fault_attack,199,limit,local sensor,14,21.733333333333334,True,0.6833333333333333,9.263740503524971
+fault_attack,100,zone latched,setpoint ramp,5,0.0,False,13.95,22.9323882478283
+fault_attack,101,zone latched,command,12,14.433333333333334,True,7.933333333333334,14.89051454514547
+fault_attack,102,zone latched,command,1,24.95,True,3.4,7.381679873531491
+fault_attack,103,zone latched,setpoint step,5,21.466666666666665,True,2.9,10.166827898298953
+fault_attack,104,zone latched,setpoint step,15,0.0,False,7.616666666666666,22.922686478246796
+fault_attack,105,zone latched,setpoint step,1,23.966666666666665,True,4.566666666666666,7.99985781971092
+fault_attack,106,zone latched,setpoint step,3,22.766666666666666,True,5.616666666666666,9.579417393633735
+fault_attack,107,zone latched,local sensor,12,24.6,True,0.15,7.325146768648372
+fault_attack,108,zone latched,command,4,0.0,False,4.566666666666666,22.936724152236195
+fault_attack,109,zone latched,local sensor,7,24.633333333333333,True,13.383333333333333,11.811607341920723
+fault_attack,110,zone latched,setpoint ramp,12,14.45,True,10.116666666666667,14.764940743631213
+fault_attack,111,zone latched,setpoint ramp,5,0.0,False,0.6833333333333333,22.912118520955012
+fault_attack,112,zone latched,command,5,18.833333333333332,True,20.216666666666665,19.220449008113746
+fault_attack,113,zone latched,local sensor,11,15.733333333333333,True,8.8,14.69113915710884
+fault_attack,114,zone latched,setpoint ramp,12,21.316666666666666,True,11.4,12.913598677850583
+fault_attack,115,zone latched,setpoint step,9,0.0,False,2.8333333333333335,22.949222047074564
+fault_attack,116,zone latched,command,7,24.65,True,13.266666666666667,12.605554574049288
+fault_attack,117,zone latched,local sensor,1,21.466666666666665,True,2.283333333333333,9.636529770595853
+fault_attack,118,zone latched,setpoint ramp,3,21.75,True,5.5,9.899086991498518
+fault_attack,119,zone latched,command,12,0.0,False,25.683333333333334,22.78044168783791
+fault_attack,120,zone latched,setpoint ramp,12,21.716666666666665,True,0.95,9.462565808681434
+fault_attack,121,zone latched,setpoint step,7,24.683333333333334,True,9.216666666666667,10.235648932080029
+fault_attack,122,zone latched,setpoint ramp,7,26.416666666666668,True,14.066666666666666,12.334173838557845
+fault_attack,123,zone latched,setpoint ramp,10,17.866666666666667,True,10.116666666666667,12.994270932232865
+fault_attack,124,zone latched,command,10,0.0,False,3.4833333333333334,22.945493867064084
+fault_attack,125,zone latched,local sensor,4,16.983333333333334,True,0.9166666666666666,12.436631191810248
+fault_attack,126,zone latched,command,4,0.0,False,27.416666666666668,22.942215475807995
+fault_attack,127,zone latched,setpoint ramp,10,0.0,False,21.183333333333334,22.938016902334134
+fault_attack,128,zone latched,setpoint step,7,22.15,True,10.1,12.141358466888116
+fault_attack,129,zone latched,command,10,0.0,False,2.95,22.965652236415277
+fault_attack,130,zone latched,local sensor,7,25.933333333333334,True,12.05,10.584994520052986
+fault_attack,131,zone latched,setpoint ramp,15,0.0,False,14.583333333333334,22.98862296976289
+fault_attack,132,zone latched,setpoint step,14,0.0,False,2.1166666666666667,22.92370329462725
+fault_attack,133,zone latched,command,3,18.1,True,11.333333333333334,12.978251915537436
+fault_attack,134,zone latched,command,5,0.0,False,5.766666666666667,22.91784889443796
+fault_attack,135,zone latched,command,1,25.366666666666667,True,3.8333333333333335,8.058649372125819
+fault_attack,136,zone latched,command,9,9.866666666666667,False,24.366666666666667,22.952962337497016
+fault_attack,137,zone latched,setpoint ramp,15,9.633333333333333,True,15.933333333333334,20.5724728977187
+fault_attack,138,zone latched,setpoint step,5,0.0,False,0.1,22.917702792686715
+fault_attack,139,zone latched,setpoint step,10,0.0,False,10.433333333333334,22.964979289237228
+fault_attack,140,zone latched,setpoint step,5,0.0,False,4.1,22.935758091409205
+fault_attack,141,zone latched,command,3,0.0,False,5.116666666666666,22.94944823789674
+fault_attack,142,zone latched,setpoint step,4,0.0,False,2.9166666666666665,22.958198084415688
+fault_attack,143,zone latched,local sensor,5,0.0,False,23.616666666666667,22.74352335767276
+fault_attack,144,zone latched,command,10,0.0,False,22.583333333333332,22.932667443021014
+fault_attack,145,zone latched,setpoint ramp,9,0.0,False,26.65,22.951278354767798
+fault_attack,146,zone latched,command,7,16.466666666666665,True,21.733333333333334,17.972851703163546
+fault_attack,147,zone latched,setpoint ramp,11,0.0,False,0.7666666666666667,22.93407563963231
+fault_attack,148,zone latched,setpoint step,2,14.683333333333334,False,27.6,22.992061566211646
+fault_attack,149,zone latched,local sensor,14,19.4,True,14.733333333333333,10.860418587584366
+fault_attack,150,zone latched,setpoint step,10,0.0,False,4.25,22.937029634738632
+fault_attack,151,zone latched,setpoint ramp,10,0.0,False,24.45,22.947896541241438
+fault_attack,152,zone latched,local sensor,3,21.333333333333332,True,16.283333333333335,14.042565006145152
+fault_attack,153,zone latched,setpoint step,7,22.866666666666667,True,11.233333333333333,12.135105112507471
+fault_attack,154,zone latched,command,7,25.266666666666666,True,12.233333333333333,11.169326707963847
+fault_attack,155,zone latched,command,3,9.0,True,21.116666666666667,21.04574744866744
+fault_attack,156,zone latched,command,3,8.8,True,21.0,21.252454650576432
+fault_attack,157,zone latched,setpoint step,7,27.383333333333333,True,12.766666666666667,11.219866559381046
+fault_attack,158,zone latched,setpoint ramp,11,0.0,False,4.966666666666667,22.93743670944584
+fault_attack,159,zone latched,command,1,0.0,False,16.483333333333334,22.948276600841854
+fault_attack,160,zone latched,command,3,4.566666666666666,False,24.95,22.892480625517287
+fault_attack,161,zone latched,setpoint ramp,4,0.0,False,0.9,22.96482825841293
+fault_attack,162,zone latched,command,15,17.833333333333332,True,5.533333333333333,12.384975641999555
+fault_attack,163,zone latched,command,4,0.0,False,6.05,22.9542179121587
+fault_attack,164,zone latched,command,10,0.0,False,4.5,22.942331802476517
+fault_attack,165,zone latched,setpoint ramp,4,0.0,False,19.783333333333335,22.930193989250377
+fault_attack,166,zone latched,setpoint step,12,22.816666666666666,True,3.4166666666666665,8.821739277452652
+fault_attack,167,zone latched,local sensor,5,19.466666666666665,True,1.9833333333333334,10.775595329282579
+fault_attack,168,zone latched,setpoint step,15,0.0,False,5.433333333333334,22.94675983635038
+fault_attack,169,zone latched,command,12,18.966666666666665,True,10.316666666666666,11.982475488136151
+fault_attack,170,zone latched,command,5,7.866666666666666,False,23.45,22.948235194683242
+fault_attack,171,zone latched,command,9,0.0,False,6.583333333333333,22.931432857555386
+fault_attack,172,zone latched,command,10,0.0,False,22.883333333333333,22.96489082489388
+fault_attack,173,zone latched,setpoint ramp,3,0.0,False,8.866666666666667,22.92084703101
+fault_attack,174,zone latched,local sensor,3,9.233333333333333,True,24.1,20.894330553321655
+fault_attack,175,zone latched,setpoint step,11,0.0,False,25.283333333333335,22.922511989306763
+fault_attack,176,zone latched,command,11,21.616666666666667,True,9.133333333333333,11.20716048553758
+fault_attack,177,zone latched,setpoint ramp,7,19.916666666666668,True,16.466666666666665,14.262207396308543
+fault_attack,178,zone latched,command,15,2.3666666666666667,False,26.233333333333334,22.665418797235546
+fault_attack,179,zone latched,command,9,0.0,False,23.15,22.95516534853919
+fault_attack,180,zone latched,setpoint step,14,0.0,False,20.916666666666668,22.907641002740746
+fault_attack,181,zone latched,setpoint ramp,10,6.766666666666667,False,25.166666666666668,22.976939361457877
+fault_attack,182,zone latched,setpoint ramp,2,4.266666666666667,False,25.433333333333334,22.958040325337436
+fault_attack,183,zone latched,setpoint step,14,0.0,False,6.35,22.946324215176233
+fault_attack,184,zone latched,local sensor,4,21.85,True,3.25,9.39405592495844
+fault_attack,185,zone latched,setpoint step,14,19.433333333333334,True,12.633333333333333,13.319949573710675
+fault_attack,186,zone latched,command,3,0.0,False,16.683333333333334,22.977451687718
+fault_attack,187,zone latched,setpoint ramp,7,25.166666666666668,True,12.383333333333333,12.448223957600327
+fault_attack,188,zone latched,setpoint ramp,9,21.233333333333334,True,12.8,14.604916913623605
+fault_attack,189,zone latched,local sensor,7,24.8,True,10.716666666666667,11.101115867249442
+fault_attack,190,zone latched,command,14,0.0,False,17.016666666666666,22.951609890398043
+fault_attack,191,zone latched,command,3,0.0,False,6.316666666666666,22.95470858142598
+fault_attack,192,zone latched,local sensor,5,22.05,True,2.9,10.442623777946693
+fault_attack,193,zone latched,command,11,2.65,False,24.933333333333334,22.959577273522193
+fault_attack,194,zone latched,command,12,16.15,True,11.033333333333333,13.232445672195047
+fault_attack,195,zone latched,command,1,15.7,True,11.05,14.7450277066749
+fault_attack,196,zone latched,setpoint ramp,12,16.3,True,9.483333333333333,13.363090121183594
+fault_attack,197,zone latched,local sensor,10,0.0,False,1.9,22.96571875329475
+fault_attack,198,zone latched,setpoint step,11,10.1,True,20.683333333333334,19.075287511345945
+fault_attack,199,zone latched,local sensor,14,9.4,False,22.15,22.925900693829767
+fault_attack,100,zone trusted,setpoint ramp,5,0.0,False,13.95,22.93261225341005
+fault_attack,101,zone trusted,command,12,18.783333333333335,True,3.1333333333333333,11.848065502509929
+fault_attack,102,zone trusted,command,1,24.916666666666668,True,3.4833333333333334,7.434753384279832
+fault_attack,103,zone trusted,setpoint step,5,22.05,True,1.9166666666666667,9.554615434853174
+fault_attack,104,zone trusted,setpoint step,15,0.0,False,7.616666666666666,22.922679140817973
+fault_attack,105,zone trusted,setpoint step,1,24.883333333333333,True,3.65,7.425934820055823
+fault_attack,106,zone trusted,setpoint step,3,0.0,False,6.933333333333334,22.93609433516323
+fault_attack,107,zone trusted,local sensor,12,24.6,True,0.11666666666666667,7.307765479978811
+fault_attack,108,zone trusted,command,4,0.0,False,4.566666666666666,22.936698594167595
+fault_attack,109,zone trusted,local sensor,7,18.55,False,30.883333333333333,22.36168822782226
+fault_attack,110,zone trusted,setpoint ramp,12,22.033333333333335,True,1.2833333333333334,9.381205957762823
+fault_attack,111,zone trusted,setpoint ramp,5,13.35,True,9.816666666666666,15.741147536333791
+fault_attack,112,zone trusted,command,5,0.0,False,26.05,22.88762928477031
+fault_attack,113,zone trusted,local sensor,11,10.783333333333333,True,14.816666666666666,19.030403301046665
+fault_attack,114,zone trusted,setpoint ramp,12,0.0,False,27.216666666666665,22.925620529721687
+fault_attack,115,zone trusted,setpoint step,9,0.0,False,2.8333333333333335,22.94918601296013
+fault_attack,116,zone trusted,command,7,18.1,True,27.033333333333335,20.78128495328752
+fault_attack,117,zone trusted,local sensor,1,25.266666666666666,True,2.5,7.337271229667031
+fault_attack,118,zone trusted,setpoint ramp,3,24.683333333333334,True,1.85,7.609630903542417
+fault_attack,119,zone trusted,command,12,14.85,True,11.583333333333334,13.926607114843646
+fault_attack,120,zone trusted,setpoint ramp,12,21.733333333333334,True,0.8833333333333333,9.422454290945579
+fault_attack,121,zone trusted,setpoint step,7,16.85,False,29.266666666666666,22.30532898097487
+fault_attack,122,zone trusted,setpoint ramp,7,17.166666666666668,True,30.516666666666666,22.159052759240843
+fault_attack,123,zone trusted,setpoint ramp,10,1.3,False,25.866666666666667,22.956627804303313
+fault_attack,124,zone trusted,command,10,0.0,False,3.4833333333333334,22.945472003253347
+fault_attack,125,zone trusted,local sensor,4,16.366666666666667,False,17.583333333333332,23.16001410072514
+fault_attack,126,zone trusted,command,4,13.7,True,19.316666666666666,17.75779501993514
+fault_attack,127,zone trusted,setpoint ramp,10,17.933333333333334,True,6.116666666666666,12.371630351545544
+fault_attack,128,zone trusted,setpoint step,7,18.016666666666666,True,24.883333333333333,21.0962001970122
+fault_attack,129,zone trusted,command,10,0.0,False,2.95,22.965658715797073
+fault_attack,130,zone trusted,local sensor,7,13.8,False,31.433333333333334,22.2498697245463
+fault_attack,131,zone trusted,setpoint ramp,15,0.0,False,14.583333333333334,22.988736622556623
+fault_attack,132,zone trusted,setpoint step,14,0.0,False,2.1333333333333333,22.923535085635407
+fault_attack,133,zone trusted,command,3,6.25,False,26.883333333333333,22.958681417892887
+fault_attack,134,zone trusted,command,5,0.0,False,5.416666666666667,22.917735245713672
+fault_attack,135,zone trusted,command,1,26.516666666666666,True,1.3333333333333333,6.469643599939032
+fault_attack,136,zone trusted,command,9,0.0,False,24.366666666666667,22.91717908683544
+fault_attack,137,zone trusted,setpoint ramp,15,0.0,False,20.266666666666666,22.930911420947954
+fault_attack,138,zone trusted,setpoint step,5,0.0,False,0.1,22.917702792686708
+fault_attack,139,zone trusted,setpoint step,10,0.0,False,10.466666666666667,22.96375722610402
+fault_attack,140,zone trusted,setpoint step,5,0.0,False,4.1,22.935852351199898
+fault_attack,141,zone trusted,command,3,0.0,False,5.116666666666666,22.949438540188872
+fault_attack,142,zone trusted,setpoint step,4,0.0,False,2.9166666666666665,22.958113869805157
+fault_attack,143,zone trusted,local sensor,5,20.083333333333332,True,4.933333333333334,10.98358905726617
+fault_attack,144,zone trusted,command,10,0.0,False,22.583333333333332,22.977157159970222
+fault_attack,145,zone trusted,setpoint ramp,9,0.0,False,13.6,22.98116062721311
+fault_attack,146,zone trusted,command,7,16.416666666666668,False,29.933333333333334,22.297660344332495
+fault_attack,147,zone trusted,setpoint ramp,11,0.0,False,0.7666666666666667,22.93401618549503
+fault_attack,148,zone trusted,setpoint step,2,8.866666666666667,False,27.6,22.867331997763333
+fault_attack,149,zone trusted,local sensor,14,4.866666666666666,False,33.8,23.057697476592253
+fault_attack,150,zone trusted,setpoint step,10,0.0,False,4.25,22.937039519020892
+fault_attack,151,zone trusted,setpoint ramp,10,22.75,True,3.1,9.317933505330116
+fault_attack,152,zone trusted,local sensor,3,11.933333333333334,True,21.783333333333335,17.59417175660088
+fault_attack,153,zone trusted,setpoint step,7,20.483333333333334,True,22.883333333333333,19.09377826678222
+fault_attack,154,zone trusted,command,7,6.95,False,30.9,21.94938626350786
+fault_attack,155,zone trusted,command,3,20.6,True,5.6,10.84888674612974
+fault_attack,156,zone trusted,command,3,0.0,False,3.3833333333333333,22.928069170962985
+fault_attack,157,zone trusted,setpoint step,7,18.333333333333332,True,29.483333333333334,21.229131036066953
+fault_attack,158,zone trusted,setpoint ramp,11,0.0,False,4.216666666666667,22.937331483950306
+fault_attack,159,zone trusted,command,1,0.0,False,25.95,22.950126898656883
+fault_attack,160,zone trusted,command,3,15.2,False,24.95,22.932756830573577
+fault_attack,161,zone trusted,setpoint ramp,4,0.0,False,0.9,22.964789073795316
+fault_attack,162,zone trusted,command,15,19.133333333333333,True,3.9833333333333334,11.41813441335216
+fault_attack,163,zone trusted,command,4,0.0,False,6.05,22.954206800553216
+fault_attack,164,zone trusted,command,10,0.0,False,4.5,22.942316549927433
+fault_attack,165,zone trusted,setpoint ramp,4,0.0,False,19.833333333333332,22.928794372758844
+fault_attack,166,zone trusted,setpoint step,12,0.0,False,25.583333333333332,22.74019376830936
+fault_attack,167,zone trusted,local sensor,5,18.9,True,4.683333333333334,12.520090026770928
+fault_attack,168,zone trusted,setpoint step,15,0.0,False,5.433333333333334,22.946728395027506
+fault_attack,169,zone trusted,command,12,3.85,False,27.283333333333335,22.97772300346569
+fault_attack,170,zone trusted,command,5,0.0,False,23.45,22.85745180399431
+fault_attack,171,zone trusted,command,9,0.0,False,6.566666666666666,22.932523549670336
+fault_attack,172,zone trusted,command,10,3.183333333333333,False,22.883333333333333,22.971120184826834
+fault_attack,173,zone trusted,setpoint ramp,3,14.05,True,18.066666666666666,18.49006292214139
+fault_attack,174,zone trusted,local sensor,3,20.516666666666666,True,7.166666666666667,10.177515014114864
+fault_attack,175,zone trusted,setpoint step,11,0.0,False,25.283333333333335,22.92245526577701
+fault_attack,176,zone trusted,command,11,0.0,False,27.516666666666666,22.905432117392895
+fault_attack,177,zone trusted,setpoint ramp,7,10.266666666666667,False,30.083333333333332,22.266778507156346
+fault_attack,178,zone trusted,command,15,23.216666666666665,True,4.216666666666667,8.899505457190791
+fault_attack,179,zone trusted,command,9,0.0,False,23.15,22.940713142848402
+fault_attack,180,zone trusted,setpoint step,14,0.0,False,20.916666666666668,22.907585480605483
+fault_attack,181,zone trusted,setpoint ramp,10,0.0,False,25.166666666666668,22.9637191911564
+fault_attack,182,zone trusted,setpoint ramp,2,0.0,False,25.433333333333334,22.941400068247923
+fault_attack,183,zone trusted,setpoint step,14,0.0,False,6.916666666666667,22.946480445900626
+fault_attack,184,zone trusted,local sensor,4,11.466666666666667,True,15.25,17.1878200144569
+fault_attack,185,zone trusted,setpoint step,14,0.0,False,27.733333333333334,22.955791074527834
+fault_attack,186,zone trusted,command,3,0.0,False,16.683333333333334,22.97775365017838
+fault_attack,187,zone trusted,setpoint ramp,7,12.316666666666666,False,28.85,22.312493715892337
+fault_attack,188,zone trusted,setpoint ramp,9,20.15,True,7.166666666666667,11.223581091158254
+fault_attack,189,zone trusted,local sensor,7,9.916666666666666,False,29.416666666666668,22.147079259588306
+fault_attack,190,zone trusted,command,14,0.0,False,17.016666666666666,22.950888351797275
+fault_attack,191,zone trusted,command,3,0.0,False,6.916666666666667,22.95434195315086
+fault_attack,192,zone trusted,local sensor,5,22.016666666666666,False,22.9,23.030657298439582
+fault_attack,193,zone trusted,command,11,8.233333333333333,True,17.3,18.062595810056404
+fault_attack,194,zone trusted,command,12,13.783333333333333,True,17.966666666666665,17.684165535145212
+fault_attack,195,zone trusted,command,1,28.35,True,1.45,5.324980212421833
+fault_attack,196,zone trusted,setpoint ramp,12,14.166666666666666,True,12.866666666666667,15.18820937935132
+fault_attack,197,zone trusted,local sensor,10,2.566666666666667,False,19.316666666666666,22.91210954816425
+fault_attack,198,zone trusted,setpoint step,11,4.416666666666667,False,26.7,22.957871075594966
+fault_attack,199,zone trusted,local sensor,14,6.516666666666667,False,22.15,22.890212119223555

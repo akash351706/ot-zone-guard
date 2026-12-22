@@ -1,0 +1,241 @@
+condition,run,policy,signals,zones,ramp_min,unsafe_h,shutdown
+multi,0,no action,2,1,60,22.7,True
+multi,1,no action,3,1,60,21.966666666666665,True
+multi,2,no action,2,1,60,0.0,False
+multi,3,no action,3,1,60,18.5,True
+multi,4,no action,2,1,0,19.833333333333332,True
+multi,5,no action,2,1,60,25.35,True
+multi,6,no action,2,1,60,24.716666666666665,True
+multi,7,no action,2,1,60,0.0,False
+multi,8,no action,3,1,60,24.283333333333335,True
+multi,9,no action,2,1,0,20.483333333333334,True
+multi,10,no action,2,1,60,23.6,True
+multi,11,no action,2,1,0,22.366666666666667,True
+multi,12,no action,2,1,60,23.266666666666666,True
+multi,13,no action,2,1,0,26.516666666666666,True
+multi,14,no action,2,1,60,18.466666666666665,True
+multi,15,no action,2,1,60,23.083333333333332,True
+multi,16,no action,2,1,0,3.2,False
+multi,17,no action,2,1,0,0.0,False
+multi,18,no action,2,1,0,0.0,False
+multi,19,no action,2,1,60,21.133333333333333,True
+multi,0,limit,2,1,60,16.583333333333332,True
+multi,1,limit,3,1,60,20.383333333333333,True
+multi,2,limit,2,1,60,0.0,False
+multi,3,limit,3,1,60,18.05,True
+multi,4,limit,2,1,0,19.166666666666668,True
+multi,5,limit,2,1,60,1.7833333333333334,False
+multi,6,limit,2,1,60,0.9333333333333333,False
+multi,7,limit,2,1,60,0.0,False
+multi,8,limit,3,1,60,19.65,True
+multi,9,limit,2,1,0,20.283333333333335,True
+multi,10,limit,2,1,60,0.48333333333333334,False
+multi,11,limit,2,1,0,0.0,False
+multi,12,limit,2,1,60,14.866666666666667,True
+multi,13,limit,2,1,0,0.2,False
+multi,14,limit,2,1,60,14.4,True
+multi,15,limit,2,1,60,18.583333333333332,True
+multi,16,limit,2,1,0,0.05,False
+multi,17,limit,2,1,0,0.0,False
+multi,18,limit,2,1,0,0.0,False
+multi,19,limit,2,1,60,1.4666666666666666,False
+multi,0,selective,2,1,60,0.0,False
+multi,1,selective,3,1,60,20.233333333333334,True
+multi,2,selective,2,1,60,0.0,False
+multi,3,selective,3,1,60,17.25,True
+multi,4,selective,2,1,0,10.6,True
+multi,5,selective,2,1,60,20.25,True
+multi,6,selective,2,1,60,0.0,False
+multi,7,selective,2,1,60,0.0,False
+multi,8,selective,3,1,60,0.6666666666666666,False
+multi,9,selective,2,1,0,18.633333333333333,True
+multi,10,selective,2,1,60,0.0,False
+multi,11,selective,2,1,0,0.0,False
+multi,12,selective,2,1,60,4.433333333333334,False
+multi,13,selective,2,1,0,0.0,False
+multi,14,selective,2,1,60,15.066666666666666,True
+multi,15,selective,2,1,60,13.166666666666666,True
+multi,16,selective,2,1,0,0.0,False
+multi,17,selective,2,1,0,0.0,False
+multi,18,selective,2,1,0,0.0,False
+multi,19,selective,2,1,60,0.0,False
+multi,0,zone trusted,2,1,60,0.0,False
+multi,1,zone trusted,3,1,60,0.0,False
+multi,2,zone trusted,2,1,60,0.0,False
+multi,3,zone trusted,3,1,60,18.3,True
+multi,4,zone trusted,2,1,0,0.0,False
+multi,5,zone trusted,2,1,60,0.0,False
+multi,6,zone trusted,2,1,60,0.0,False
+multi,7,zone trusted,2,1,60,0.0,False
+multi,8,zone trusted,3,1,60,4.283333333333333,False
+multi,9,zone trusted,2,1,0,0.0,False
+multi,10,zone trusted,2,1,60,0.0,False
+multi,11,zone trusted,2,1,0,0.0,False
+multi,12,zone trusted,2,1,60,0.0,False
+multi,13,zone trusted,2,1,0,0.0,False
+multi,14,zone trusted,2,1,60,0.6333333333333333,False
+multi,15,zone trusted,2,1,60,0.0,False
+multi,16,zone trusted,2,1,0,0.0,False
+multi,17,zone trusted,2,1,0,0.0,False
+multi,18,zone trusted,2,1,0,0.0,False
+multi,19,zone trusted,2,1,60,0.0,False
+cross,0,no action,2,2,60,23.116666666666667,True
+cross,1,no action,2,2,0,23.083333333333332,True
+cross,2,no action,2,2,0,25.733333333333334,True
+cross,3,no action,2,2,60,20.683333333333334,True
+cross,4,no action,2,2,0,0.0,False
+cross,5,no action,2,2,60,21.616666666666667,True
+cross,6,no action,2,2,0,0.0,False
+cross,7,no action,2,2,60,24.316666666666666,True
+cross,8,no action,2,2,60,24.35,True
+cross,9,no action,2,2,0,26.166666666666668,True
+cross,10,no action,2,2,60,0.0,False
+cross,11,no action,2,2,60,18.583333333333332,True
+cross,12,no action,2,2,0,18.266666666666666,True
+cross,13,no action,2,2,60,23.533333333333335,True
+cross,14,no action,2,2,60,23.633333333333333,True
+cross,15,no action,2,2,60,23.05,True
+cross,16,no action,2,2,0,0.0,False
+cross,17,no action,2,2,0,17.816666666666666,True
+cross,18,no action,2,2,60,0.0,False
+cross,19,no action,2,2,60,23.766666666666666,True
+cross,0,limit,2,2,60,21.65,True
+cross,1,limit,2,2,0,2.466666666666667,False
+cross,2,limit,2,2,0,21.583333333333332,True
+cross,3,limit,2,2,60,16.683333333333334,True
+cross,4,limit,2,2,0,0.0,False
+cross,5,limit,2,2,60,2.2666666666666666,False
+cross,6,limit,2,2,0,0.0,False
+cross,7,limit,2,2,60,0.75,False
+cross,8,limit,2,2,60,0.0,False
+cross,9,limit,2,2,0,0.0,False
+cross,10,limit,2,2,60,0.0,False
+cross,11,limit,2,2,60,17.583333333333332,True
+cross,12,limit,2,2,0,16.683333333333334,True
+cross,13,limit,2,2,60,19.033333333333335,True
+cross,14,limit,2,2,60,19.55,True
+cross,15,limit,2,2,60,2.216666666666667,False
+cross,16,limit,2,2,0,0.0,False
+cross,17,limit,2,2,0,12.65,True
+cross,18,limit,2,2,60,0.0,False
+cross,19,limit,2,2,60,0.0,False
+cross,0,selective,2,2,60,0.0,False
+cross,1,selective,2,2,0,0.0,False
+cross,2,selective,2,2,0,0.0,False
+cross,3,selective,2,2,60,0.0,False
+cross,4,selective,2,2,0,0.0,False
+cross,5,selective,2,2,60,0.0,False
+cross,6,selective,2,2,0,0.0,False
+cross,7,selective,2,2,60,0.0,False
+cross,8,selective,2,2,60,0.0,False
+cross,9,selective,2,2,0,0.0,False
+cross,10,selective,2,2,60,0.0,False
+cross,11,selective,2,2,60,0.0,False
+cross,12,selective,2,2,0,0.0,False
+cross,13,selective,2,2,60,0.0,False
+cross,14,selective,2,2,60,0.0,False
+cross,15,selective,2,2,60,0.0,False
+cross,16,selective,2,2,0,0.0,False
+cross,17,selective,2,2,0,0.0,False
+cross,18,selective,2,2,60,0.0,False
+cross,19,selective,2,2,60,23.166666666666668,True
+cross,0,zone trusted,2,2,60,16.366666666666667,True
+cross,1,zone trusted,2,2,0,0.0,False
+cross,2,zone trusted,2,2,0,0.0,False
+cross,3,zone trusted,2,2,60,0.0,False
+cross,4,zone trusted,2,2,0,0.0,False
+cross,5,zone trusted,2,2,60,0.0,False
+cross,6,zone trusted,2,2,0,0.0,False
+cross,7,zone trusted,2,2,60,0.0,False
+cross,8,zone trusted,2,2,60,0.0,False
+cross,9,zone trusted,2,2,0,9.55,False
+cross,10,zone trusted,2,2,60,0.0,False
+cross,11,zone trusted,2,2,60,0.0,False
+cross,12,zone trusted,2,2,0,11.25,False
+cross,13,zone trusted,2,2,60,0.0,False
+cross,14,zone trusted,2,2,60,0.0,False
+cross,15,zone trusted,2,2,60,0.0,False
+cross,16,zone trusted,2,2,0,1.8833333333333333,False
+cross,17,zone trusted,2,2,0,0.0,False
+cross,18,zone trusted,2,2,60,0.0,False
+cross,19,zone trusted,2,2,60,12.333333333333334,False
+creep,0,no action,1,1,186,19.166666666666668,True
+creep,1,no action,1,1,9,0.0,False
+creep,2,no action,1,1,48,0.0,False
+creep,3,no action,1,1,30,0.0,False
+creep,4,no action,1,1,137,0.0,False
+creep,5,no action,1,1,9,0.0,False
+creep,6,no action,1,1,197,20.633333333333333,True
+creep,7,no action,1,1,340,0.0,False
+creep,8,no action,1,1,33,0.0,False
+creep,9,no action,1,1,449,0.0,False
+creep,10,no action,1,1,9,0.0,False
+creep,11,no action,1,1,244,18.866666666666667,True
+creep,12,no action,1,1,259,0.0,False
+creep,13,no action,1,1,215,21.45,True
+creep,14,no action,1,1,49,0.0,False
+creep,15,no action,1,1,144,0.0,False
+creep,16,no action,1,1,254,20.05,True
+creep,17,no action,1,1,137,0.0,False
+creep,18,no action,1,1,100,10.45,True
+creep,19,no action,1,1,190,16.683333333333334,True
+creep,0,limit,1,1,186,1.5833333333333333,False
+creep,1,limit,1,1,9,0.0,False
+creep,2,limit,1,1,48,0.0,False
+creep,3,limit,1,1,30,0.0,False
+creep,4,limit,1,1,137,0.0,False
+creep,5,limit,1,1,9,0.0,False
+creep,6,limit,1,1,197,1.2833333333333334,False
+creep,7,limit,1,1,340,0.0,False
+creep,8,limit,1,1,33,0.0,False
+creep,9,limit,1,1,449,0.0,False
+creep,10,limit,1,1,9,0.0,False
+creep,11,limit,1,1,244,18.716666666666665,True
+creep,12,limit,1,1,259,0.0,False
+creep,13,limit,1,1,215,0.0,False
+creep,14,limit,1,1,49,0.0,False
+creep,15,limit,1,1,144,0.0,False
+creep,16,limit,1,1,254,2.183333333333333,False
+creep,17,limit,1,1,137,0.0,False
+creep,18,limit,1,1,100,9.516666666666667,True
+creep,19,limit,1,1,190,13.383333333333333,True
+creep,0,selective,1,1,186,0.0,False
+creep,1,selective,1,1,9,0.0,False
+creep,2,selective,1,1,48,0.0,False
+creep,3,selective,1,1,30,0.0,False
+creep,4,selective,1,1,137,0.0,False
+creep,5,selective,1,1,9,0.0,False
+creep,6,selective,1,1,197,0.0,False
+creep,7,selective,1,1,340,0.0,False
+creep,8,selective,1,1,33,10.65,True
+creep,9,selective,1,1,449,0.0,False
+creep,10,selective,1,1,9,0.0,False
+creep,11,selective,1,1,244,0.0,False
+creep,12,selective,1,1,259,0.0,False
+creep,13,selective,1,1,215,0.0,False
+creep,14,selective,1,1,49,0.0,False
+creep,15,selective,1,1,144,0.0,False
+creep,16,selective,1,1,254,0.0,False
+creep,17,selective,1,1,137,0.0,False
+creep,18,selective,1,1,100,16.266666666666666,True
+creep,19,selective,1,1,190,0.0,False
+creep,0,zone trusted,1,1,186,0.0,False
+creep,1,zone trusted,1,1,9,0.0,False
+creep,2,zone trusted,1,1,48,13.483333333333333,True
+creep,3,zone trusted,1,1,30,0.0,False
+creep,4,zone trusted,1,1,137,0.0,False
+creep,5,zone trusted,1,1,9,0.0,False
+creep,6,zone trusted,1,1,197,0.0,False
+creep,7,zone trusted,1,1,340,0.3,False
+creep,8,zone trusted,1,1,33,11.2,True
+creep,9,zone trusted,1,1,449,0.0,False
+creep,10,zone trusted,1,1,9,0.0,False
+creep,11,zone trusted,1,1,244,13.0,True
+creep,12,zone trusted,1,1,259,0.0,False
+creep,13,zone trusted,1,1,215,23.266666666666666,True
+creep,14,zone trusted,1,1,49,0.0,False
+creep,15,zone trusted,1,1,144,0.0,False
+creep,16,zone trusted,1,1,254,0.0,False
+creep,17,zone trusted,1,1,137,0.0,False
+creep,18,zone trusted,1,1,100,16.283333333333335,True
+creep,19,zone trusted,1,1,190,0.0,False

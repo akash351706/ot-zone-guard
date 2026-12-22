@@ -1,0 +1,801 @@
+condition,run,policy,shutdown,unsafe_h
+fault_normal,0,no action,False,0.0
+fault_normal,1,no action,False,0.0
+fault_normal,2,no action,False,0.0
+fault_normal,3,no action,False,0.0
+fault_normal,4,no action,False,0.0
+fault_normal,5,no action,False,0.0
+fault_normal,6,no action,False,0.0
+fault_normal,7,no action,False,0.0
+fault_normal,8,no action,False,0.0
+fault_normal,9,no action,False,0.0
+fault_normal,10,no action,False,0.0
+fault_normal,11,no action,False,0.0
+fault_normal,12,no action,False,0.0
+fault_normal,13,no action,False,0.0
+fault_normal,14,no action,False,0.0
+fault_normal,15,no action,False,0.0
+fault_normal,16,no action,False,0.0
+fault_normal,17,no action,False,1.0333333333333334
+fault_normal,18,no action,False,0.0
+fault_normal,19,no action,False,0.0
+fault_normal,20,no action,False,0.0
+fault_normal,21,no action,False,0.0
+fault_normal,22,no action,False,0.05
+fault_normal,23,no action,False,0.0
+fault_normal,24,no action,False,0.08333333333333333
+fault_normal,25,no action,False,0.0
+fault_normal,26,no action,False,0.0
+fault_normal,27,no action,False,0.5166666666666667
+fault_normal,28,no action,False,0.0
+fault_normal,29,no action,False,0.0
+fault_normal,30,no action,False,0.0
+fault_normal,31,no action,False,0.0
+fault_normal,32,no action,False,0.0
+fault_normal,33,no action,False,0.0
+fault_normal,34,no action,False,0.0
+fault_normal,35,no action,False,0.0
+fault_normal,36,no action,False,0.0
+fault_normal,37,no action,False,0.5666666666666667
+fault_normal,38,no action,False,0.0
+fault_normal,39,no action,False,0.0
+fault_normal,40,no action,False,0.0
+fault_normal,41,no action,False,0.0
+fault_normal,42,no action,False,0.0
+fault_normal,43,no action,False,0.0
+fault_normal,44,no action,False,0.0
+fault_normal,45,no action,False,0.0
+fault_normal,46,no action,False,0.0
+fault_normal,47,no action,False,0.0
+fault_normal,48,no action,False,0.0
+fault_normal,49,no action,False,0.0
+fault_normal,50,no action,False,0.0
+fault_normal,51,no action,False,0.0
+fault_normal,52,no action,False,0.0
+fault_normal,53,no action,False,0.0
+fault_normal,54,no action,False,0.0
+fault_normal,55,no action,False,0.0
+fault_normal,56,no action,False,0.0
+fault_normal,57,no action,False,0.0
+fault_normal,58,no action,False,0.0
+fault_normal,59,no action,False,0.0
+fault_normal,60,no action,False,2.2333333333333334
+fault_normal,61,no action,False,0.0
+fault_normal,62,no action,False,0.0
+fault_normal,63,no action,False,0.0
+fault_normal,64,no action,False,0.0
+fault_normal,65,no action,False,0.0
+fault_normal,66,no action,False,0.0
+fault_normal,67,no action,False,0.0
+fault_normal,68,no action,False,0.0
+fault_normal,69,no action,False,0.0
+fault_normal,70,no action,False,0.0
+fault_normal,71,no action,False,0.0
+fault_normal,72,no action,False,0.0
+fault_normal,73,no action,False,0.0
+fault_normal,74,no action,False,0.0
+fault_normal,75,no action,False,0.0
+fault_normal,76,no action,False,0.0
+fault_normal,77,no action,False,0.0
+fault_normal,78,no action,False,0.0
+fault_normal,79,no action,False,0.0
+fault_normal,80,no action,False,0.0
+fault_normal,81,no action,False,0.0
+fault_normal,82,no action,False,0.0
+fault_normal,83,no action,False,0.43333333333333335
+fault_normal,84,no action,False,0.0
+fault_normal,85,no action,False,0.0
+fault_normal,86,no action,False,1.9666666666666666
+fault_normal,87,no action,False,0.0
+fault_normal,88,no action,False,0.0
+fault_normal,89,no action,False,0.0
+fault_normal,90,no action,False,0.0
+fault_normal,91,no action,False,0.9333333333333333
+fault_normal,92,no action,False,0.0
+fault_normal,93,no action,False,0.0
+fault_normal,94,no action,False,0.0
+fault_normal,95,no action,False,0.0
+fault_normal,96,no action,True,19.75
+fault_normal,97,no action,False,0.0
+fault_normal,98,no action,False,0.0
+fault_normal,99,no action,False,0.0
+fault_normal,0,limit,False,0.0
+fault_normal,1,limit,False,0.0
+fault_normal,2,limit,False,0.0
+fault_normal,3,limit,False,0.0
+fault_normal,4,limit,False,0.0
+fault_normal,5,limit,False,0.0
+fault_normal,6,limit,False,0.0
+fault_normal,7,limit,False,0.0
+fault_normal,8,limit,False,0.0
+fault_normal,9,limit,False,0.0
+fault_normal,10,limit,False,0.0
+fault_normal,11,limit,False,0.0
+fault_normal,12,limit,False,0.0
+fault_normal,13,limit,False,0.0
+fault_normal,14,limit,False,0.0
+fault_normal,15,limit,False,0.0
+fault_normal,16,limit,False,0.0
+fault_normal,17,limit,True,26.1
+fault_normal,18,limit,False,0.0
+fault_normal,19,limit,False,0.0
+fault_normal,20,limit,False,0.0
+fault_normal,21,limit,False,0.0
+fault_normal,22,limit,False,0.0
+fault_normal,23,limit,False,0.0
+fault_normal,24,limit,False,0.08333333333333333
+fault_normal,25,limit,False,0.0
+fault_normal,26,limit,False,0.0
+fault_normal,27,limit,False,0.0
+fault_normal,28,limit,False,0.0
+fault_normal,29,limit,False,0.0
+fault_normal,30,limit,False,0.0
+fault_normal,31,limit,False,0.0
+fault_normal,32,limit,False,0.0
+fault_normal,33,limit,False,0.0
+fault_normal,34,limit,False,0.0
+fault_normal,35,limit,False,0.0
+fault_normal,36,limit,False,0.0
+fault_normal,37,limit,False,0.5666666666666667
+fault_normal,38,limit,False,0.0
+fault_normal,39,limit,False,0.0
+fault_normal,40,limit,False,0.0
+fault_normal,41,limit,False,0.0
+fault_normal,42,limit,False,0.0
+fault_normal,43,limit,False,0.0
+fault_normal,44,limit,False,0.0
+fault_normal,45,limit,False,0.0
+fault_normal,46,limit,False,0.0
+fault_normal,47,limit,False,0.0
+fault_normal,48,limit,False,0.0
+fault_normal,49,limit,False,0.0
+fault_normal,50,limit,False,0.0
+fault_normal,51,limit,False,0.0
+fault_normal,52,limit,False,0.0
+fault_normal,53,limit,False,0.0
+fault_normal,54,limit,False,0.0
+fault_normal,55,limit,False,0.0
+fault_normal,56,limit,False,0.0
+fault_normal,57,limit,False,0.0
+fault_normal,58,limit,False,0.0
+fault_normal,59,limit,False,0.0
+fault_normal,60,limit,True,5.983333333333333
+fault_normal,61,limit,False,0.0
+fault_normal,62,limit,False,0.0
+fault_normal,63,limit,False,0.0
+fault_normal,64,limit,False,0.0
+fault_normal,65,limit,False,0.0
+fault_normal,66,limit,False,0.0
+fault_normal,67,limit,False,0.1
+fault_normal,68,limit,False,0.0
+fault_normal,69,limit,False,0.0
+fault_normal,70,limit,False,0.0
+fault_normal,71,limit,False,0.0
+fault_normal,72,limit,False,0.0
+fault_normal,73,limit,False,0.0
+fault_normal,74,limit,False,0.0
+fault_normal,75,limit,False,0.0
+fault_normal,76,limit,False,0.0
+fault_normal,77,limit,False,0.0
+fault_normal,78,limit,False,0.0
+fault_normal,79,limit,False,0.0
+fault_normal,80,limit,False,0.0
+fault_normal,81,limit,False,0.0
+fault_normal,82,limit,False,0.0
+fault_normal,83,limit,False,0.45
+fault_normal,84,limit,False,0.0
+fault_normal,85,limit,False,0.0
+fault_normal,86,limit,True,7.666666666666667
+fault_normal,87,limit,False,0.0
+fault_normal,88,limit,False,0.0
+fault_normal,89,limit,False,0.0
+fault_normal,90,limit,False,0.0
+fault_normal,91,limit,False,1.0833333333333333
+fault_normal,92,limit,False,0.0
+fault_normal,93,limit,False,0.0
+fault_normal,94,limit,False,0.0
+fault_normal,95,limit,False,0.0
+fault_normal,96,limit,True,19.75
+fault_normal,97,limit,False,0.0
+fault_normal,98,limit,False,0.6333333333333333
+fault_normal,99,limit,False,0.0
+fault_normal,0,zone trusted,False,0.0
+fault_normal,1,zone trusted,False,0.0
+fault_normal,2,zone trusted,False,0.0
+fault_normal,3,zone trusted,True,26.233333333333334
+fault_normal,4,zone trusted,True,27.85
+fault_normal,5,zone trusted,False,0.0
+fault_normal,6,zone trusted,False,0.0
+fault_normal,7,zone trusted,False,0.0
+fault_normal,8,zone trusted,False,0.0
+fault_normal,9,zone trusted,False,0.0
+fault_normal,10,zone trusted,False,0.0
+fault_normal,11,zone trusted,False,0.0
+fault_normal,12,zone trusted,True,19.2
+fault_normal,13,zone trusted,False,0.0
+fault_normal,14,zone trusted,False,0.0
+fault_normal,15,zone trusted,False,0.0
+fault_normal,16,zone trusted,False,0.0
+fault_normal,17,zone trusted,True,20.633333333333333
+fault_normal,18,zone trusted,False,0.0
+fault_normal,19,zone trusted,False,0.0
+fault_normal,20,zone trusted,False,10.2
+fault_normal,21,zone trusted,False,0.0
+fault_normal,22,zone trusted,True,10.683333333333334
+fault_normal,23,zone trusted,False,0.0
+fault_normal,24,zone trusted,True,16.033333333333335
+fault_normal,25,zone trusted,False,0.0
+fault_normal,26,zone trusted,False,0.0
+fault_normal,27,zone trusted,False,0.0
+fault_normal,28,zone trusted,True,12.6
+fault_normal,29,zone trusted,False,0.0
+fault_normal,30,zone trusted,False,0.0
+fault_normal,31,zone trusted,False,0.0
+fault_normal,32,zone trusted,True,26.833333333333332
+fault_normal,33,zone trusted,False,0.0
+fault_normal,34,zone trusted,False,13.866666666666667
+fault_normal,35,zone trusted,True,26.316666666666666
+fault_normal,36,zone trusted,False,0.0
+fault_normal,37,zone trusted,False,0.0
+fault_normal,38,zone trusted,True,19.716666666666665
+fault_normal,39,zone trusted,False,0.0
+fault_normal,40,zone trusted,False,0.0
+fault_normal,41,zone trusted,False,0.0
+fault_normal,42,zone trusted,True,26.116666666666667
+fault_normal,43,zone trusted,False,0.0
+fault_normal,44,zone trusted,True,25.35
+fault_normal,45,zone trusted,False,0.0
+fault_normal,46,zone trusted,False,3.283333333333333
+fault_normal,47,zone trusted,False,0.0
+fault_normal,48,zone trusted,False,0.0
+fault_normal,49,zone trusted,False,0.0
+fault_normal,50,zone trusted,True,20.333333333333332
+fault_normal,51,zone trusted,False,0.0
+fault_normal,52,zone trusted,False,0.16666666666666666
+fault_normal,53,zone trusted,False,0.0
+fault_normal,54,zone trusted,False,0.0
+fault_normal,55,zone trusted,False,0.0
+fault_normal,56,zone trusted,False,0.0
+fault_normal,57,zone trusted,True,21.766666666666666
+fault_normal,58,zone trusted,False,0.0
+fault_normal,59,zone trusted,True,25.133333333333333
+fault_normal,60,zone trusted,True,18.316666666666666
+fault_normal,61,zone trusted,True,7.466666666666667
+fault_normal,62,zone trusted,False,0.0
+fault_normal,63,zone trusted,False,0.0
+fault_normal,64,zone trusted,False,0.0
+fault_normal,65,zone trusted,True,14.4
+fault_normal,66,zone trusted,False,0.0
+fault_normal,67,zone trusted,True,11.583333333333334
+fault_normal,68,zone trusted,False,0.0
+fault_normal,69,zone trusted,True,25.65
+fault_normal,70,zone trusted,True,19.316666666666666
+fault_normal,71,zone trusted,False,0.0
+fault_normal,72,zone trusted,False,0.0
+fault_normal,73,zone trusted,False,0.0
+fault_normal,74,zone trusted,False,0.0
+fault_normal,75,zone trusted,True,11.283333333333333
+fault_normal,76,zone trusted,False,7.183333333333334
+fault_normal,77,zone trusted,False,0.0
+fault_normal,78,zone trusted,False,0.0
+fault_normal,79,zone trusted,False,0.0
+fault_normal,80,zone trusted,False,0.0
+fault_normal,81,zone trusted,False,0.0
+fault_normal,82,zone trusted,False,0.0
+fault_normal,83,zone trusted,False,0.0
+fault_normal,84,zone trusted,False,0.0
+fault_normal,85,zone trusted,False,0.0
+fault_normal,86,zone trusted,True,12.083333333333334
+fault_normal,87,zone trusted,False,0.0
+fault_normal,88,zone trusted,False,0.0
+fault_normal,89,zone trusted,False,0.0
+fault_normal,90,zone trusted,False,0.0
+fault_normal,91,zone trusted,True,6.266666666666667
+fault_normal,92,zone trusted,True,29.333333333333332
+fault_normal,93,zone trusted,False,0.0
+fault_normal,94,zone trusted,False,0.0
+fault_normal,95,zone trusted,False,0.0
+fault_normal,96,zone trusted,True,17.283333333333335
+fault_normal,97,zone trusted,False,0.0
+fault_normal,98,zone trusted,True,22.7
+fault_normal,99,zone trusted,False,0.0
+fault_normal,0,hybrid,False,0.0
+fault_normal,1,hybrid,False,0.0
+fault_normal,2,hybrid,False,0.0
+fault_normal,3,hybrid,False,0.0
+fault_normal,4,hybrid,False,0.0
+fault_normal,5,hybrid,False,0.0
+fault_normal,6,hybrid,False,0.0
+fault_normal,7,hybrid,False,0.0
+fault_normal,8,hybrid,False,0.0
+fault_normal,9,hybrid,False,0.0
+fault_normal,10,hybrid,False,0.0
+fault_normal,11,hybrid,False,0.0
+fault_normal,12,hybrid,False,0.0
+fault_normal,13,hybrid,False,0.0
+fault_normal,14,hybrid,False,0.0
+fault_normal,15,hybrid,False,0.0
+fault_normal,16,hybrid,False,0.0
+fault_normal,17,hybrid,True,26.1
+fault_normal,18,hybrid,False,0.0
+fault_normal,19,hybrid,False,0.0
+fault_normal,20,hybrid,False,0.0
+fault_normal,21,hybrid,False,0.0
+fault_normal,22,hybrid,False,0.0
+fault_normal,23,hybrid,False,0.0
+fault_normal,24,hybrid,False,0.08333333333333333
+fault_normal,25,hybrid,False,0.0
+fault_normal,26,hybrid,False,0.0
+fault_normal,27,hybrid,False,0.0
+fault_normal,28,hybrid,False,0.0
+fault_normal,29,hybrid,False,0.0
+fault_normal,30,hybrid,False,0.0
+fault_normal,31,hybrid,False,0.0
+fault_normal,32,hybrid,False,0.0
+fault_normal,33,hybrid,False,0.0
+fault_normal,34,hybrid,False,0.0
+fault_normal,35,hybrid,False,0.0
+fault_normal,36,hybrid,False,0.0
+fault_normal,37,hybrid,False,0.5666666666666667
+fault_normal,38,hybrid,False,0.0
+fault_normal,39,hybrid,False,0.0
+fault_normal,40,hybrid,False,0.0
+fault_normal,41,hybrid,False,0.0
+fault_normal,42,hybrid,False,0.0
+fault_normal,43,hybrid,False,0.0
+fault_normal,44,hybrid,False,0.0
+fault_normal,45,hybrid,False,0.0
+fault_normal,46,hybrid,False,0.0
+fault_normal,47,hybrid,False,0.0
+fault_normal,48,hybrid,False,0.0
+fault_normal,49,hybrid,False,0.0
+fault_normal,50,hybrid,False,0.0
+fault_normal,51,hybrid,False,0.0
+fault_normal,52,hybrid,False,0.0
+fault_normal,53,hybrid,False,0.0
+fault_normal,54,hybrid,False,0.0
+fault_normal,55,hybrid,False,0.0
+fault_normal,56,hybrid,False,0.0
+fault_normal,57,hybrid,False,0.0
+fault_normal,58,hybrid,False,0.0
+fault_normal,59,hybrid,False,0.0
+fault_normal,60,hybrid,True,4.566666666666666
+fault_normal,61,hybrid,False,0.0
+fault_normal,62,hybrid,False,0.0
+fault_normal,63,hybrid,False,0.0
+fault_normal,64,hybrid,False,0.0
+fault_normal,65,hybrid,False,0.0
+fault_normal,66,hybrid,False,0.0
+fault_normal,67,hybrid,False,0.1
+fault_normal,68,hybrid,False,0.0
+fault_normal,69,hybrid,False,0.0
+fault_normal,70,hybrid,False,0.0
+fault_normal,71,hybrid,False,0.0
+fault_normal,72,hybrid,False,0.0
+fault_normal,73,hybrid,False,0.0
+fault_normal,74,hybrid,False,0.0
+fault_normal,75,hybrid,False,0.0
+fault_normal,76,hybrid,False,0.0
+fault_normal,77,hybrid,False,0.0
+fault_normal,78,hybrid,False,0.0
+fault_normal,79,hybrid,False,0.0
+fault_normal,80,hybrid,False,0.0
+fault_normal,81,hybrid,False,0.0
+fault_normal,82,hybrid,False,0.0
+fault_normal,83,hybrid,False,0.45
+fault_normal,84,hybrid,False,0.0
+fault_normal,85,hybrid,False,0.0
+fault_normal,86,hybrid,True,13.866666666666667
+fault_normal,87,hybrid,False,0.0
+fault_normal,88,hybrid,False,0.0
+fault_normal,89,hybrid,False,0.0
+fault_normal,90,hybrid,False,0.0
+fault_normal,91,hybrid,True,13.166666666666666
+fault_normal,92,hybrid,False,0.0
+fault_normal,93,hybrid,False,0.0
+fault_normal,94,hybrid,False,0.0
+fault_normal,95,hybrid,False,0.0
+fault_normal,96,hybrid,True,19.75
+fault_normal,97,hybrid,False,0.0
+fault_normal,98,hybrid,False,0.6333333333333333
+fault_normal,99,hybrid,False,0.0
+fault_normal,100,no action,False,0.0
+fault_normal,101,no action,False,0.0
+fault_normal,102,no action,False,0.0
+fault_normal,103,no action,False,0.0
+fault_normal,104,no action,False,0.0
+fault_normal,105,no action,False,0.0
+fault_normal,106,no action,False,0.0
+fault_normal,107,no action,False,0.0
+fault_normal,108,no action,False,0.0
+fault_normal,109,no action,False,0.0
+fault_normal,110,no action,False,0.0
+fault_normal,111,no action,False,0.0
+fault_normal,112,no action,False,0.0
+fault_normal,113,no action,False,0.0
+fault_normal,114,no action,False,0.0
+fault_normal,115,no action,False,0.0
+fault_normal,116,no action,False,0.0
+fault_normal,117,no action,False,0.0
+fault_normal,118,no action,False,0.0
+fault_normal,119,no action,False,0.0
+fault_normal,120,no action,False,0.0
+fault_normal,121,no action,False,0.0
+fault_normal,122,no action,False,0.0
+fault_normal,123,no action,False,0.0
+fault_normal,124,no action,False,0.0
+fault_normal,125,no action,False,0.0
+fault_normal,126,no action,False,0.0
+fault_normal,127,no action,False,0.0
+fault_normal,128,no action,False,0.0
+fault_normal,129,no action,False,0.0
+fault_normal,130,no action,False,0.0
+fault_normal,131,no action,False,0.0
+fault_normal,132,no action,False,0.0
+fault_normal,133,no action,False,0.0
+fault_normal,134,no action,False,0.0
+fault_normal,135,no action,False,0.0
+fault_normal,136,no action,False,0.0
+fault_normal,137,no action,False,0.0
+fault_normal,138,no action,False,0.0
+fault_normal,139,no action,False,0.0
+fault_normal,140,no action,False,0.0
+fault_normal,141,no action,False,0.0
+fault_normal,142,no action,False,0.0
+fault_normal,143,no action,False,0.0
+fault_normal,144,no action,False,0.0
+fault_normal,145,no action,False,0.0
+fault_normal,146,no action,False,0.0
+fault_normal,147,no action,False,0.0
+fault_normal,148,no action,False,0.0
+fault_normal,149,no action,False,0.0
+fault_normal,150,no action,False,0.0
+fault_normal,151,no action,False,0.0
+fault_normal,152,no action,False,0.0
+fault_normal,153,no action,False,0.0
+fault_normal,154,no action,False,0.0
+fault_normal,155,no action,False,0.0
+fault_normal,156,no action,False,0.0
+fault_normal,157,no action,False,0.0
+fault_normal,158,no action,False,0.0
+fault_normal,159,no action,False,0.0
+fault_normal,160,no action,False,0.0
+fault_normal,161,no action,False,0.0
+fault_normal,162,no action,False,0.0
+fault_normal,163,no action,False,0.0
+fault_normal,164,no action,False,0.0
+fault_normal,165,no action,False,0.0
+fault_normal,166,no action,False,0.0
+fault_normal,167,no action,False,0.0
+fault_normal,168,no action,False,0.0
+fault_normal,169,no action,False,0.0
+fault_normal,170,no action,False,0.0
+fault_normal,171,no action,False,0.0
+fault_normal,172,no action,False,0.0
+fault_normal,173,no action,False,0.0
+fault_normal,174,no action,False,0.0
+fault_normal,175,no action,False,0.6166666666666667
+fault_normal,176,no action,False,0.0
+fault_normal,177,no action,False,0.0
+fault_normal,178,no action,False,0.0
+fault_normal,179,no action,False,0.0
+fault_normal,180,no action,False,0.0
+fault_normal,181,no action,False,0.6333333333333333
+fault_normal,182,no action,False,0.0
+fault_normal,183,no action,False,0.0
+fault_normal,184,no action,False,0.0
+fault_normal,185,no action,False,0.0
+fault_normal,186,no action,False,0.0
+fault_normal,187,no action,False,0.0
+fault_normal,188,no action,False,0.0
+fault_normal,189,no action,False,0.0
+fault_normal,190,no action,False,0.0
+fault_normal,191,no action,False,0.0
+fault_normal,192,no action,False,0.0
+fault_normal,193,no action,True,13.083333333333334
+fault_normal,194,no action,False,0.0
+fault_normal,195,no action,False,0.0
+fault_normal,196,no action,False,0.0
+fault_normal,197,no action,False,0.0
+fault_normal,198,no action,False,0.0
+fault_normal,199,no action,False,0.0
+fault_normal,100,limit,False,0.0
+fault_normal,101,limit,False,0.0
+fault_normal,102,limit,False,0.0
+fault_normal,103,limit,False,0.0
+fault_normal,104,limit,False,0.0
+fault_normal,105,limit,False,0.0
+fault_normal,106,limit,False,0.2
+fault_normal,107,limit,False,0.0
+fault_normal,108,limit,False,0.0
+fault_normal,109,limit,False,0.0
+fault_normal,110,limit,False,0.25
+fault_normal,111,limit,False,0.0
+fault_normal,112,limit,False,0.0
+fault_normal,113,limit,False,0.0
+fault_normal,114,limit,False,0.0
+fault_normal,115,limit,False,0.0
+fault_normal,116,limit,False,0.0
+fault_normal,117,limit,False,0.0
+fault_normal,118,limit,False,0.0
+fault_normal,119,limit,False,0.0
+fault_normal,120,limit,False,0.0
+fault_normal,121,limit,False,0.0
+fault_normal,122,limit,False,0.0
+fault_normal,123,limit,False,0.0
+fault_normal,124,limit,False,0.0
+fault_normal,125,limit,True,20.5
+fault_normal,126,limit,False,0.0
+fault_normal,127,limit,False,0.0
+fault_normal,128,limit,False,0.0
+fault_normal,129,limit,False,0.0
+fault_normal,130,limit,False,0.0
+fault_normal,131,limit,False,0.0
+fault_normal,132,limit,False,0.0
+fault_normal,133,limit,False,0.0
+fault_normal,134,limit,False,0.0
+fault_normal,135,limit,False,0.0
+fault_normal,136,limit,False,0.0
+fault_normal,137,limit,False,0.0
+fault_normal,138,limit,False,0.0
+fault_normal,139,limit,False,0.0
+fault_normal,140,limit,False,0.0
+fault_normal,141,limit,False,0.0
+fault_normal,142,limit,False,0.0
+fault_normal,143,limit,False,0.0
+fault_normal,144,limit,False,0.0
+fault_normal,145,limit,False,0.0
+fault_normal,146,limit,False,0.0
+fault_normal,147,limit,False,0.0
+fault_normal,148,limit,False,0.0
+fault_normal,149,limit,False,0.0
+fault_normal,150,limit,True,24.75
+fault_normal,151,limit,False,0.0
+fault_normal,152,limit,False,0.0
+fault_normal,153,limit,False,0.0
+fault_normal,154,limit,False,0.0
+fault_normal,155,limit,False,0.0
+fault_normal,156,limit,False,0.0
+fault_normal,157,limit,False,0.0
+fault_normal,158,limit,False,0.0
+fault_normal,159,limit,False,0.0
+fault_normal,160,limit,False,0.0
+fault_normal,161,limit,False,0.0
+fault_normal,162,limit,False,0.0
+fault_normal,163,limit,False,0.0
+fault_normal,164,limit,False,0.0
+fault_normal,165,limit,False,0.0
+fault_normal,166,limit,False,0.0
+fault_normal,167,limit,False,0.0
+fault_normal,168,limit,False,0.0
+fault_normal,169,limit,False,0.0
+fault_normal,170,limit,False,0.0
+fault_normal,171,limit,False,0.0
+fault_normal,172,limit,False,0.0
+fault_normal,173,limit,False,0.0
+fault_normal,174,limit,False,0.0
+fault_normal,175,limit,False,0.0
+fault_normal,176,limit,False,0.0
+fault_normal,177,limit,False,0.0
+fault_normal,178,limit,False,0.0
+fault_normal,179,limit,False,0.0
+fault_normal,180,limit,True,25.433333333333334
+fault_normal,181,limit,False,0.75
+fault_normal,182,limit,False,0.0
+fault_normal,183,limit,False,0.0
+fault_normal,184,limit,False,0.0
+fault_normal,185,limit,False,0.0
+fault_normal,186,limit,False,0.0
+fault_normal,187,limit,False,0.0
+fault_normal,188,limit,False,0.0
+fault_normal,189,limit,False,0.0
+fault_normal,190,limit,False,0.0
+fault_normal,191,limit,False,0.0
+fault_normal,192,limit,False,0.0
+fault_normal,193,limit,True,13.066666666666666
+fault_normal,194,limit,False,0.0
+fault_normal,195,limit,False,0.0
+fault_normal,196,limit,False,0.0
+fault_normal,197,limit,False,0.0
+fault_normal,198,limit,False,0.0
+fault_normal,199,limit,False,0.0
+fault_normal,100,zone trusted,False,0.0
+fault_normal,101,zone trusted,False,0.0
+fault_normal,102,zone trusted,True,19.266666666666666
+fault_normal,103,zone trusted,False,0.0
+fault_normal,104,zone trusted,False,1.4833333333333334
+fault_normal,105,zone trusted,True,25.833333333333332
+fault_normal,106,zone trusted,True,16.65
+fault_normal,107,zone trusted,False,0.0
+fault_normal,108,zone trusted,False,8.95
+fault_normal,109,zone trusted,False,0.0
+fault_normal,110,zone trusted,True,21.6
+fault_normal,111,zone trusted,False,0.0
+fault_normal,112,zone trusted,True,5.866666666666666
+fault_normal,113,zone trusted,False,0.0
+fault_normal,114,zone trusted,False,0.0
+fault_normal,115,zone trusted,True,19.733333333333334
+fault_normal,116,zone trusted,False,0.0
+fault_normal,117,zone trusted,False,0.0
+fault_normal,118,zone trusted,False,0.0
+fault_normal,119,zone trusted,False,0.0
+fault_normal,120,zone trusted,False,0.0
+fault_normal,121,zone trusted,False,0.0
+fault_normal,122,zone trusted,False,0.0
+fault_normal,123,zone trusted,False,0.0
+fault_normal,124,zone trusted,False,0.0
+fault_normal,125,zone trusted,True,20.3
+fault_normal,126,zone trusted,False,0.0
+fault_normal,127,zone trusted,True,25.433333333333334
+fault_normal,128,zone trusted,False,0.0
+fault_normal,129,zone trusted,False,0.0
+fault_normal,130,zone trusted,False,0.0
+fault_normal,131,zone trusted,True,22.25
+fault_normal,132,zone trusted,False,0.6166666666666667
+fault_normal,133,zone trusted,False,0.0
+fault_normal,134,zone trusted,True,3.683333333333333
+fault_normal,135,zone trusted,True,28.8
+fault_normal,136,zone trusted,False,0.0
+fault_normal,137,zone trusted,False,0.0
+fault_normal,138,zone trusted,False,0.0
+fault_normal,139,zone trusted,False,0.0
+fault_normal,140,zone trusted,False,14.333333333333334
+fault_normal,141,zone trusted,False,0.0
+fault_normal,142,zone trusted,False,0.0
+fault_normal,143,zone trusted,False,0.0
+fault_normal,144,zone trusted,False,0.0
+fault_normal,145,zone trusted,False,0.0
+fault_normal,146,zone trusted,False,0.0
+fault_normal,147,zone trusted,False,0.0
+fault_normal,148,zone trusted,False,2.05
+fault_normal,149,zone trusted,True,28.983333333333334
+fault_normal,150,zone trusted,True,24.283333333333335
+fault_normal,151,zone trusted,False,0.0
+fault_normal,152,zone trusted,False,0.0
+fault_normal,153,zone trusted,False,0.0
+fault_normal,154,zone trusted,False,0.0
+fault_normal,155,zone trusted,False,0.0
+fault_normal,156,zone trusted,True,8.216666666666667
+fault_normal,157,zone trusted,True,27.866666666666667
+fault_normal,158,zone trusted,False,0.0
+fault_normal,159,zone trusted,False,0.0
+fault_normal,160,zone trusted,False,0.0
+fault_normal,161,zone trusted,True,16.266666666666666
+fault_normal,162,zone trusted,False,7.816666666666666
+fault_normal,163,zone trusted,True,29.0
+fault_normal,164,zone trusted,False,0.0
+fault_normal,165,zone trusted,True,23.866666666666667
+fault_normal,166,zone trusted,True,28.783333333333335
+fault_normal,167,zone trusted,False,0.0
+fault_normal,168,zone trusted,True,27.566666666666666
+fault_normal,169,zone trusted,False,0.0
+fault_normal,170,zone trusted,False,0.0
+fault_normal,171,zone trusted,True,19.883333333333333
+fault_normal,172,zone trusted,False,0.0
+fault_normal,173,zone trusted,False,0.0
+fault_normal,174,zone trusted,False,0.0
+fault_normal,175,zone trusted,True,8.0
+fault_normal,176,zone trusted,False,0.0
+fault_normal,177,zone trusted,True,26.55
+fault_normal,178,zone trusted,False,0.0
+fault_normal,179,zone trusted,False,0.0
+fault_normal,180,zone trusted,False,22.266666666666666
+fault_normal,181,zone trusted,True,8.816666666666666
+fault_normal,182,zone trusted,False,0.0
+fault_normal,183,zone trusted,False,0.0
+fault_normal,184,zone trusted,True,24.383333333333333
+fault_normal,185,zone trusted,False,0.0
+fault_normal,186,zone trusted,False,0.0
+fault_normal,187,zone trusted,False,0.0
+fault_normal,188,zone trusted,False,0.0
+fault_normal,189,zone trusted,False,0.0
+fault_normal,190,zone trusted,False,0.0
+fault_normal,191,zone trusted,False,0.0
+fault_normal,192,zone trusted,False,0.0
+fault_normal,193,zone trusted,True,12.283333333333333
+fault_normal,194,zone trusted,True,23.683333333333334
+fault_normal,195,zone trusted,True,23.966666666666665
+fault_normal,196,zone trusted,False,0.0
+fault_normal,197,zone trusted,False,0.0
+fault_normal,198,zone trusted,False,0.0
+fault_normal,199,zone trusted,True,26.766666666666666
+fault_normal,100,hybrid,False,0.0
+fault_normal,101,hybrid,False,0.0
+fault_normal,102,hybrid,True,11.316666666666666
+fault_normal,103,hybrid,False,0.0
+fault_normal,104,hybrid,False,0.0
+fault_normal,105,hybrid,False,0.0
+fault_normal,106,hybrid,False,0.2
+fault_normal,107,hybrid,False,0.0
+fault_normal,108,hybrid,False,0.0
+fault_normal,109,hybrid,False,0.0
+fault_normal,110,hybrid,False,0.25
+fault_normal,111,hybrid,False,0.0
+fault_normal,112,hybrid,False,0.0
+fault_normal,113,hybrid,False,0.0
+fault_normal,114,hybrid,False,0.0
+fault_normal,115,hybrid,False,0.0
+fault_normal,116,hybrid,False,0.0
+fault_normal,117,hybrid,False,0.0
+fault_normal,118,hybrid,False,0.0
+fault_normal,119,hybrid,False,0.0
+fault_normal,120,hybrid,False,0.0
+fault_normal,121,hybrid,False,0.0
+fault_normal,122,hybrid,False,0.0
+fault_normal,123,hybrid,False,0.0
+fault_normal,124,hybrid,False,0.0
+fault_normal,125,hybrid,True,24.533333333333335
+fault_normal,126,hybrid,False,0.0
+fault_normal,127,hybrid,False,0.0
+fault_normal,128,hybrid,False,0.0
+fault_normal,129,hybrid,False,0.0
+fault_normal,130,hybrid,False,0.0
+fault_normal,131,hybrid,False,0.0
+fault_normal,132,hybrid,False,0.0
+fault_normal,133,hybrid,False,0.0
+fault_normal,134,hybrid,False,0.0
+fault_normal,135,hybrid,False,0.0
+fault_normal,136,hybrid,False,0.0
+fault_normal,137,hybrid,False,0.0
+fault_normal,138,hybrid,False,0.0
+fault_normal,139,hybrid,False,0.0
+fault_normal,140,hybrid,False,0.0
+fault_normal,141,hybrid,False,0.0
+fault_normal,142,hybrid,False,0.0
+fault_normal,143,hybrid,False,0.0
+fault_normal,144,hybrid,False,0.0
+fault_normal,145,hybrid,False,0.0
+fault_normal,146,hybrid,False,0.0
+fault_normal,147,hybrid,False,0.0
+fault_normal,148,hybrid,False,0.0
+fault_normal,149,hybrid,False,0.0
+fault_normal,150,hybrid,True,28.55
+fault_normal,151,hybrid,False,0.0
+fault_normal,152,hybrid,False,0.0
+fault_normal,153,hybrid,False,0.0
+fault_normal,154,hybrid,False,0.0
+fault_normal,155,hybrid,False,0.0
+fault_normal,156,hybrid,False,0.0
+fault_normal,157,hybrid,False,0.0
+fault_normal,158,hybrid,False,0.0
+fault_normal,159,hybrid,False,0.0
+fault_normal,160,hybrid,False,0.0
+fault_normal,161,hybrid,False,0.0
+fault_normal,162,hybrid,False,0.0
+fault_normal,163,hybrid,False,0.0
+fault_normal,164,hybrid,False,0.0
+fault_normal,165,hybrid,False,0.0
+fault_normal,166,hybrid,False,0.0
+fault_normal,167,hybrid,False,0.0
+fault_normal,168,hybrid,False,0.0
+fault_normal,169,hybrid,False,0.0
+fault_normal,170,hybrid,False,0.0
+fault_normal,171,hybrid,False,0.0
+fault_normal,172,hybrid,False,0.0
+fault_normal,173,hybrid,False,0.0
+fault_normal,174,hybrid,False,0.0
+fault_normal,175,hybrid,False,0.0
+fault_normal,176,hybrid,False,0.0
+fault_normal,177,hybrid,False,0.0
+fault_normal,178,hybrid,False,0.0
+fault_normal,179,hybrid,False,0.0
+fault_normal,180,hybrid,True,28.883333333333333
+fault_normal,181,hybrid,False,0.75
+fault_normal,182,hybrid,False,0.0
+fault_normal,183,hybrid,False,0.0
+fault_normal,184,hybrid,False,0.0
+fault_normal,185,hybrid,False,0.0
+fault_normal,186,hybrid,False,0.0
+fault_normal,187,hybrid,False,0.0
+fault_normal,188,hybrid,False,0.0
+fault_normal,189,hybrid,False,0.0
+fault_normal,190,hybrid,False,0.0
+fault_normal,191,hybrid,False,0.0
+fault_normal,192,hybrid,False,0.0
+fault_normal,193,hybrid,True,7.366666666666666
+fault_normal,194,hybrid,False,0.0
+fault_normal,195,hybrid,False,0.0
+fault_normal,196,hybrid,False,0.0
+fault_normal,197,hybrid,False,0.0
+fault_normal,198,hybrid,False,0.0
+fault_normal,199,hybrid,False,0.0

@@ -1,0 +1,801 @@
+condition,run,policy,signals,zones,ramp_min,unsafe_h,shutdown
+creep,0,no action,1,1,3,0.0,False
+creep,1,no action,1,1,11,0.0,False
+creep,2,no action,1,1,289,0.11666666666666667,False
+creep,3,no action,1,1,71,0.0,False
+creep,4,no action,1,1,473,19.55,True
+creep,5,no action,1,1,467,14.833333333333334,True
+creep,6,no action,1,1,20,0.0,False
+creep,7,no action,1,1,253,16.95,True
+creep,8,no action,1,1,829,0.0,False
+creep,9,no action,1,1,122,15.316666666666666,True
+creep,10,no action,1,1,365,22.05,True
+creep,11,no action,1,1,2,0.0,False
+creep,12,no action,1,1,15,0.0,False
+creep,13,no action,1,1,241,0.0,False
+creep,14,no action,1,1,590,20.5,True
+creep,15,no action,1,1,38,0.0,False
+creep,16,no action,1,1,148,0.0,False
+creep,17,no action,1,1,13,0.0,False
+creep,18,no action,1,1,86,0.0,False
+creep,19,no action,1,1,9,0.0,False
+creep,20,no action,1,1,72,0.0,False
+creep,21,no action,1,1,26,0.0,False
+creep,22,no action,1,1,6,0.0,False
+creep,23,no action,1,1,2,0.0,False
+creep,24,no action,1,1,11,0.0,False
+creep,25,no action,1,1,14,0.0,False
+creep,26,no action,1,1,527,1.4833333333333334,False
+creep,27,no action,1,1,115,19.016666666666666,True
+creep,28,no action,1,1,374,0.0,False
+creep,29,no action,1,1,11,0.0,False
+creep,30,no action,1,1,284,0.95,False
+creep,31,no action,1,1,26,0.0,False
+creep,32,no action,1,1,78,1.9166666666666667,False
+creep,33,no action,1,1,318,22.766666666666666,True
+creep,34,no action,1,1,184,0.0,False
+creep,35,no action,1,1,286,0.0,False
+creep,36,no action,1,1,24,0.0,False
+creep,37,no action,1,1,3,0.0,False
+creep,38,no action,1,1,486,0.0,False
+creep,39,no action,1,1,644,0.9,False
+creep,40,no action,1,1,109,0.0,False
+creep,41,no action,1,1,141,19.466666666666665,True
+creep,42,no action,1,1,276,0.0,False
+creep,43,no action,1,1,438,0.0,False
+creep,44,no action,1,1,389,0.0,False
+creep,45,no action,1,1,16,0.0,False
+creep,46,no action,1,1,841,22.333333333333332,True
+creep,47,no action,1,1,11,0.0,False
+creep,48,no action,1,1,120,0.0,False
+creep,49,no action,1,1,210,1.0333333333333334,False
+creep,50,no action,1,1,70,15.0,True
+creep,51,no action,1,1,69,0.0,False
+creep,52,no action,1,1,76,23.033333333333335,True
+creep,53,no action,1,1,23,0.0,False
+creep,54,no action,1,1,8,0.0,False
+creep,55,no action,1,1,43,0.0,False
+creep,56,no action,1,1,38,16.166666666666668,True
+creep,57,no action,1,1,203,21.116666666666667,True
+creep,58,no action,1,1,396,13.083333333333334,True
+creep,59,no action,1,1,199,17.083333333333332,True
+creep,60,no action,1,1,174,22.3,True
+creep,61,no action,1,1,6,0.0,False
+creep,62,no action,1,1,513,18.483333333333334,True
+creep,63,no action,1,1,780,0.0,False
+creep,64,no action,1,1,169,23.733333333333334,True
+creep,65,no action,1,1,35,0.0,False
+creep,66,no action,1,1,3,0.0,False
+creep,67,no action,1,1,654,0.0,False
+creep,68,no action,1,1,2,0.0,False
+creep,69,no action,1,1,115,17.433333333333334,True
+creep,70,no action,1,1,207,0.0,False
+creep,71,no action,1,1,6,0.0,False
+creep,72,no action,1,1,230,18.7,True
+creep,73,no action,1,1,121,23.3,True
+creep,74,no action,1,1,175,1.4666666666666666,False
+creep,75,no action,1,1,379,0.0,False
+creep,76,no action,1,1,3,0.0,False
+creep,77,no action,1,1,154,0.0,False
+creep,78,no action,1,1,120,0.0,False
+creep,79,no action,1,1,41,0.0,False
+creep,80,no action,1,1,105,0.0,False
+creep,81,no action,1,1,90,15.2,True
+creep,82,no action,1,1,292,19.833333333333332,True
+creep,83,no action,1,1,222,1.75,False
+creep,84,no action,1,1,3,0.0,False
+creep,85,no action,1,1,371,0.0,False
+creep,86,no action,1,1,37,0.0,False
+creep,87,no action,1,1,317,22.85,True
+creep,88,no action,1,1,43,0.0,False
+creep,89,no action,1,1,152,0.0,False
+creep,90,no action,1,1,9,0.0,False
+creep,91,no action,1,1,136,16.366666666666667,True
+creep,92,no action,1,1,257,0.18333333333333332,False
+creep,93,no action,1,1,118,2.15,False
+creep,94,no action,1,1,14,0.0,False
+creep,95,no action,1,1,138,0.6833333333333333,False
+creep,96,no action,1,1,45,1.4,False
+creep,97,no action,1,1,241,2.35,False
+creep,98,no action,1,1,63,22.416666666666668,True
+creep,99,no action,1,1,16,0.0,False
+creep,0,limit,1,1,3,0.0,False
+creep,1,limit,1,1,11,0.0,False
+creep,2,limit,1,1,289,0.05,False
+creep,3,limit,1,1,71,0.0,False
+creep,4,limit,1,1,473,18.2,True
+creep,5,limit,1,1,467,13.983333333333333,True
+creep,6,limit,1,1,20,0.0,False
+creep,7,limit,1,1,253,13.983333333333333,True
+creep,8,limit,1,1,829,0.0,False
+creep,9,limit,1,1,122,15.016666666666667,True
+creep,10,limit,1,1,365,19.816666666666666,True
+creep,11,limit,1,1,2,0.0,False
+creep,12,limit,1,1,15,0.0,False
+creep,13,limit,1,1,241,0.0,False
+creep,14,limit,1,1,590,16.616666666666667,True
+creep,15,limit,1,1,38,0.0,False
+creep,16,limit,1,1,148,0.0,False
+creep,17,limit,1,1,13,0.0,False
+creep,18,limit,1,1,86,0.0,False
+creep,19,limit,1,1,9,0.0,False
+creep,20,limit,1,1,72,0.0,False
+creep,21,limit,1,1,26,0.0,False
+creep,22,limit,1,1,6,0.0,False
+creep,23,limit,1,1,2,0.0,False
+creep,24,limit,1,1,11,0.0,False
+creep,25,limit,1,1,14,0.0,False
+creep,26,limit,1,1,527,1.6166666666666667,False
+creep,27,limit,1,1,115,17.0,True
+creep,28,limit,1,1,374,0.0,False
+creep,29,limit,1,1,11,0.0,False
+creep,30,limit,1,1,284,0.0,False
+creep,31,limit,1,1,26,0.0,False
+creep,32,limit,1,1,78,17.0,True
+creep,33,limit,1,1,318,0.0,False
+creep,34,limit,1,1,184,0.0,False
+creep,35,limit,1,1,286,0.0,False
+creep,36,limit,1,1,24,0.0,False
+creep,37,limit,1,1,3,0.0,False
+creep,38,limit,1,1,486,0.0,False
+creep,39,limit,1,1,644,0.0,False
+creep,40,limit,1,1,109,0.0,False
+creep,41,limit,1,1,141,1.3666666666666667,False
+creep,42,limit,1,1,276,0.0,False
+creep,43,limit,1,1,438,0.0,False
+creep,44,limit,1,1,389,0.0,False
+creep,45,limit,1,1,16,0.0,False
+creep,46,limit,1,1,841,0.0,False
+creep,47,limit,1,1,11,0.0,False
+creep,48,limit,1,1,120,0.0,False
+creep,49,limit,1,1,210,0.0,False
+creep,50,limit,1,1,70,1.3166666666666667,False
+creep,51,limit,1,1,69,0.0,False
+creep,52,limit,1,1,76,23.033333333333335,True
+creep,53,limit,1,1,23,0.0,False
+creep,54,limit,1,1,8,0.0,False
+creep,55,limit,1,1,43,0.0,False
+creep,56,limit,1,1,38,16.116666666666667,True
+creep,57,limit,1,1,203,0.4666666666666667,False
+creep,58,limit,1,1,396,1.4833333333333334,False
+creep,59,limit,1,1,199,1.15,False
+creep,60,limit,1,1,174,21.433333333333334,True
+creep,61,limit,1,1,6,0.0,False
+creep,62,limit,1,1,513,0.13333333333333333,False
+creep,63,limit,1,1,780,0.0,False
+creep,64,limit,1,1,169,1.4666666666666666,False
+creep,65,limit,1,1,35,0.0,False
+creep,66,limit,1,1,3,0.0,False
+creep,67,limit,1,1,654,0.0,False
+creep,68,limit,1,1,2,0.0,False
+creep,69,limit,1,1,115,17.383333333333333,True
+creep,70,limit,1,1,207,0.0,False
+creep,71,limit,1,1,6,0.0,False
+creep,72,limit,1,1,230,0.0,False
+creep,73,limit,1,1,121,0.3333333333333333,False
+creep,74,limit,1,1,175,0.6666666666666666,False
+creep,75,limit,1,1,379,0.0,False
+creep,76,limit,1,1,3,0.0,False
+creep,77,limit,1,1,154,0.0,False
+creep,78,limit,1,1,120,0.0,False
+creep,79,limit,1,1,41,0.0,False
+creep,80,limit,1,1,105,0.0,False
+creep,81,limit,1,1,90,14.416666666666666,True
+creep,82,limit,1,1,292,0.0,False
+creep,83,limit,1,1,222,1.5,False
+creep,84,limit,1,1,3,0.0,False
+creep,85,limit,1,1,371,0.0,False
+creep,86,limit,1,1,37,0.0,False
+creep,87,limit,1,1,317,0.0,False
+creep,88,limit,1,1,43,0.0,False
+creep,89,limit,1,1,152,0.0,False
+creep,90,limit,1,1,9,0.0,False
+creep,91,limit,1,1,136,11.983333333333333,True
+creep,92,limit,1,1,257,0.0,False
+creep,93,limit,1,1,118,0.0,False
+creep,94,limit,1,1,14,0.0,False
+creep,95,limit,1,1,138,0.0,False
+creep,96,limit,1,1,45,13.616666666666667,True
+creep,97,limit,1,1,241,2.933333333333333,False
+creep,98,limit,1,1,63,22.416666666666668,True
+creep,99,limit,1,1,16,0.0,False
+creep,0,selective,1,1,3,0.0,False
+creep,1,selective,1,1,11,0.0,False
+creep,2,selective,1,1,289,0.0,False
+creep,3,selective,1,1,71,1.3166666666666667,False
+creep,4,selective,1,1,473,0.0,False
+creep,5,selective,1,1,467,0.0,False
+creep,6,selective,1,1,20,0.0,False
+creep,7,selective,1,1,253,15.0,True
+creep,8,selective,1,1,829,0.0,False
+creep,9,selective,1,1,122,14.65,True
+creep,10,selective,1,1,365,0.0,False
+creep,11,selective,1,1,2,0.0,False
+creep,12,selective,1,1,15,0.0,False
+creep,13,selective,1,1,241,0.0,False
+creep,14,selective,1,1,590,0.0,False
+creep,15,selective,1,1,38,0.0,False
+creep,16,selective,1,1,148,0.0,False
+creep,17,selective,1,1,13,0.0,False
+creep,18,selective,1,1,86,0.0,False
+creep,19,selective,1,1,9,0.0,False
+creep,20,selective,1,1,72,0.0,False
+creep,21,selective,1,1,26,0.0,False
+creep,22,selective,1,1,6,0.0,False
+creep,23,selective,1,1,2,0.0,False
+creep,24,selective,1,1,11,0.0,False
+creep,25,selective,1,1,14,0.0,False
+creep,26,selective,1,1,527,3.5,False
+creep,27,selective,1,1,115,0.0,False
+creep,28,selective,1,1,374,0.0,False
+creep,29,selective,1,1,11,0.0,False
+creep,30,selective,1,1,284,0.0,False
+creep,31,selective,1,1,26,0.0,False
+creep,32,selective,1,1,78,21.033333333333335,True
+creep,33,selective,1,1,318,0.0,False
+creep,34,selective,1,1,184,17.35,True
+creep,35,selective,1,1,286,0.0,False
+creep,36,selective,1,1,24,0.0,False
+creep,37,selective,1,1,3,0.0,False
+creep,38,selective,1,1,486,0.0,False
+creep,39,selective,1,1,644,0.0,False
+creep,40,selective,1,1,109,0.0,False
+creep,41,selective,1,1,141,0.0,False
+creep,42,selective,1,1,276,0.0,False
+creep,43,selective,1,1,438,0.0,False
+creep,44,selective,1,1,389,0.0,False
+creep,45,selective,1,1,16,0.0,False
+creep,46,selective,1,1,841,0.0,False
+creep,47,selective,1,1,11,0.0,False
+creep,48,selective,1,1,120,0.0,False
+creep,49,selective,1,1,210,0.0,False
+creep,50,selective,1,1,70,0.0,False
+creep,51,selective,1,1,69,0.0,False
+creep,52,selective,1,1,76,23.0,True
+creep,53,selective,1,1,23,0.0,False
+creep,54,selective,1,1,8,0.0,False
+creep,55,selective,1,1,43,0.0,False
+creep,56,selective,1,1,38,18.85,True
+creep,57,selective,1,1,203,0.0,False
+creep,58,selective,1,1,396,0.0,False
+creep,59,selective,1,1,199,0.0,False
+creep,60,selective,1,1,174,0.0,False
+creep,61,selective,1,1,6,0.0,False
+creep,62,selective,1,1,513,1.7833333333333334,False
+creep,63,selective,1,1,780,0.0,False
+creep,64,selective,1,1,169,0.0,False
+creep,65,selective,1,1,35,0.0,False
+creep,66,selective,1,1,3,0.0,False
+creep,67,selective,1,1,654,0.0,False
+creep,68,selective,1,1,2,0.0,False
+creep,69,selective,1,1,115,11.833333333333334,True
+creep,70,selective,1,1,207,0.0,False
+creep,71,selective,1,1,6,0.0,False
+creep,72,selective,1,1,230,0.06666666666666667,False
+creep,73,selective,1,1,121,0.0,False
+creep,74,selective,1,1,175,0.0,False
+creep,75,selective,1,1,379,0.0,False
+creep,76,selective,1,1,3,0.0,False
+creep,77,selective,1,1,154,0.0,False
+creep,78,selective,1,1,120,0.0,False
+creep,79,selective,1,1,41,0.0,False
+creep,80,selective,1,1,105,0.0,False
+creep,81,selective,1,1,90,12.266666666666667,True
+creep,82,selective,1,1,292,0.0,False
+creep,83,selective,1,1,222,22.166666666666668,True
+creep,84,selective,1,1,3,0.0,False
+creep,85,selective,1,1,371,0.0,False
+creep,86,selective,1,1,37,0.0,False
+creep,87,selective,1,1,317,0.0,False
+creep,88,selective,1,1,43,0.0,False
+creep,89,selective,1,1,152,0.0,False
+creep,90,selective,1,1,9,0.0,False
+creep,91,selective,1,1,136,0.0,False
+creep,92,selective,1,1,257,0.0,False
+creep,93,selective,1,1,118,22.916666666666668,True
+creep,94,selective,1,1,14,0.0,False
+creep,95,selective,1,1,138,0.0,False
+creep,96,selective,1,1,45,23.616666666666667,True
+creep,97,selective,1,1,241,0.0,False
+creep,98,selective,1,1,63,24.616666666666667,True
+creep,99,selective,1,1,16,0.0,False
+creep,0,zone trusted,1,1,3,0.0,False
+creep,1,zone trusted,1,1,11,0.0,False
+creep,2,zone trusted,1,1,289,0.0,False
+creep,3,zone trusted,1,1,71,12.916666666666666,True
+creep,4,zone trusted,1,1,473,0.0,False
+creep,5,zone trusted,1,1,467,14.983333333333333,True
+creep,6,zone trusted,1,1,20,0.0,False
+creep,7,zone trusted,1,1,253,14.85,True
+creep,8,zone trusted,1,1,829,0.9166666666666666,False
+creep,9,zone trusted,1,1,122,9.216666666666667,True
+creep,10,zone trusted,1,1,365,0.0,False
+creep,11,zone trusted,1,1,2,0.0,False
+creep,12,zone trusted,1,1,15,0.0,False
+creep,13,zone trusted,1,1,241,0.0,False
+creep,14,zone trusted,1,1,590,13.35,True
+creep,15,zone trusted,1,1,38,0.0,False
+creep,16,zone trusted,1,1,148,0.0,False
+creep,17,zone trusted,1,1,13,0.0,False
+creep,18,zone trusted,1,1,86,0.0,False
+creep,19,zone trusted,1,1,9,0.0,False
+creep,20,zone trusted,1,1,72,0.0,False
+creep,21,zone trusted,1,1,26,3.05,True
+creep,22,zone trusted,1,1,6,0.0,False
+creep,23,zone trusted,1,1,2,0.0,False
+creep,24,zone trusted,1,1,11,0.0,False
+creep,25,zone trusted,1,1,14,0.0,False
+creep,26,zone trusted,1,1,527,0.0,False
+creep,27,zone trusted,1,1,115,24.866666666666667,True
+creep,28,zone trusted,1,1,374,0.0,False
+creep,29,zone trusted,1,1,11,0.0,False
+creep,30,zone trusted,1,1,284,0.0,False
+creep,31,zone trusted,1,1,26,0.0,False
+creep,32,zone trusted,1,1,78,21.05,True
+creep,33,zone trusted,1,1,318,23.116666666666667,True
+creep,34,zone trusted,1,1,184,6.016666666666667,False
+creep,35,zone trusted,1,1,286,2.566666666666667,True
+creep,36,zone trusted,1,1,24,0.0,False
+creep,37,zone trusted,1,1,3,0.0,False
+creep,38,zone trusted,1,1,486,0.0,False
+creep,39,zone trusted,1,1,644,0.0,False
+creep,40,zone trusted,1,1,109,0.0,False
+creep,41,zone trusted,1,1,141,1.7,False
+creep,42,zone trusted,1,1,276,0.0,False
+creep,43,zone trusted,1,1,438,0.0,False
+creep,44,zone trusted,1,1,389,0.0,False
+creep,45,zone trusted,1,1,16,0.0,False
+creep,46,zone trusted,1,1,841,0.0,False
+creep,47,zone trusted,1,1,11,0.0,False
+creep,48,zone trusted,1,1,120,5.05,False
+creep,49,zone trusted,1,1,210,0.0,False
+creep,50,zone trusted,1,1,70,0.0,False
+creep,51,zone trusted,1,1,69,18.5,True
+creep,52,zone trusted,1,1,76,23.7,True
+creep,53,zone trusted,1,1,23,0.0,False
+creep,54,zone trusted,1,1,8,0.0,False
+creep,55,zone trusted,1,1,43,0.0,False
+creep,56,zone trusted,1,1,38,19.7,True
+creep,57,zone trusted,1,1,203,1.75,False
+creep,58,zone trusted,1,1,396,0.0,False
+creep,59,zone trusted,1,1,199,0.0,False
+creep,60,zone trusted,1,1,174,0.0,False
+creep,61,zone trusted,1,1,6,0.0,False
+creep,62,zone trusted,1,1,513,25.033333333333335,True
+creep,63,zone trusted,1,1,780,10.166666666666666,True
+creep,64,zone trusted,1,1,169,9.666666666666666,True
+creep,65,zone trusted,1,1,35,0.0,False
+creep,66,zone trusted,1,1,3,0.0,False
+creep,67,zone trusted,1,1,654,0.0,False
+creep,68,zone trusted,1,1,2,0.0,False
+creep,69,zone trusted,1,1,115,11.5,True
+creep,70,zone trusted,1,1,207,0.0,False
+creep,71,zone trusted,1,1,6,0.0,False
+creep,72,zone trusted,1,1,230,22.616666666666667,True
+creep,73,zone trusted,1,1,121,1.5333333333333334,False
+creep,74,zone trusted,1,1,175,0.0,False
+creep,75,zone trusted,1,1,379,0.0,False
+creep,76,zone trusted,1,1,3,0.0,False
+creep,77,zone trusted,1,1,154,0.0,False
+creep,78,zone trusted,1,1,120,0.0,False
+creep,79,zone trusted,1,1,41,0.0,False
+creep,80,zone trusted,1,1,105,5.216666666666667,False
+creep,81,zone trusted,1,1,90,22.1,True
+creep,82,zone trusted,1,1,292,0.0,False
+creep,83,zone trusted,1,1,222,19.85,True
+creep,84,zone trusted,1,1,3,0.0,False
+creep,85,zone trusted,1,1,371,0.0,False
+creep,86,zone trusted,1,1,37,0.0,False
+creep,87,zone trusted,1,1,317,21.95,True
+creep,88,zone trusted,1,1,43,0.0,False
+creep,89,zone trusted,1,1,152,0.0,False
+creep,90,zone trusted,1,1,9,0.0,False
+creep,91,zone trusted,1,1,136,0.0,False
+creep,92,zone trusted,1,1,257,0.0,False
+creep,93,zone trusted,1,1,118,17.35,True
+creep,94,zone trusted,1,1,14,0.0,False
+creep,95,zone trusted,1,1,138,7.183333333333334,True
+creep,96,zone trusted,1,1,45,24.1,True
+creep,97,zone trusted,1,1,241,12.75,True
+creep,98,zone trusted,1,1,63,21.366666666666667,True
+creep,99,zone trusted,1,1,16,0.0,False
+creep,100,no action,1,1,141,0.3333333333333333,False
+creep,101,no action,1,1,132,0.0,False
+creep,102,no action,1,1,111,13.916666666666666,True
+creep,103,no action,1,1,5,0.0,False
+creep,104,no action,1,1,58,0.0,False
+creep,105,no action,1,1,3,0.0,False
+creep,106,no action,1,1,290,0.0,False
+creep,107,no action,1,1,7,0.0,False
+creep,108,no action,1,1,5,0.0,False
+creep,109,no action,1,1,69,0.8666666666666667,False
+creep,110,no action,1,1,287,0.0,False
+creep,111,no action,1,1,5,0.0,False
+creep,112,no action,1,1,431,0.0,False
+creep,113,no action,1,1,338,0.0,False
+creep,114,no action,1,1,14,0.0,False
+creep,115,no action,1,1,198,17.866666666666667,True
+creep,116,no action,1,1,336,0.0,False
+creep,117,no action,1,1,5,0.0,False
+creep,118,no action,1,1,4,0.0,False
+creep,119,no action,1,1,9,0.0,False
+creep,120,no action,1,1,194,0.0,False
+creep,121,no action,1,1,20,0.0,False
+creep,122,no action,1,1,14,0.0,False
+creep,123,no action,1,1,9,0.0,False
+creep,124,no action,1,1,224,12.983333333333333,True
+creep,125,no action,1,1,231,16.016666666666666,True
+creep,126,no action,1,1,58,0.0,False
+creep,127,no action,1,1,207,16.683333333333334,True
+creep,128,no action,1,1,298,1.1166666666666667,False
+creep,129,no action,1,1,457,0.0,False
+creep,130,no action,1,1,619,18.433333333333334,True
+creep,131,no action,1,1,101,15.333333333333334,True
+creep,132,no action,1,1,85,0.95,False
+creep,133,no action,1,1,392,0.6,False
+creep,134,no action,1,1,518,0.0,False
+creep,135,no action,1,1,343,0.0,False
+creep,136,no action,1,1,331,0.0,False
+creep,137,no action,1,1,20,0.0,False
+creep,138,no action,1,1,211,0.0,False
+creep,139,no action,1,1,100,25.016666666666666,True
+creep,140,no action,1,1,230,0.0,False
+creep,141,no action,1,1,1364,0.0,False
+creep,142,no action,1,1,171,0.0,False
+creep,143,no action,1,1,6,0.0,False
+creep,144,no action,1,1,492,0.0,False
+creep,145,no action,1,1,131,18.85,True
+creep,146,no action,1,1,317,0.0,False
+creep,147,no action,1,1,283,13.433333333333334,True
+creep,148,no action,1,1,428,0.0,False
+creep,149,no action,1,1,369,19.083333333333332,True
+creep,150,no action,1,1,448,0.0,False
+creep,151,no action,1,1,1,0.0,False
+creep,152,no action,1,1,332,22.416666666666668,True
+creep,153,no action,1,1,100,0.0,False
+creep,154,no action,1,1,569,14.75,True
+creep,155,no action,1,1,7,0.0,False
+creep,156,no action,1,1,111,0.0,False
+creep,157,no action,1,1,133,0.7666666666666667,False
+creep,158,no action,1,1,34,0.0,False
+creep,159,no action,1,1,161,13.0,True
+creep,160,no action,1,1,133,18.616666666666667,True
+creep,161,no action,1,1,115,18.533333333333335,True
+creep,162,no action,1,1,427,0.0,False
+creep,163,no action,1,1,34,0.0,False
+creep,164,no action,1,1,186,19.266666666666666,True
+creep,165,no action,1,1,9,0.0,False
+creep,166,no action,1,1,86,22.383333333333333,True
+creep,167,no action,1,1,2001,0.0,False
+creep,168,no action,1,1,154,0.0,False
+creep,169,no action,1,1,59,0.0,False
+creep,170,no action,1,1,2,0.0,False
+creep,171,no action,1,1,34,0.0,False
+creep,172,no action,1,1,1761,0.0,False
+creep,173,no action,1,1,230,0.0,False
+creep,174,no action,1,1,1,0.0,False
+creep,175,no action,1,1,672,0.0,False
+creep,176,no action,1,1,68,0.7666666666666667,False
+creep,177,no action,1,1,75,15.566666666666666,True
+creep,178,no action,1,1,12,0.0,False
+creep,179,no action,1,1,2,0.0,False
+creep,180,no action,1,1,15,0.0,False
+creep,181,no action,1,1,5,0.0,False
+creep,182,no action,1,1,272,23.016666666666666,True
+creep,183,no action,1,1,4,0.0,False
+creep,184,no action,1,1,77,0.0,False
+creep,185,no action,1,1,84,0.0,False
+creep,186,no action,1,1,5,0.0,False
+creep,187,no action,1,1,343,0.0,False
+creep,188,no action,1,1,1,0.0,False
+creep,189,no action,1,1,84,0.0,False
+creep,190,no action,1,1,239,0.0,False
+creep,191,no action,1,1,306,0.0,False
+creep,192,no action,1,1,65,17.35,True
+creep,193,no action,1,1,142,18.566666666666666,True
+creep,194,no action,1,1,31,0.0,False
+creep,195,no action,1,1,5,0.0,False
+creep,196,no action,1,1,3,0.0,False
+creep,197,no action,1,1,39,17.866666666666667,True
+creep,198,no action,1,1,25,0.0,False
+creep,199,no action,1,1,484,20.233333333333334,True
+creep,100,limit,1,1,141,0.0,False
+creep,101,limit,1,1,132,13.25,True
+creep,102,limit,1,1,111,16.833333333333332,True
+creep,103,limit,1,1,5,0.0,False
+creep,104,limit,1,1,58,0.0,False
+creep,105,limit,1,1,3,0.0,False
+creep,106,limit,1,1,290,0.0,False
+creep,107,limit,1,1,7,0.0,False
+creep,108,limit,1,1,5,0.0,False
+creep,109,limit,1,1,69,9.016666666666667,True
+creep,110,limit,1,1,287,0.0,False
+creep,111,limit,1,1,5,0.0,False
+creep,112,limit,1,1,431,0.0,False
+creep,113,limit,1,1,338,0.0,False
+creep,114,limit,1,1,14,0.0,False
+creep,115,limit,1,1,198,0.5833333333333334,False
+creep,116,limit,1,1,336,0.0,False
+creep,117,limit,1,1,5,0.0,False
+creep,118,limit,1,1,4,0.0,False
+creep,119,limit,1,1,9,0.0,False
+creep,120,limit,1,1,194,0.0,False
+creep,121,limit,1,1,20,0.0,False
+creep,122,limit,1,1,14,0.0,False
+creep,123,limit,1,1,9,0.0,False
+creep,124,limit,1,1,224,0.0,False
+creep,125,limit,1,1,231,0.0,False
+creep,126,limit,1,1,58,0.0,False
+creep,127,limit,1,1,207,0.85,False
+creep,128,limit,1,1,298,0.0,False
+creep,129,limit,1,1,457,0.0,False
+creep,130,limit,1,1,619,0.25,False
+creep,131,limit,1,1,101,15.233333333333333,True
+creep,132,limit,1,1,85,0.0,False
+creep,133,limit,1,1,392,0.0,False
+creep,134,limit,1,1,518,0.0,False
+creep,135,limit,1,1,343,0.0,False
+creep,136,limit,1,1,331,0.0,False
+creep,137,limit,1,1,20,0.0,False
+creep,138,limit,1,1,211,0.0,False
+creep,139,limit,1,1,100,0.0,False
+creep,140,limit,1,1,230,0.0,False
+creep,141,limit,1,1,1364,0.0,False
+creep,142,limit,1,1,171,0.0,False
+creep,143,limit,1,1,6,0.0,False
+creep,144,limit,1,1,492,0.0,False
+creep,145,limit,1,1,131,14.95,True
+creep,146,limit,1,1,317,0.0,False
+creep,147,limit,1,1,283,0.0,False
+creep,148,limit,1,1,428,0.0,False
+creep,149,limit,1,1,369,2.216666666666667,False
+creep,150,limit,1,1,448,0.0,False
+creep,151,limit,1,1,1,0.0,False
+creep,152,limit,1,1,332,20.666666666666668,True
+creep,153,limit,1,1,100,0.0,False
+creep,154,limit,1,1,569,0.0,False
+creep,155,limit,1,1,7,0.0,False
+creep,156,limit,1,1,111,0.0,False
+creep,157,limit,1,1,133,7.933333333333334,True
+creep,158,limit,1,1,34,0.0,False
+creep,159,limit,1,1,161,11.05,True
+creep,160,limit,1,1,133,0.0,False
+creep,161,limit,1,1,115,0.31666666666666665,False
+creep,162,limit,1,1,427,0.0,False
+creep,163,limit,1,1,34,0.0,False
+creep,164,limit,1,1,186,16.633333333333333,True
+creep,165,limit,1,1,9,0.0,False
+creep,166,limit,1,1,86,0.0,False
+creep,167,limit,1,1,2001,0.0,False
+creep,168,limit,1,1,154,0.0,False
+creep,169,limit,1,1,59,0.0,False
+creep,170,limit,1,1,2,0.0,False
+creep,171,limit,1,1,34,0.0,False
+creep,172,limit,1,1,1761,0.0,False
+creep,173,limit,1,1,230,0.0,False
+creep,174,limit,1,1,1,0.0,False
+creep,175,limit,1,1,672,0.0,False
+creep,176,limit,1,1,68,0.75,False
+creep,177,limit,1,1,75,15.383333333333333,True
+creep,178,limit,1,1,12,0.0,False
+creep,179,limit,1,1,2,0.0,False
+creep,180,limit,1,1,15,0.0,False
+creep,181,limit,1,1,5,0.0,False
+creep,182,limit,1,1,272,0.8,False
+creep,183,limit,1,1,4,0.0,False
+creep,184,limit,1,1,77,0.0,False
+creep,185,limit,1,1,84,0.0,False
+creep,186,limit,1,1,5,0.0,False
+creep,187,limit,1,1,343,0.0,False
+creep,188,limit,1,1,1,0.0,False
+creep,189,limit,1,1,84,0.0,False
+creep,190,limit,1,1,239,0.0,False
+creep,191,limit,1,1,306,0.0,False
+creep,192,limit,1,1,65,0.0,False
+creep,193,limit,1,1,142,0.0,False
+creep,194,limit,1,1,31,0.0,False
+creep,195,limit,1,1,5,0.0,False
+creep,196,limit,1,1,3,0.0,False
+creep,197,limit,1,1,39,17.766666666666666,True
+creep,198,limit,1,1,25,0.0,False
+creep,199,limit,1,1,484,0.0,False
+creep,100,selective,1,1,141,0.0,False
+creep,101,selective,1,1,132,0.0,False
+creep,102,selective,1,1,111,1.1333333333333333,False
+creep,103,selective,1,1,5,0.0,False
+creep,104,selective,1,1,58,0.0,False
+creep,105,selective,1,1,3,0.0,False
+creep,106,selective,1,1,290,0.0,False
+creep,107,selective,1,1,7,0.0,False
+creep,108,selective,1,1,5,0.0,False
+creep,109,selective,1,1,69,0.0,False
+creep,110,selective,1,1,287,23.766666666666666,True
+creep,111,selective,1,1,5,0.0,False
+creep,112,selective,1,1,431,0.0,False
+creep,113,selective,1,1,338,0.0,False
+creep,114,selective,1,1,14,0.0,False
+creep,115,selective,1,1,198,0.0,False
+creep,116,selective,1,1,336,0.0,False
+creep,117,selective,1,1,5,0.0,False
+creep,118,selective,1,1,4,0.0,False
+creep,119,selective,1,1,9,0.0,False
+creep,120,selective,1,1,194,0.0,False
+creep,121,selective,1,1,20,0.0,False
+creep,122,selective,1,1,14,0.0,False
+creep,123,selective,1,1,9,0.0,False
+creep,124,selective,1,1,224,0.0,False
+creep,125,selective,1,1,231,0.0,False
+creep,126,selective,1,1,58,0.0,False
+creep,127,selective,1,1,207,0.0,False
+creep,128,selective,1,1,298,0.0,False
+creep,129,selective,1,1,457,0.0,False
+creep,130,selective,1,1,619,0.0,False
+creep,131,selective,1,1,101,1.0666666666666667,False
+creep,132,selective,1,1,85,0.0,False
+creep,133,selective,1,1,392,0.0,False
+creep,134,selective,1,1,518,0.0,False
+creep,135,selective,1,1,343,0.0,False
+creep,136,selective,1,1,331,0.0,False
+creep,137,selective,1,1,20,0.0,False
+creep,138,selective,1,1,211,0.0,False
+creep,139,selective,1,1,100,0.0,False
+creep,140,selective,1,1,230,0.0,False
+creep,141,selective,1,1,1364,0.0,False
+creep,142,selective,1,1,171,0.0,False
+creep,143,selective,1,1,6,0.0,False
+creep,144,selective,1,1,492,19.583333333333332,True
+creep,145,selective,1,1,131,0.0,False
+creep,146,selective,1,1,317,0.0,False
+creep,147,selective,1,1,283,0.0,False
+creep,148,selective,1,1,428,0.0,False
+creep,149,selective,1,1,369,1.0166666666666666,False
+creep,150,selective,1,1,448,0.0,False
+creep,151,selective,1,1,1,0.0,False
+creep,152,selective,1,1,332,0.0,False
+creep,153,selective,1,1,100,0.48333333333333334,False
+creep,154,selective,1,1,569,0.0,False
+creep,155,selective,1,1,7,0.0,False
+creep,156,selective,1,1,111,0.0,False
+creep,157,selective,1,1,133,0.6833333333333333,False
+creep,158,selective,1,1,34,0.0,False
+creep,159,selective,1,1,161,0.0,False
+creep,160,selective,1,1,133,0.0,False
+creep,161,selective,1,1,115,0.0,False
+creep,162,selective,1,1,427,0.0,False
+creep,163,selective,1,1,34,0.0,False
+creep,164,selective,1,1,186,0.0,False
+creep,165,selective,1,1,9,0.0,False
+creep,166,selective,1,1,86,0.0,False
+creep,167,selective,1,1,2001,0.0,False
+creep,168,selective,1,1,154,0.0,False
+creep,169,selective,1,1,59,0.0,False
+creep,170,selective,1,1,2,0.0,False
+creep,171,selective,1,1,34,0.0,False
+creep,172,selective,1,1,1761,0.0,False
+creep,173,selective,1,1,230,0.0,False
+creep,174,selective,1,1,1,0.0,False
+creep,175,selective,1,1,672,0.0,False
+creep,176,selective,1,1,68,1.2333333333333334,False
+creep,177,selective,1,1,75,18.966666666666665,True
+creep,178,selective,1,1,12,0.0,False
+creep,179,selective,1,1,2,0.0,False
+creep,180,selective,1,1,15,0.0,False
+creep,181,selective,1,1,5,0.0,False
+creep,182,selective,1,1,272,0.0,False
+creep,183,selective,1,1,4,0.0,False
+creep,184,selective,1,1,77,0.0,False
+creep,185,selective,1,1,84,0.0,False
+creep,186,selective,1,1,5,0.0,False
+creep,187,selective,1,1,343,0.0,False
+creep,188,selective,1,1,1,0.0,False
+creep,189,selective,1,1,84,0.0,False
+creep,190,selective,1,1,239,0.0,False
+creep,191,selective,1,1,306,0.0,False
+creep,192,selective,1,1,65,0.0,False
+creep,193,selective,1,1,142,0.0,False
+creep,194,selective,1,1,31,0.0,False
+creep,195,selective,1,1,5,0.0,False
+creep,196,selective,1,1,3,0.0,False
+creep,197,selective,1,1,39,6.783333333333333,True
+creep,198,selective,1,1,25,0.0,False
+creep,199,selective,1,1,484,0.0,False
+creep,100,zone trusted,1,1,141,14.65,True
+creep,101,zone trusted,1,1,132,0.0,False
+creep,102,zone trusted,1,1,111,20.483333333333334,True
+creep,103,zone trusted,1,1,5,0.0,False
+creep,104,zone trusted,1,1,58,0.0,False
+creep,105,zone trusted,1,1,3,0.0,False
+creep,106,zone trusted,1,1,290,0.0,False
+creep,107,zone trusted,1,1,7,0.0,False
+creep,108,zone trusted,1,1,5,0.0,False
+creep,109,zone trusted,1,1,69,18.816666666666666,True
+creep,110,zone trusted,1,1,287,23.516666666666666,True
+creep,111,zone trusted,1,1,5,0.0,False
+creep,112,zone trusted,1,1,431,0.0,False
+creep,113,zone trusted,1,1,338,0.0,False
+creep,114,zone trusted,1,1,14,0.0,False
+creep,115,zone trusted,1,1,198,0.0,False
+creep,116,zone trusted,1,1,336,21.066666666666666,True
+creep,117,zone trusted,1,1,5,0.0,False
+creep,118,zone trusted,1,1,4,0.0,False
+creep,119,zone trusted,1,1,9,0.0,False
+creep,120,zone trusted,1,1,194,0.0,False
+creep,121,zone trusted,1,1,20,0.0,False
+creep,122,zone trusted,1,1,14,0.0,False
+creep,123,zone trusted,1,1,9,0.0,False
+creep,124,zone trusted,1,1,224,0.0,False
+creep,125,zone trusted,1,1,231,0.0,False
+creep,126,zone trusted,1,1,58,0.0,False
+creep,127,zone trusted,1,1,207,0.0,False
+creep,128,zone trusted,1,1,298,21.766666666666666,True
+creep,129,zone trusted,1,1,457,0.0,False
+creep,130,zone trusted,1,1,619,23.1,True
+creep,131,zone trusted,1,1,101,19.133333333333333,True
+creep,132,zone trusted,1,1,85,0.0,False
+creep,133,zone trusted,1,1,392,0.0,False
+creep,134,zone trusted,1,1,518,0.0,False
+creep,135,zone trusted,1,1,343,0.0,False
+creep,136,zone trusted,1,1,331,0.0,False
+creep,137,zone trusted,1,1,20,0.0,False
+creep,138,zone trusted,1,1,211,10.75,False
+creep,139,zone trusted,1,1,100,0.0,False
+creep,140,zone trusted,1,1,230,0.0,False
+creep,141,zone trusted,1,1,1364,0.0,False
+creep,142,zone trusted,1,1,171,1.0,False
+creep,143,zone trusted,1,1,6,16.183333333333334,True
+creep,144,zone trusted,1,1,492,0.0,False
+creep,145,zone trusted,1,1,131,0.0,False
+creep,146,zone trusted,1,1,317,0.0,False
+creep,147,zone trusted,1,1,283,0.0,False
+creep,148,zone trusted,1,1,428,0.0,False
+creep,149,zone trusted,1,1,369,0.0,False
+creep,150,zone trusted,1,1,448,3.1166666666666667,False
+creep,151,zone trusted,1,1,1,0.0,False
+creep,152,zone trusted,1,1,332,0.0,False
+creep,153,zone trusted,1,1,100,7.266666666666667,True
+creep,154,zone trusted,1,1,569,9.233333333333333,True
+creep,155,zone trusted,1,1,7,0.0,False
+creep,156,zone trusted,1,1,111,0.0,False
+creep,157,zone trusted,1,1,133,15.216666666666667,True
+creep,158,zone trusted,1,1,34,0.0,False
+creep,159,zone trusted,1,1,161,0.0,False
+creep,160,zone trusted,1,1,133,0.0,False
+creep,161,zone trusted,1,1,115,13.966666666666667,True
+creep,162,zone trusted,1,1,427,0.0,False
+creep,163,zone trusted,1,1,34,0.0,False
+creep,164,zone trusted,1,1,186,0.0,False
+creep,165,zone trusted,1,1,9,0.0,False
+creep,166,zone trusted,1,1,86,0.0,False
+creep,167,zone trusted,1,1,2001,0.0,False
+creep,168,zone trusted,1,1,154,0.0,False
+creep,169,zone trusted,1,1,59,0.0,False
+creep,170,zone trusted,1,1,2,0.0,False
+creep,171,zone trusted,1,1,34,0.0,False
+creep,172,zone trusted,1,1,1761,13.116666666666667,False
+creep,173,zone trusted,1,1,230,0.0,False
+creep,174,zone trusted,1,1,1,0.0,False
+creep,175,zone trusted,1,1,672,10.233333333333333,True
+creep,176,zone trusted,1,1,68,14.166666666666666,True
+creep,177,zone trusted,1,1,75,19.216666666666665,True
+creep,178,zone trusted,1,1,12,0.0,False
+creep,179,zone trusted,1,1,2,1.5,False
+creep,180,zone trusted,1,1,15,0.0,False
+creep,181,zone trusted,1,1,5,9.366666666666667,True
+creep,182,zone trusted,1,1,272,0.0,False
+creep,183,zone trusted,1,1,4,0.0,False
+creep,184,zone trusted,1,1,77,0.0,False
+creep,185,zone trusted,1,1,84,0.0,False
+creep,186,zone trusted,1,1,5,0.0,False
+creep,187,zone trusted,1,1,343,0.0,False
+creep,188,zone trusted,1,1,1,0.0,False
+creep,189,zone trusted,1,1,84,0.0,False
+creep,190,zone trusted,1,1,239,0.0,False
+creep,191,zone trusted,1,1,306,17.383333333333333,True
+creep,192,zone trusted,1,1,65,0.0,False
+creep,193,zone trusted,1,1,142,0.0,False
+creep,194,zone trusted,1,1,31,0.0,False
+creep,195,zone trusted,1,1,5,0.0,False
+creep,196,zone trusted,1,1,3,0.0,False
+creep,197,zone trusted,1,1,39,9.216666666666667,True
+creep,198,zone trusted,1,1,25,0.0,False
+creep,199,zone trusted,1,1,484,0.0,False

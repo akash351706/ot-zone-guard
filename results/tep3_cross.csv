@@ -1,0 +1,801 @@
+condition,run,policy,signals,zones,ramp_min,unsafe_h,shutdown
+cross,0,no action,2,2,60,26.35,True
+cross,1,no action,2,2,0,23.6,True
+cross,2,no action,2,2,60,17.666666666666668,True
+cross,3,no action,2,2,0,1.2666666666666666,False
+cross,4,no action,2,2,60,19.3,True
+cross,5,no action,2,2,0,0.0,False
+cross,6,no action,2,2,0,23.783333333333335,True
+cross,7,no action,2,2,60,0.5333333333333333,False
+cross,8,no action,2,2,60,0.9333333333333333,False
+cross,9,no action,2,2,60,17.616666666666667,True
+cross,10,no action,2,2,0,23.433333333333334,True
+cross,11,no action,2,2,0,22.75,True
+cross,12,no action,2,2,0,25.4,True
+cross,13,no action,2,2,60,16.8,True
+cross,14,no action,2,2,60,24.433333333333334,True
+cross,15,no action,2,2,60,23.066666666666666,True
+cross,16,no action,2,2,60,18.95,True
+cross,17,no action,2,2,60,17.25,True
+cross,18,no action,2,2,60,19.183333333333334,True
+cross,19,no action,2,2,60,0.0,False
+cross,20,no action,2,2,60,0.0,False
+cross,21,no action,2,2,60,24.0,True
+cross,22,no action,2,2,60,0.0,False
+cross,23,no action,2,2,60,26.433333333333334,True
+cross,24,no action,2,2,0,19.866666666666667,True
+cross,25,no action,2,2,60,23.966666666666665,True
+cross,26,no action,2,2,60,21.066666666666666,True
+cross,27,no action,2,2,60,1.4833333333333334,False
+cross,28,no action,2,2,60,20.483333333333334,True
+cross,29,no action,2,2,60,15.033333333333333,True
+cross,30,no action,2,2,0,25.4,True
+cross,31,no action,2,2,0,0.0,False
+cross,32,no action,2,2,0,26.65,True
+cross,33,no action,2,2,60,22.216666666666665,True
+cross,34,no action,2,2,0,0.0,False
+cross,35,no action,2,2,0,25.55,True
+cross,36,no action,2,2,60,23.9,True
+cross,37,no action,2,2,0,24.866666666666667,True
+cross,38,no action,2,2,60,0.0,False
+cross,39,no action,2,2,60,17.183333333333334,True
+cross,40,no action,2,2,0,0.0,False
+cross,41,no action,2,2,60,0.0,False
+cross,42,no action,2,2,0,0.0,False
+cross,43,no action,2,2,0,1.05,False
+cross,44,no action,2,2,60,22.1,True
+cross,45,no action,2,2,60,0.0,False
+cross,46,no action,2,2,60,24.216666666666665,True
+cross,47,no action,2,2,60,0.0,False
+cross,48,no action,2,2,60,1.7666666666666666,False
+cross,49,no action,2,2,60,22.483333333333334,True
+cross,50,no action,2,2,60,27.066666666666666,True
+cross,51,no action,2,2,60,0.0,False
+cross,52,no action,2,2,0,20.4,True
+cross,53,no action,2,2,0,0.0,False
+cross,54,no action,2,2,0,22.866666666666667,True
+cross,55,no action,2,2,60,0.0,False
+cross,56,no action,2,2,60,25.233333333333334,True
+cross,57,no action,2,2,60,10.433333333333334,True
+cross,58,no action,2,2,60,0.8333333333333334,False
+cross,59,no action,2,2,0,20.083333333333332,True
+cross,60,no action,2,2,60,20.266666666666666,True
+cross,61,no action,2,2,60,24.833333333333332,True
+cross,62,no action,2,2,60,25.716666666666665,True
+cross,63,no action,2,2,60,17.716666666666665,True
+cross,64,no action,2,2,60,24.116666666666667,True
+cross,65,no action,2,2,0,1.1666666666666667,False
+cross,66,no action,2,2,60,17.983333333333334,True
+cross,67,no action,2,2,60,17.616666666666667,True
+cross,68,no action,2,2,60,0.8333333333333334,False
+cross,69,no action,2,2,0,22.166666666666668,True
+cross,70,no action,2,2,0,21.983333333333334,True
+cross,71,no action,2,2,60,26.316666666666666,True
+cross,72,no action,2,2,0,21.666666666666668,True
+cross,73,no action,2,2,60,18.716666666666665,True
+cross,74,no action,2,2,0,24.05,True
+cross,75,no action,2,2,60,19.316666666666666,True
+cross,76,no action,2,2,60,0.0,False
+cross,77,no action,2,2,60,2.066666666666667,False
+cross,78,no action,2,2,60,24.983333333333334,True
+cross,79,no action,2,2,0,26.916666666666668,True
+cross,80,no action,2,2,60,22.45,True
+cross,81,no action,2,2,60,22.816666666666666,True
+cross,82,no action,2,2,0,26.066666666666666,True
+cross,83,no action,2,2,60,21.033333333333335,True
+cross,84,no action,2,2,60,1.4,False
+cross,85,no action,2,2,60,12.316666666666666,True
+cross,86,no action,2,2,60,20.833333333333332,True
+cross,87,no action,2,2,0,20.75,True
+cross,88,no action,2,2,60,23.866666666666667,True
+cross,89,no action,2,2,0,20.816666666666666,True
+cross,90,no action,2,2,60,23.866666666666667,True
+cross,91,no action,2,2,0,12.883333333333333,True
+cross,92,no action,2,2,60,18.6,True
+cross,93,no action,2,2,0,16.483333333333334,True
+cross,94,no action,2,2,60,0.0,False
+cross,95,no action,2,2,60,21.116666666666667,True
+cross,96,no action,2,2,60,19.583333333333332,True
+cross,97,no action,2,2,60,0.0,False
+cross,98,no action,2,2,60,26.766666666666666,True
+cross,99,no action,2,2,60,21.066666666666666,True
+cross,0,limit,2,2,60,20.65,True
+cross,1,limit,2,2,0,18.516666666666666,True
+cross,2,limit,2,2,60,0.0,False
+cross,3,limit,2,2,0,0.0,False
+cross,4,limit,2,2,60,0.7333333333333333,False
+cross,5,limit,2,2,0,0.0,False
+cross,6,limit,2,2,0,1.2333333333333334,False
+cross,7,limit,2,2,60,0.5666666666666667,False
+cross,8,limit,2,2,60,0.0,False
+cross,9,limit,2,2,60,17.45,True
+cross,10,limit,2,2,0,17.966666666666665,True
+cross,11,limit,2,2,0,0.36666666666666664,False
+cross,12,limit,2,2,0,19.366666666666667,True
+cross,13,limit,2,2,60,0.0,False
+cross,14,limit,2,2,60,22.266666666666666,True
+cross,15,limit,2,2,60,0.0,False
+cross,16,limit,2,2,60,0.0,False
+cross,17,limit,2,2,60,0.0,False
+cross,18,limit,2,2,60,0.0,False
+cross,19,limit,2,2,60,0.0,False
+cross,20,limit,2,2,60,0.0,False
+cross,21,limit,2,2,60,0.0,False
+cross,22,limit,2,2,60,0.0,False
+cross,23,limit,2,2,60,18.75,True
+cross,24,limit,2,2,0,11.583333333333334,True
+cross,25,limit,2,2,60,2.2666666666666666,False
+cross,26,limit,2,2,60,2.933333333333333,False
+cross,27,limit,2,2,60,0.0,False
+cross,28,limit,2,2,60,19.116666666666667,True
+cross,29,limit,2,2,60,10.3,True
+cross,30,limit,2,2,0,0.0,False
+cross,31,limit,2,2,0,0.0,False
+cross,32,limit,2,2,0,0.0,False
+cross,33,limit,2,2,60,0.0,False
+cross,34,limit,2,2,0,0.0,False
+cross,35,limit,2,2,0,0.0,False
+cross,36,limit,2,2,60,0.0,False
+cross,37,limit,2,2,0,24.466666666666665,True
+cross,38,limit,2,2,60,0.0,False
+cross,39,limit,2,2,60,14.716666666666667,True
+cross,40,limit,2,2,0,0.0,False
+cross,41,limit,2,2,60,0.0,False
+cross,42,limit,2,2,0,0.0,False
+cross,43,limit,2,2,0,0.0,False
+cross,44,limit,2,2,60,0.9666666666666667,False
+cross,45,limit,2,2,60,0.0,False
+cross,46,limit,2,2,60,23.95,True
+cross,47,limit,2,2,60,0.0,False
+cross,48,limit,2,2,60,0.0,False
+cross,49,limit,2,2,60,0.0,False
+cross,50,limit,2,2,60,18.783333333333335,True
+cross,51,limit,2,2,60,0.0,False
+cross,52,limit,2,2,0,12.733333333333333,True
+cross,53,limit,2,2,0,0.0,False
+cross,54,limit,2,2,0,0.0,False
+cross,55,limit,2,2,60,0.0,False
+cross,56,limit,2,2,60,20.233333333333334,True
+cross,57,limit,2,2,60,1.0333333333333334,False
+cross,58,limit,2,2,60,22.9,True
+cross,59,limit,2,2,0,0.0,False
+cross,60,limit,2,2,60,0.0,False
+cross,61,limit,2,2,60,1.3,False
+cross,62,limit,2,2,60,0.0,False
+cross,63,limit,2,2,60,16.083333333333332,True
+cross,64,limit,2,2,60,0.0,False
+cross,65,limit,2,2,0,0.0,False
+cross,66,limit,2,2,60,0.0,False
+cross,67,limit,2,2,60,2.1166666666666667,False
+cross,68,limit,2,2,60,15.866666666666667,True
+cross,69,limit,2,2,0,3.1666666666666665,False
+cross,70,limit,2,2,0,13.566666666666666,True
+cross,71,limit,2,2,60,10.9,True
+cross,72,limit,2,2,0,21.483333333333334,True
+cross,73,limit,2,2,60,0.0,False
+cross,74,limit,2,2,0,16.866666666666667,True
+cross,75,limit,2,2,60,19.233333333333334,True
+cross,76,limit,2,2,60,0.0,False
+cross,77,limit,2,2,60,0.0,False
+cross,78,limit,2,2,60,16.9,True
+cross,79,limit,2,2,0,0.0,False
+cross,80,limit,2,2,60,13.55,True
+cross,81,limit,2,2,60,0.0,False
+cross,82,limit,2,2,0,0.95,False
+cross,83,limit,2,2,60,0.0,False
+cross,84,limit,2,2,60,0.0,False
+cross,85,limit,2,2,60,0.8666666666666667,False
+cross,86,limit,2,2,60,19.05,True
+cross,87,limit,2,2,0,0.0,False
+cross,88,limit,2,2,60,0.7666666666666667,False
+cross,89,limit,2,2,0,18.233333333333334,True
+cross,90,limit,2,2,60,21.633333333333333,True
+cross,91,limit,2,2,0,11.566666666666666,True
+cross,92,limit,2,2,60,0.0,False
+cross,93,limit,2,2,0,0.0,False
+cross,94,limit,2,2,60,0.0,False
+cross,95,limit,2,2,60,0.0,False
+cross,96,limit,2,2,60,0.9166666666666666,False
+cross,97,limit,2,2,60,0.0,False
+cross,98,limit,2,2,60,20.266666666666666,True
+cross,99,limit,2,2,60,0.0,False
+cross,0,selective,2,2,60,0.0,False
+cross,1,selective,2,2,0,0.0,False
+cross,2,selective,2,2,60,0.0,False
+cross,3,selective,2,2,0,0.0,False
+cross,4,selective,2,2,60,0.0,False
+cross,5,selective,2,2,0,0.0,False
+cross,6,selective,2,2,0,0.0,False
+cross,7,selective,2,2,60,15.45,True
+cross,8,selective,2,2,60,0.0,False
+cross,9,selective,2,2,60,0.0,False
+cross,10,selective,2,2,0,0.0,False
+cross,11,selective,2,2,0,0.0,False
+cross,12,selective,2,2,0,0.0,False
+cross,13,selective,2,2,60,0.0,False
+cross,14,selective,2,2,60,0.0,False
+cross,15,selective,2,2,60,0.0,False
+cross,16,selective,2,2,60,0.0,False
+cross,17,selective,2,2,60,0.0,False
+cross,18,selective,2,2,60,0.0,False
+cross,19,selective,2,2,60,0.0,False
+cross,20,selective,2,2,60,0.0,False
+cross,21,selective,2,2,60,0.0,False
+cross,22,selective,2,2,60,0.0,False
+cross,23,selective,2,2,60,15.683333333333334,True
+cross,24,selective,2,2,0,0.0,False
+cross,25,selective,2,2,60,0.0,False
+cross,26,selective,2,2,60,0.0,False
+cross,27,selective,2,2,60,0.0,False
+cross,28,selective,2,2,60,0.0,False
+cross,29,selective,2,2,60,13.466666666666667,True
+cross,30,selective,2,2,0,0.0,False
+cross,31,selective,2,2,0,0.0,False
+cross,32,selective,2,2,0,0.0,False
+cross,33,selective,2,2,60,0.0,False
+cross,34,selective,2,2,0,0.0,False
+cross,35,selective,2,2,0,0.0,False
+cross,36,selective,2,2,60,0.6166666666666667,False
+cross,37,selective,2,2,0,0.0,False
+cross,38,selective,2,2,60,0.0,False
+cross,39,selective,2,2,60,0.0,False
+cross,40,selective,2,2,0,0.0,False
+cross,41,selective,2,2,60,0.0,False
+cross,42,selective,2,2,0,0.0,False
+cross,43,selective,2,2,0,0.0,False
+cross,44,selective,2,2,60,0.0,False
+cross,45,selective,2,2,60,0.0,False
+cross,46,selective,2,2,60,0.0,False
+cross,47,selective,2,2,60,0.0,False
+cross,48,selective,2,2,60,0.0,False
+cross,49,selective,2,2,60,0.0,False
+cross,50,selective,2,2,60,0.0,False
+cross,51,selective,2,2,60,0.0,False
+cross,52,selective,2,2,0,0.0,False
+cross,53,selective,2,2,0,0.0,False
+cross,54,selective,2,2,0,0.0,False
+cross,55,selective,2,2,60,0.0,False
+cross,56,selective,2,2,60,0.0,False
+cross,57,selective,2,2,60,0.0,False
+cross,58,selective,2,2,60,0.0,False
+cross,59,selective,2,2,0,0.0,False
+cross,60,selective,2,2,60,0.0,False
+cross,61,selective,2,2,60,0.0,False
+cross,62,selective,2,2,60,0.0,False
+cross,63,selective,2,2,60,0.0,False
+cross,64,selective,2,2,60,0.0,False
+cross,65,selective,2,2,0,0.0,False
+cross,66,selective,2,2,60,0.0,False
+cross,67,selective,2,2,60,0.0,False
+cross,68,selective,2,2,60,21.133333333333333,True
+cross,69,selective,2,2,0,0.0,False
+cross,70,selective,2,2,0,0.0,False
+cross,71,selective,2,2,60,0.0,False
+cross,72,selective,2,2,0,0.0,False
+cross,73,selective,2,2,60,0.0,False
+cross,74,selective,2,2,0,1.65,False
+cross,75,selective,2,2,60,16.016666666666666,True
+cross,76,selective,2,2,60,0.0,False
+cross,77,selective,2,2,60,0.0,False
+cross,78,selective,2,2,60,0.0,False
+cross,79,selective,2,2,0,0.0,False
+cross,80,selective,2,2,60,0.0,False
+cross,81,selective,2,2,60,0.0,False
+cross,82,selective,2,2,0,0.0,False
+cross,83,selective,2,2,60,0.0,False
+cross,84,selective,2,2,60,0.0,False
+cross,85,selective,2,2,60,0.0,False
+cross,86,selective,2,2,60,0.0,False
+cross,87,selective,2,2,0,0.0,False
+cross,88,selective,2,2,60,0.0,False
+cross,89,selective,2,2,0,0.0,False
+cross,90,selective,2,2,60,21.2,True
+cross,91,selective,2,2,0,0.0,False
+cross,92,selective,2,2,60,0.0,False
+cross,93,selective,2,2,0,0.0,False
+cross,94,selective,2,2,60,0.0,False
+cross,95,selective,2,2,60,0.0,False
+cross,96,selective,2,2,60,0.0,False
+cross,97,selective,2,2,60,0.0,False
+cross,98,selective,2,2,60,0.0,False
+cross,99,selective,2,2,60,0.0,False
+cross,0,zone trusted,2,2,60,0.0,False
+cross,1,zone trusted,2,2,0,0.0,False
+cross,2,zone trusted,2,2,60,0.0,False
+cross,3,zone trusted,2,2,0,0.0,False
+cross,4,zone trusted,2,2,60,0.0,False
+cross,5,zone trusted,2,2,0,0.0,False
+cross,6,zone trusted,2,2,0,0.0,False
+cross,7,zone trusted,2,2,60,0.0,False
+cross,8,zone trusted,2,2,60,0.0,False
+cross,9,zone trusted,2,2,60,14.733333333333333,True
+cross,10,zone trusted,2,2,0,1.5666666666666667,False
+cross,11,zone trusted,2,2,0,0.0,False
+cross,12,zone trusted,2,2,0,0.0,False
+cross,13,zone trusted,2,2,60,15.366666666666667,True
+cross,14,zone trusted,2,2,60,22.65,True
+cross,15,zone trusted,2,2,60,0.0,False
+cross,16,zone trusted,2,2,60,7.983333333333333,True
+cross,17,zone trusted,2,2,60,0.0,False
+cross,18,zone trusted,2,2,60,0.0,False
+cross,19,zone trusted,2,2,60,15.75,True
+cross,20,zone trusted,2,2,60,0.0,False
+cross,21,zone trusted,2,2,60,7.283333333333333,False
+cross,22,zone trusted,2,2,60,0.0,False
+cross,23,zone trusted,2,2,60,0.0,False
+cross,24,zone trusted,2,2,0,11.433333333333334,True
+cross,25,zone trusted,2,2,60,0.0,False
+cross,26,zone trusted,2,2,60,0.0,False
+cross,27,zone trusted,2,2,60,16.966666666666665,True
+cross,28,zone trusted,2,2,60,6.1,True
+cross,29,zone trusted,2,2,60,0.0,False
+cross,30,zone trusted,2,2,0,16.116666666666667,True
+cross,31,zone trusted,2,2,0,0.0,False
+cross,32,zone trusted,2,2,0,0.0,False
+cross,33,zone trusted,2,2,60,0.0,False
+cross,34,zone trusted,2,2,0,0.0,False
+cross,35,zone trusted,2,2,0,0.0,False
+cross,36,zone trusted,2,2,60,0.0,False
+cross,37,zone trusted,2,2,0,0.0,False
+cross,38,zone trusted,2,2,60,0.0,False
+cross,39,zone trusted,2,2,60,0.0,False
+cross,40,zone trusted,2,2,0,17.366666666666667,True
+cross,41,zone trusted,2,2,60,0.0,False
+cross,42,zone trusted,2,2,0,0.0,False
+cross,43,zone trusted,2,2,0,0.0,False
+cross,44,zone trusted,2,2,60,0.0,False
+cross,45,zone trusted,2,2,60,0.0,False
+cross,46,zone trusted,2,2,60,2.55,False
+cross,47,zone trusted,2,2,60,0.0,False
+cross,48,zone trusted,2,2,60,0.0,False
+cross,49,zone trusted,2,2,60,0.0,False
+cross,50,zone trusted,2,2,60,0.0,False
+cross,51,zone trusted,2,2,60,0.0,False
+cross,52,zone trusted,2,2,0,0.0,False
+cross,53,zone trusted,2,2,0,0.0,False
+cross,54,zone trusted,2,2,0,0.0,False
+cross,55,zone trusted,2,2,60,9.583333333333334,True
+cross,56,zone trusted,2,2,60,0.0,False
+cross,57,zone trusted,2,2,60,0.0,False
+cross,58,zone trusted,2,2,60,0.0,False
+cross,59,zone trusted,2,2,0,5.1,False
+cross,60,zone trusted,2,2,60,0.0,False
+cross,61,zone trusted,2,2,60,5.616666666666666,False
+cross,62,zone trusted,2,2,60,0.0,False
+cross,63,zone trusted,2,2,60,0.0,False
+cross,64,zone trusted,2,2,60,0.0,False
+cross,65,zone trusted,2,2,0,0.0,False
+cross,66,zone trusted,2,2,60,0.0,False
+cross,67,zone trusted,2,2,60,0.0,False
+cross,68,zone trusted,2,2,60,21.566666666666666,True
+cross,69,zone trusted,2,2,0,0.0,False
+cross,70,zone trusted,2,2,0,0.0,False
+cross,71,zone trusted,2,2,60,0.0,False
+cross,72,zone trusted,2,2,0,7.05,False
+cross,73,zone trusted,2,2,60,0.0,False
+cross,74,zone trusted,2,2,0,0.0,False
+cross,75,zone trusted,2,2,60,19.083333333333332,True
+cross,76,zone trusted,2,2,60,0.0,False
+cross,77,zone trusted,2,2,60,18.583333333333332,True
+cross,78,zone trusted,2,2,60,0.0,False
+cross,79,zone trusted,2,2,0,2.0833333333333335,False
+cross,80,zone trusted,2,2,60,0.0,False
+cross,81,zone trusted,2,2,60,0.0,False
+cross,82,zone trusted,2,2,0,0.0,False
+cross,83,zone trusted,2,2,60,17.916666666666668,True
+cross,84,zone trusted,2,2,60,0.0,False
+cross,85,zone trusted,2,2,60,0.0,False
+cross,86,zone trusted,2,2,60,0.0,False
+cross,87,zone trusted,2,2,0,0.0,False
+cross,88,zone trusted,2,2,60,0.0,False
+cross,89,zone trusted,2,2,0,0.0,False
+cross,90,zone trusted,2,2,60,21.333333333333332,True
+cross,91,zone trusted,2,2,0,0.0,False
+cross,92,zone trusted,2,2,60,0.0,False
+cross,93,zone trusted,2,2,0,0.0,False
+cross,94,zone trusted,2,2,60,0.0,False
+cross,95,zone trusted,2,2,60,0.0,False
+cross,96,zone trusted,2,2,60,0.0,False
+cross,97,zone trusted,2,2,60,0.0,False
+cross,98,zone trusted,2,2,60,0.0,False
+cross,99,zone trusted,2,2,60,0.0,False
+cross,100,no action,2,2,0,26.116666666666667,True
+cross,101,no action,2,2,60,22.933333333333334,True
+cross,102,no action,2,2,0,1.5666666666666667,False
+cross,103,no action,2,2,60,0.0,False
+cross,104,no action,2,2,0,0.0,False
+cross,105,no action,2,2,60,1.6333333333333333,False
+cross,106,no action,2,2,60,25.383333333333333,True
+cross,107,no action,2,2,60,21.966666666666665,True
+cross,108,no action,2,2,60,21.716666666666665,True
+cross,109,no action,2,2,60,22.316666666666666,True
+cross,110,no action,2,2,60,19.416666666666668,True
+cross,111,no action,2,2,60,23.733333333333334,True
+cross,112,no action,2,2,60,23.65,True
+cross,113,no action,2,2,60,18.55,True
+cross,114,no action,2,2,60,24.166666666666668,True
+cross,115,no action,2,2,60,20.416666666666668,True
+cross,116,no action,2,2,60,23.116666666666667,True
+cross,117,no action,2,2,60,27.033333333333335,True
+cross,118,no action,2,2,60,21.783333333333335,True
+cross,119,no action,2,2,60,21.083333333333332,True
+cross,120,no action,2,2,60,0.7333333333333333,False
+cross,121,no action,2,2,0,22.6,True
+cross,122,no action,2,2,60,14.85,True
+cross,123,no action,2,2,60,23.983333333333334,True
+cross,124,no action,2,2,60,0.0,False
+cross,125,no action,2,2,60,25.85,True
+cross,126,no action,2,2,60,0.0,False
+cross,127,no action,2,2,60,20.483333333333334,True
+cross,128,no action,2,2,60,18.133333333333333,True
+cross,129,no action,2,2,0,0.0,False
+cross,130,no action,2,2,60,17.066666666666666,True
+cross,131,no action,2,2,60,0.0,False
+cross,132,no action,2,2,0,17.316666666666666,True
+cross,133,no action,2,2,60,14.633333333333333,True
+cross,134,no action,2,2,60,15.833333333333334,True
+cross,135,no action,2,2,60,12.7,True
+cross,136,no action,2,2,60,0.0,False
+cross,137,no action,2,2,60,24.466666666666665,True
+cross,138,no action,2,2,60,23.05,True
+cross,139,no action,2,2,60,19.933333333333334,True
+cross,140,no action,2,2,60,25.483333333333334,True
+cross,141,no action,2,2,60,0.0,False
+cross,142,no action,2,2,60,26.616666666666667,True
+cross,143,no action,2,2,60,19.933333333333334,True
+cross,144,no action,2,2,60,0.0,False
+cross,145,no action,2,2,60,0.0,False
+cross,146,no action,2,2,60,20.466666666666665,True
+cross,147,no action,2,2,60,0.7166666666666667,False
+cross,148,no action,2,2,60,23.233333333333334,True
+cross,149,no action,2,2,0,0.0,False
+cross,150,no action,2,2,60,21.95,True
+cross,151,no action,2,2,60,0.9333333333333333,False
+cross,152,no action,2,2,60,12.45,True
+cross,153,no action,2,2,0,18.683333333333334,True
+cross,154,no action,2,2,60,20.166666666666668,True
+cross,155,no action,2,2,0,26.683333333333334,True
+cross,156,no action,2,2,60,3.1666666666666665,False
+cross,157,no action,2,2,60,25.666666666666668,True
+cross,158,no action,2,2,60,0.0,False
+cross,159,no action,2,2,60,19.116666666666667,True
+cross,160,no action,2,2,60,22.516666666666666,True
+cross,161,no action,2,2,60,21.966666666666665,True
+cross,162,no action,2,2,60,23.1,True
+cross,163,no action,2,2,0,24.433333333333334,True
+cross,164,no action,2,2,60,20.216666666666665,True
+cross,165,no action,2,2,60,22.1,True
+cross,166,no action,2,2,60,19.2,True
+cross,167,no action,2,2,0,21.883333333333333,True
+cross,168,no action,2,2,60,1.0333333333333334,False
+cross,169,no action,2,2,0,21.466666666666665,True
+cross,170,no action,2,2,0,25.983333333333334,True
+cross,171,no action,2,2,60,22.183333333333334,True
+cross,172,no action,2,2,60,0.0,False
+cross,173,no action,2,2,0,22.116666666666667,True
+cross,174,no action,2,2,60,22.716666666666665,True
+cross,175,no action,2,2,60,18.05,True
+cross,176,no action,2,2,60,22.333333333333332,True
+cross,177,no action,2,2,60,24.916666666666668,True
+cross,178,no action,2,2,60,21.8,True
+cross,179,no action,2,2,60,24.183333333333334,True
+cross,180,no action,2,2,60,0.0,False
+cross,181,no action,2,2,60,1.2666666666666666,False
+cross,182,no action,2,2,60,0.0,False
+cross,183,no action,2,2,60,20.05,True
+cross,184,no action,2,2,60,19.783333333333335,True
+cross,185,no action,2,2,0,25.833333333333332,True
+cross,186,no action,2,2,0,0.0,False
+cross,187,no action,2,2,60,0.0,False
+cross,188,no action,2,2,60,22.516666666666666,True
+cross,189,no action,2,2,60,22.033333333333335,True
+cross,190,no action,2,2,60,3.3,False
+cross,191,no action,2,2,0,18.0,True
+cross,192,no action,2,2,0,0.0,False
+cross,193,no action,2,2,60,18.35,True
+cross,194,no action,2,2,60,20.516666666666666,True
+cross,195,no action,2,2,60,18.483333333333334,True
+cross,196,no action,2,2,60,0.0,False
+cross,197,no action,2,2,60,0.0,False
+cross,198,no action,2,2,0,18.1,True
+cross,199,no action,2,2,60,21.816666666666666,True
+cross,100,limit,2,2,0,21.783333333333335,True
+cross,101,limit,2,2,60,0.85,False
+cross,102,limit,2,2,0,0.0,False
+cross,103,limit,2,2,60,0.0,False
+cross,104,limit,2,2,0,0.0,False
+cross,105,limit,2,2,60,0.0,False
+cross,106,limit,2,2,60,0.0,False
+cross,107,limit,2,2,60,0.0,False
+cross,108,limit,2,2,60,14.866666666666667,True
+cross,109,limit,2,2,60,17.4,True
+cross,110,limit,2,2,60,0.8833333333333333,False
+cross,111,limit,2,2,60,0.0,False
+cross,112,limit,2,2,60,0.0,False
+cross,113,limit,2,2,60,0.0,False
+cross,114,limit,2,2,60,0.0,False
+cross,115,limit,2,2,60,0.38333333333333336,False
+cross,116,limit,2,2,60,17.083333333333332,True
+cross,117,limit,2,2,60,2.5,False
+cross,118,limit,2,2,60,0.0,False
+cross,119,limit,2,2,60,15.8,True
+cross,120,limit,2,2,60,0.7333333333333333,False
+cross,121,limit,2,2,0,0.0,False
+cross,122,limit,2,2,60,11.9,True
+cross,123,limit,2,2,60,0.0,False
+cross,124,limit,2,2,60,0.0,False
+cross,125,limit,2,2,60,19.25,True
+cross,126,limit,2,2,60,0.0,False
+cross,127,limit,2,2,60,13.7,True
+cross,128,limit,2,2,60,0.0,False
+cross,129,limit,2,2,0,0.0,False
+cross,130,limit,2,2,60,0.0,False
+cross,131,limit,2,2,60,0.0,False
+cross,132,limit,2,2,0,0.0,False
+cross,133,limit,2,2,60,0.0,False
+cross,134,limit,2,2,60,15.383333333333333,True
+cross,135,limit,2,2,60,0.5,False
+cross,136,limit,2,2,60,0.0,False
+cross,137,limit,2,2,60,2.9166666666666665,False
+cross,138,limit,2,2,60,7.766666666666667,True
+cross,139,limit,2,2,60,12.0,True
+cross,140,limit,2,2,60,17.933333333333334,True
+cross,141,limit,2,2,60,0.0,False
+cross,142,limit,2,2,60,1.5333333333333334,False
+cross,143,limit,2,2,60,0.5833333333333334,False
+cross,144,limit,2,2,60,0.0,False
+cross,145,limit,2,2,60,0.0,False
+cross,146,limit,2,2,60,0.6166666666666667,False
+cross,147,limit,2,2,60,0.0,False
+cross,148,limit,2,2,60,0.0,False
+cross,149,limit,2,2,0,0.0,False
+cross,150,limit,2,2,60,0.0,False
+cross,151,limit,2,2,60,0.5333333333333333,False
+cross,152,limit,2,2,60,0.0,False
+cross,153,limit,2,2,0,14.066666666666666,True
+cross,154,limit,2,2,60,0.0,False
+cross,155,limit,2,2,0,22.05,True
+cross,156,limit,2,2,60,0.0,False
+cross,157,limit,2,2,60,3.3833333333333333,False
+cross,158,limit,2,2,60,0.0,False
+cross,159,limit,2,2,60,0.7833333333333333,False
+cross,160,limit,2,2,60,12.916666666666666,True
+cross,161,limit,2,2,60,21.8,True
+cross,162,limit,2,2,60,0.0,False
+cross,163,limit,2,2,0,17.9,True
+cross,164,limit,2,2,60,14.866666666666667,True
+cross,165,limit,2,2,60,3.033333333333333,False
+cross,166,limit,2,2,60,0.26666666666666666,False
+cross,167,limit,2,2,0,0.0,False
+cross,168,limit,2,2,60,0.0,False
+cross,169,limit,2,2,0,0.0,False
+cross,170,limit,2,2,0,18.916666666666668,True
+cross,171,limit,2,2,60,20.416666666666668,True
+cross,172,limit,2,2,60,0.0,False
+cross,173,limit,2,2,0,17.133333333333333,True
+cross,174,limit,2,2,60,0.0,False
+cross,175,limit,2,2,60,15.316666666666666,True
+cross,176,limit,2,2,60,14.65,True
+cross,177,limit,2,2,60,0.3333333333333333,False
+cross,178,limit,2,2,60,0.0,False
+cross,179,limit,2,2,60,1.0666666666666667,False
+cross,180,limit,2,2,60,0.0,False
+cross,181,limit,2,2,60,0.0,False
+cross,182,limit,2,2,60,0.0,False
+cross,183,limit,2,2,60,20.016666666666666,True
+cross,184,limit,2,2,60,18.216666666666665,True
+cross,185,limit,2,2,0,0.0,False
+cross,186,limit,2,2,0,0.0,False
+cross,187,limit,2,2,60,0.0,False
+cross,188,limit,2,2,60,18.816666666666666,True
+cross,189,limit,2,2,60,12.45,True
+cross,190,limit,2,2,60,1.3,False
+cross,191,limit,2,2,0,0.0,False
+cross,192,limit,2,2,0,0.0,False
+cross,193,limit,2,2,60,0.0,False
+cross,194,limit,2,2,60,0.0,False
+cross,195,limit,2,2,60,0.0,False
+cross,196,limit,2,2,60,0.0,False
+cross,197,limit,2,2,60,0.0,False
+cross,198,limit,2,2,0,0.0,False
+cross,199,limit,2,2,60,0.0,False
+cross,100,selective,2,2,0,21.183333333333334,True
+cross,101,selective,2,2,60,8.766666666666667,True
+cross,102,selective,2,2,0,0.0,False
+cross,103,selective,2,2,60,0.0,False
+cross,104,selective,2,2,0,0.0,False
+cross,105,selective,2,2,60,0.0,False
+cross,106,selective,2,2,60,0.0,False
+cross,107,selective,2,2,60,0.0,False
+cross,108,selective,2,2,60,0.0,False
+cross,109,selective,2,2,60,0.0,False
+cross,110,selective,2,2,60,0.0,False
+cross,111,selective,2,2,60,0.0,False
+cross,112,selective,2,2,60,0.0,False
+cross,113,selective,2,2,60,0.0,False
+cross,114,selective,2,2,60,0.0,False
+cross,115,selective,2,2,60,0.0,False
+cross,116,selective,2,2,60,0.0,False
+cross,117,selective,2,2,60,0.0,False
+cross,118,selective,2,2,60,0.0,False
+cross,119,selective,2,2,60,0.0,False
+cross,120,selective,2,2,60,15.4,True
+cross,121,selective,2,2,0,1.3166666666666667,False
+cross,122,selective,2,2,60,0.0,False
+cross,123,selective,2,2,60,0.0,False
+cross,124,selective,2,2,60,0.0,False
+cross,125,selective,2,2,60,0.0,False
+cross,126,selective,2,2,60,0.0,False
+cross,127,selective,2,2,60,14.083333333333334,True
+cross,128,selective,2,2,60,0.0,False
+cross,129,selective,2,2,0,0.0,False
+cross,130,selective,2,2,60,0.0,False
+cross,131,selective,2,2,60,0.0,False
+cross,132,selective,2,2,0,0.0,False
+cross,133,selective,2,2,60,0.0,False
+cross,134,selective,2,2,60,0.0,False
+cross,135,selective,2,2,60,0.0,False
+cross,136,selective,2,2,60,10.45,True
+cross,137,selective,2,2,60,0.0,False
+cross,138,selective,2,2,60,0.0,False
+cross,139,selective,2,2,60,0.0,False
+cross,140,selective,2,2,60,0.0,False
+cross,141,selective,2,2,60,0.0,False
+cross,142,selective,2,2,60,0.0,False
+cross,143,selective,2,2,60,0.0,False
+cross,144,selective,2,2,60,19.566666666666666,True
+cross,145,selective,2,2,60,0.0,False
+cross,146,selective,2,2,60,0.0,False
+cross,147,selective,2,2,60,0.0,False
+cross,148,selective,2,2,60,0.0,False
+cross,149,selective,2,2,0,0.0,False
+cross,150,selective,2,2,60,0.0,False
+cross,151,selective,2,2,60,0.0,False
+cross,152,selective,2,2,60,0.0,False
+cross,153,selective,2,2,0,0.0,False
+cross,154,selective,2,2,60,0.0,False
+cross,155,selective,2,2,0,0.0,False
+cross,156,selective,2,2,60,0.0,False
+cross,157,selective,2,2,60,0.0,False
+cross,158,selective,2,2,60,0.0,False
+cross,159,selective,2,2,60,0.0,False
+cross,160,selective,2,2,60,0.0,False
+cross,161,selective,2,2,60,16.716666666666665,True
+cross,162,selective,2,2,60,0.0,False
+cross,163,selective,2,2,0,17.75,True
+cross,164,selective,2,2,60,0.0,False
+cross,165,selective,2,2,60,0.0,False
+cross,166,selective,2,2,60,0.0,False
+cross,167,selective,2,2,0,0.0,False
+cross,168,selective,2,2,60,0.0,False
+cross,169,selective,2,2,0,19.416666666666668,True
+cross,170,selective,2,2,0,0.0,False
+cross,171,selective,2,2,60,22.0,True
+cross,172,selective,2,2,60,0.0,False
+cross,173,selective,2,2,0,17.616666666666667,True
+cross,174,selective,2,2,60,0.0,False
+cross,175,selective,2,2,60,0.0,False
+cross,176,selective,2,2,60,0.0,False
+cross,177,selective,2,2,60,0.0,False
+cross,178,selective,2,2,60,0.0,False
+cross,179,selective,2,2,60,0.0,False
+cross,180,selective,2,2,60,0.0,False
+cross,181,selective,2,2,60,0.0,False
+cross,182,selective,2,2,60,0.0,False
+cross,183,selective,2,2,60,18.283333333333335,True
+cross,184,selective,2,2,60,0.0,False
+cross,185,selective,2,2,0,0.0,False
+cross,186,selective,2,2,0,0.0,False
+cross,187,selective,2,2,60,0.0,False
+cross,188,selective,2,2,60,0.0,False
+cross,189,selective,2,2,60,0.0,False
+cross,190,selective,2,2,60,0.0,False
+cross,191,selective,2,2,0,0.0,False
+cross,192,selective,2,2,0,0.0,False
+cross,193,selective,2,2,60,0.0,False
+cross,194,selective,2,2,60,0.0,False
+cross,195,selective,2,2,60,0.0,False
+cross,196,selective,2,2,60,0.0,False
+cross,197,selective,2,2,60,0.0,False
+cross,198,selective,2,2,0,0.0,False
+cross,199,selective,2,2,60,0.0,False
+cross,100,zone trusted,2,2,0,9.616666666666667,False
+cross,101,zone trusted,2,2,60,8.516666666666667,True
+cross,102,zone trusted,2,2,0,0.0,False
+cross,103,zone trusted,2,2,60,0.0,False
+cross,104,zone trusted,2,2,0,0.0,False
+cross,105,zone trusted,2,2,60,0.05,False
+cross,106,zone trusted,2,2,60,0.0,False
+cross,107,zone trusted,2,2,60,0.0,False
+cross,108,zone trusted,2,2,60,0.0,False
+cross,109,zone trusted,2,2,60,12.683333333333334,True
+cross,110,zone trusted,2,2,60,0.0,False
+cross,111,zone trusted,2,2,60,0.0,False
+cross,112,zone trusted,2,2,60,0.0,False
+cross,113,zone trusted,2,2,60,0.0,False
+cross,114,zone trusted,2,2,60,0.0,False
+cross,115,zone trusted,2,2,60,0.0,False
+cross,116,zone trusted,2,2,60,0.0,False
+cross,117,zone trusted,2,2,60,0.0,False
+cross,118,zone trusted,2,2,60,0.0,False
+cross,119,zone trusted,2,2,60,0.0,False
+cross,120,zone trusted,2,2,60,6.283333333333333,True
+cross,121,zone trusted,2,2,0,0.0,False
+cross,122,zone trusted,2,2,60,0.0,False
+cross,123,zone trusted,2,2,60,0.0,False
+cross,124,zone trusted,2,2,60,7.416666666666667,True
+cross,125,zone trusted,2,2,60,9.85,True
+cross,126,zone trusted,2,2,60,0.0,False
+cross,127,zone trusted,2,2,60,2.3666666666666667,False
+cross,128,zone trusted,2,2,60,0.0,False
+cross,129,zone trusted,2,2,0,0.0,False
+cross,130,zone trusted,2,2,60,0.0,False
+cross,131,zone trusted,2,2,60,4.533333333333333,False
+cross,132,zone trusted,2,2,0,14.55,True
+cross,133,zone trusted,2,2,60,0.0,False
+cross,134,zone trusted,2,2,60,0.0,False
+cross,135,zone trusted,2,2,60,0.0,False
+cross,136,zone trusted,2,2,60,21.533333333333335,True
+cross,137,zone trusted,2,2,60,0.0,False
+cross,138,zone trusted,2,2,60,0.0,False
+cross,139,zone trusted,2,2,60,17.316666666666666,True
+cross,140,zone trusted,2,2,60,0.0,False
+cross,141,zone trusted,2,2,60,0.0,False
+cross,142,zone trusted,2,2,60,0.0,False
+cross,143,zone trusted,2,2,60,9.05,True
+cross,144,zone trusted,2,2,60,0.0,False
+cross,145,zone trusted,2,2,60,0.0,False
+cross,146,zone trusted,2,2,60,9.683333333333334,True
+cross,147,zone trusted,2,2,60,20.65,True
+cross,148,zone trusted,2,2,60,4.6,False
+cross,149,zone trusted,2,2,0,0.0,False
+cross,150,zone trusted,2,2,60,0.0,False
+cross,151,zone trusted,2,2,60,12.683333333333334,True
+cross,152,zone trusted,2,2,60,0.0,False
+cross,153,zone trusted,2,2,0,0.0,False
+cross,154,zone trusted,2,2,60,0.0,False
+cross,155,zone trusted,2,2,0,0.0,False
+cross,156,zone trusted,2,2,60,0.0,False
+cross,157,zone trusted,2,2,60,0.0,False
+cross,158,zone trusted,2,2,60,0.0,False
+cross,159,zone trusted,2,2,60,0.0,False
+cross,160,zone trusted,2,2,60,0.0,False
+cross,161,zone trusted,2,2,60,14.45,True
+cross,162,zone trusted,2,2,60,8.15,True
+cross,163,zone trusted,2,2,0,13.833333333333334,True
+cross,164,zone trusted,2,2,60,0.0,False
+cross,165,zone trusted,2,2,60,0.0,False
+cross,166,zone trusted,2,2,60,9.7,True
+cross,167,zone trusted,2,2,0,0.0,False
+cross,168,zone trusted,2,2,60,0.0,False
+cross,169,zone trusted,2,2,0,8.183333333333334,False
+cross,170,zone trusted,2,2,0,0.0,False
+cross,171,zone trusted,2,2,60,14.05,True
+cross,172,zone trusted,2,2,60,0.0,False
+cross,173,zone trusted,2,2,0,0.0,False
+cross,174,zone trusted,2,2,60,0.0,False
+cross,175,zone trusted,2,2,60,0.0,False
+cross,176,zone trusted,2,2,60,0.0,False
+cross,177,zone trusted,2,2,60,0.0,False
+cross,178,zone trusted,2,2,60,18.583333333333332,False
+cross,179,zone trusted,2,2,60,0.0,False
+cross,180,zone trusted,2,2,60,0.0,False
+cross,181,zone trusted,2,2,60,0.0,False
+cross,182,zone trusted,2,2,60,0.0,False
+cross,183,zone trusted,2,2,60,0.0,False
+cross,184,zone trusted,2,2,60,0.0,False
+cross,185,zone trusted,2,2,0,0.0,False
+cross,186,zone trusted,2,2,0,0.0,False
+cross,187,zone trusted,2,2,60,0.0,False
+cross,188,zone trusted,2,2,60,0.0,False
+cross,189,zone trusted,2,2,60,18.766666666666666,True
+cross,190,zone trusted,2,2,60,0.0,False
+cross,191,zone trusted,2,2,0,3.533333333333333,True
+cross,192,zone trusted,2,2,0,0.0,False
+cross,193,zone trusted,2,2,60,0.0,False
+cross,194,zone trusted,2,2,60,0.0,False
+cross,195,zone trusted,2,2,60,5.533333333333333,False
+cross,196,zone trusted,2,2,60,0.0,False
+cross,197,zone trusted,2,2,60,3.5833333333333335,False
+cross,198,zone trusted,2,2,0,12.1,True
+cross,199,zone trusted,2,2,60,0.0,False

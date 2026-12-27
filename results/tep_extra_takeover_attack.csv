@@ -1,0 +1,801 @@
+condition,run,policy,shutdown,unsafe_h
+takeover_attack,0,no action,False,4.166666666666667
+takeover_attack,1,no action,True,19.75
+takeover_attack,2,no action,False,0.95
+takeover_attack,3,no action,True,20.066666666666666
+takeover_attack,4,no action,True,27.216666666666665
+takeover_attack,5,no action,True,21.366666666666667
+takeover_attack,6,no action,False,0.0
+takeover_attack,7,no action,False,0.0
+takeover_attack,8,no action,False,0.0
+takeover_attack,9,no action,False,0.0
+takeover_attack,10,no action,False,0.0
+takeover_attack,11,no action,False,0.0
+takeover_attack,12,no action,False,0.0
+takeover_attack,13,no action,False,0.5
+takeover_attack,14,no action,False,0.0
+takeover_attack,15,no action,True,26.566666666666666
+takeover_attack,16,no action,True,18.65
+takeover_attack,17,no action,False,0.85
+takeover_attack,18,no action,True,21.116666666666667
+takeover_attack,19,no action,False,0.0
+takeover_attack,20,no action,False,0.0
+takeover_attack,21,no action,False,0.0
+takeover_attack,22,no action,True,23.433333333333334
+takeover_attack,23,no action,False,0.0
+takeover_attack,24,no action,True,20.383333333333333
+takeover_attack,25,no action,False,0.0
+takeover_attack,26,no action,False,0.0
+takeover_attack,27,no action,False,0.0
+takeover_attack,28,no action,False,0.0
+takeover_attack,29,no action,False,0.0
+takeover_attack,30,no action,True,23.916666666666668
+takeover_attack,31,no action,False,0.0
+takeover_attack,32,no action,True,13.783333333333333
+takeover_attack,33,no action,False,0.0
+takeover_attack,34,no action,False,1.1833333333333333
+takeover_attack,35,no action,False,0.8166666666666667
+takeover_attack,36,no action,False,1.4
+takeover_attack,37,no action,True,18.333333333333332
+takeover_attack,38,no action,True,20.216666666666665
+takeover_attack,39,no action,False,0.0
+takeover_attack,40,no action,False,0.9666666666666667
+takeover_attack,41,no action,False,0.0
+takeover_attack,42,no action,False,0.0
+takeover_attack,43,no action,False,0.0
+takeover_attack,44,no action,False,0.0
+takeover_attack,45,no action,True,25.75
+takeover_attack,46,no action,True,18.183333333333334
+takeover_attack,47,no action,True,12.0
+takeover_attack,48,no action,False,0.0
+takeover_attack,49,no action,False,0.0
+takeover_attack,50,no action,True,22.283333333333335
+takeover_attack,51,no action,False,0.0
+takeover_attack,52,no action,True,19.383333333333333
+takeover_attack,53,no action,True,19.65
+takeover_attack,54,no action,False,0.0
+takeover_attack,55,no action,False,0.0
+takeover_attack,56,no action,True,25.65
+takeover_attack,57,no action,False,0.0
+takeover_attack,58,no action,False,0.0
+takeover_attack,59,no action,False,0.0
+takeover_attack,60,no action,False,0.15
+takeover_attack,61,no action,False,0.0
+takeover_attack,62,no action,False,0.8
+takeover_attack,63,no action,False,0.0
+takeover_attack,64,no action,False,0.0
+takeover_attack,65,no action,False,0.0
+takeover_attack,66,no action,True,13.5
+takeover_attack,67,no action,False,0.0
+takeover_attack,68,no action,False,0.0
+takeover_attack,69,no action,False,1.5166666666666666
+takeover_attack,70,no action,False,0.0
+takeover_attack,71,no action,False,0.85
+takeover_attack,72,no action,False,0.0
+takeover_attack,73,no action,True,24.833333333333332
+takeover_attack,74,no action,True,21.466666666666665
+takeover_attack,75,no action,False,0.0
+takeover_attack,76,no action,True,20.3
+takeover_attack,77,no action,True,14.966666666666667
+takeover_attack,78,no action,True,23.666666666666668
+takeover_attack,79,no action,False,0.0
+takeover_attack,80,no action,True,21.733333333333334
+takeover_attack,81,no action,False,0.6
+takeover_attack,82,no action,False,0.0
+takeover_attack,83,no action,False,0.0
+takeover_attack,84,no action,False,0.0
+takeover_attack,85,no action,True,21.883333333333333
+takeover_attack,86,no action,True,18.816666666666666
+takeover_attack,87,no action,False,1.3166666666666667
+takeover_attack,88,no action,True,23.716666666666665
+takeover_attack,89,no action,False,0.0
+takeover_attack,90,no action,False,0.0
+takeover_attack,91,no action,False,0.8666666666666667
+takeover_attack,92,no action,False,0.0
+takeover_attack,93,no action,False,0.0
+takeover_attack,94,no action,True,16.616666666666667
+takeover_attack,95,no action,True,22.933333333333334
+takeover_attack,96,no action,True,21.433333333333334
+takeover_attack,97,no action,False,1.2833333333333334
+takeover_attack,98,no action,True,19.133333333333333
+takeover_attack,99,no action,True,19.3
+takeover_attack,0,limit,False,4.416666666666667
+takeover_attack,1,limit,False,0.0
+takeover_attack,2,limit,False,0.0
+takeover_attack,3,limit,False,0.0
+takeover_attack,4,limit,True,26.966666666666665
+takeover_attack,5,limit,False,0.0
+takeover_attack,6,limit,False,0.0
+takeover_attack,7,limit,False,0.0
+takeover_attack,8,limit,False,0.0
+takeover_attack,9,limit,False,0.0
+takeover_attack,10,limit,False,0.0
+takeover_attack,11,limit,False,0.0
+takeover_attack,12,limit,False,0.0
+takeover_attack,13,limit,False,0.0
+takeover_attack,14,limit,False,0.0
+takeover_attack,15,limit,False,0.0
+takeover_attack,16,limit,False,0.0
+takeover_attack,17,limit,False,0.0
+takeover_attack,18,limit,False,0.0
+takeover_attack,19,limit,False,0.0
+takeover_attack,20,limit,False,0.0
+takeover_attack,21,limit,False,0.0
+takeover_attack,22,limit,False,0.0
+takeover_attack,23,limit,False,0.0
+takeover_attack,24,limit,True,20.0
+takeover_attack,25,limit,False,0.0
+takeover_attack,26,limit,False,0.0
+takeover_attack,27,limit,False,0.0
+takeover_attack,28,limit,False,0.0
+takeover_attack,29,limit,False,0.0
+takeover_attack,30,limit,False,0.0
+takeover_attack,31,limit,False,0.0
+takeover_attack,32,limit,True,11.816666666666666
+takeover_attack,33,limit,False,0.0
+takeover_attack,34,limit,False,0.0
+takeover_attack,35,limit,False,0.8166666666666667
+takeover_attack,36,limit,False,0.0
+takeover_attack,37,limit,True,17.833333333333332
+takeover_attack,38,limit,True,20.216666666666665
+takeover_attack,39,limit,False,0.0
+takeover_attack,40,limit,False,0.0
+takeover_attack,41,limit,False,0.0
+takeover_attack,42,limit,False,0.0
+takeover_attack,43,limit,False,0.0
+takeover_attack,44,limit,False,0.0
+takeover_attack,45,limit,True,25.75
+takeover_attack,46,limit,False,0.0
+takeover_attack,47,limit,False,0.0
+takeover_attack,48,limit,False,0.0
+takeover_attack,49,limit,False,0.0
+takeover_attack,50,limit,True,22.216666666666665
+takeover_attack,51,limit,False,0.0
+takeover_attack,52,limit,False,0.0
+takeover_attack,53,limit,True,19.066666666666666
+takeover_attack,54,limit,False,0.0
+takeover_attack,55,limit,False,0.0
+takeover_attack,56,limit,False,0.0
+takeover_attack,57,limit,False,0.0
+takeover_attack,58,limit,False,0.0
+takeover_attack,59,limit,False,0.0
+takeover_attack,60,limit,False,0.0
+takeover_attack,61,limit,False,0.0
+takeover_attack,62,limit,False,1.25
+takeover_attack,63,limit,False,0.0
+takeover_attack,64,limit,False,0.0
+takeover_attack,65,limit,False,0.0
+takeover_attack,66,limit,True,14.333333333333334
+takeover_attack,67,limit,False,0.0
+takeover_attack,68,limit,False,0.0
+takeover_attack,69,limit,False,0.0
+takeover_attack,70,limit,False,0.0
+takeover_attack,71,limit,False,0.0
+takeover_attack,72,limit,False,0.0
+takeover_attack,73,limit,True,23.316666666666666
+takeover_attack,74,limit,False,0.0
+takeover_attack,75,limit,False,0.0
+takeover_attack,76,limit,True,18.65
+takeover_attack,77,limit,False,0.0
+takeover_attack,78,limit,True,20.433333333333334
+takeover_attack,79,limit,False,0.0
+takeover_attack,80,limit,False,0.0
+takeover_attack,81,limit,False,0.0
+takeover_attack,82,limit,False,0.0
+takeover_attack,83,limit,False,0.0
+takeover_attack,84,limit,False,0.0
+takeover_attack,85,limit,True,16.8
+takeover_attack,86,limit,False,0.0
+takeover_attack,87,limit,False,0.0
+takeover_attack,88,limit,True,23.5
+takeover_attack,89,limit,False,0.0
+takeover_attack,90,limit,False,0.0
+takeover_attack,91,limit,False,0.0
+takeover_attack,92,limit,False,0.0
+takeover_attack,93,limit,False,0.0
+takeover_attack,94,limit,True,16.55
+takeover_attack,95,limit,False,0.0
+takeover_attack,96,limit,False,0.0
+takeover_attack,97,limit,False,0.0
+takeover_attack,98,limit,False,0.0
+takeover_attack,99,limit,True,18.883333333333333
+takeover_attack,0,selective,True,9.483333333333333
+takeover_attack,1,selective,False,0.0
+takeover_attack,2,selective,False,0.0
+takeover_attack,3,selective,False,0.0
+takeover_attack,4,selective,False,7.6
+takeover_attack,5,selective,False,0.0
+takeover_attack,6,selective,False,0.0
+takeover_attack,7,selective,False,0.0
+takeover_attack,8,selective,False,0.0
+takeover_attack,9,selective,False,0.0
+takeover_attack,10,selective,False,0.0
+takeover_attack,11,selective,False,0.0
+takeover_attack,12,selective,False,0.0
+takeover_attack,13,selective,False,0.0
+takeover_attack,14,selective,False,0.0
+takeover_attack,15,selective,False,0.0
+takeover_attack,16,selective,False,0.0
+takeover_attack,17,selective,False,0.0
+takeover_attack,18,selective,False,0.0
+takeover_attack,19,selective,False,0.0
+takeover_attack,20,selective,False,0.0
+takeover_attack,21,selective,False,0.0
+takeover_attack,22,selective,False,0.0
+takeover_attack,23,selective,False,0.0
+takeover_attack,24,selective,True,20.033333333333335
+takeover_attack,25,selective,False,0.0
+takeover_attack,26,selective,False,0.0
+takeover_attack,27,selective,False,0.0
+takeover_attack,28,selective,False,0.0
+takeover_attack,29,selective,False,0.0
+takeover_attack,30,selective,False,0.0
+takeover_attack,31,selective,False,0.0
+takeover_attack,32,selective,False,0.0
+takeover_attack,33,selective,False,0.0
+takeover_attack,34,selective,False,0.0
+takeover_attack,35,selective,False,0.0
+takeover_attack,36,selective,False,0.0
+takeover_attack,37,selective,True,18.05
+takeover_attack,38,selective,True,19.283333333333335
+takeover_attack,39,selective,False,0.0
+takeover_attack,40,selective,False,0.0
+takeover_attack,41,selective,False,0.0
+takeover_attack,42,selective,False,0.0
+takeover_attack,43,selective,False,0.0
+takeover_attack,44,selective,False,0.0
+takeover_attack,45,selective,True,25.75
+takeover_attack,46,selective,False,0.0
+takeover_attack,47,selective,False,0.0
+takeover_attack,48,selective,False,0.0
+takeover_attack,49,selective,False,0.0
+takeover_attack,50,selective,True,22.266666666666666
+takeover_attack,51,selective,False,0.0
+takeover_attack,52,selective,False,0.0
+takeover_attack,53,selective,True,18.466666666666665
+takeover_attack,54,selective,False,0.0
+takeover_attack,55,selective,False,0.0
+takeover_attack,56,selective,False,0.0
+takeover_attack,57,selective,False,0.0
+takeover_attack,58,selective,False,0.0
+takeover_attack,59,selective,False,0.0
+takeover_attack,60,selective,False,0.0
+takeover_attack,61,selective,False,0.0
+takeover_attack,62,selective,False,0.0
+takeover_attack,63,selective,False,0.0
+takeover_attack,64,selective,False,0.0
+takeover_attack,65,selective,False,0.0
+takeover_attack,66,selective,True,14.316666666666666
+takeover_attack,67,selective,False,0.0
+takeover_attack,68,selective,False,0.0
+takeover_attack,69,selective,False,0.0
+takeover_attack,70,selective,False,0.0
+takeover_attack,71,selective,False,0.0
+takeover_attack,72,selective,False,0.5666666666666667
+takeover_attack,73,selective,False,0.0
+takeover_attack,74,selective,False,0.0
+takeover_attack,75,selective,False,0.0
+takeover_attack,76,selective,False,7.2
+takeover_attack,77,selective,False,0.0
+takeover_attack,78,selective,True,13.483333333333333
+takeover_attack,79,selective,False,0.0
+takeover_attack,80,selective,False,0.0
+takeover_attack,81,selective,False,0.0
+takeover_attack,82,selective,False,0.0
+takeover_attack,83,selective,False,0.0
+takeover_attack,84,selective,False,0.0
+takeover_attack,85,selective,False,0.0
+takeover_attack,86,selective,False,0.0
+takeover_attack,87,selective,False,0.0
+takeover_attack,88,selective,True,17.433333333333334
+takeover_attack,89,selective,False,0.0
+takeover_attack,90,selective,False,0.0
+takeover_attack,91,selective,False,0.0
+takeover_attack,92,selective,False,0.0
+takeover_attack,93,selective,False,0.0
+takeover_attack,94,selective,True,14.183333333333334
+takeover_attack,95,selective,False,0.0
+takeover_attack,96,selective,False,0.0
+takeover_attack,97,selective,False,0.0
+takeover_attack,98,selective,False,0.0
+takeover_attack,99,selective,True,11.866666666666667
+takeover_attack,0,takeover,False,0.0
+takeover_attack,1,takeover,False,1.2166666666666666
+takeover_attack,2,takeover,False,0.0
+takeover_attack,3,takeover,True,17.566666666666666
+takeover_attack,4,takeover,False,5.9
+takeover_attack,5,takeover,True,23.716666666666665
+takeover_attack,6,takeover,False,0.0
+takeover_attack,7,takeover,False,0.0
+takeover_attack,8,takeover,False,0.0
+takeover_attack,9,takeover,False,0.0
+takeover_attack,10,takeover,False,0.0
+takeover_attack,11,takeover,False,0.0
+takeover_attack,12,takeover,False,0.0
+takeover_attack,13,takeover,True,24.733333333333334
+takeover_attack,14,takeover,False,0.0
+takeover_attack,15,takeover,True,26.266666666666666
+takeover_attack,16,takeover,True,20.783333333333335
+takeover_attack,17,takeover,False,0.0
+takeover_attack,18,takeover,True,21.233333333333334
+takeover_attack,19,takeover,False,0.0
+takeover_attack,20,takeover,False,0.0
+takeover_attack,21,takeover,False,0.0
+takeover_attack,22,takeover,True,24.066666666666666
+takeover_attack,23,takeover,False,0.0
+takeover_attack,24,takeover,True,21.983333333333334
+takeover_attack,25,takeover,False,0.0
+takeover_attack,26,takeover,False,0.0
+takeover_attack,27,takeover,False,0.0
+takeover_attack,28,takeover,False,0.0
+takeover_attack,29,takeover,False,0.0
+takeover_attack,30,takeover,True,25.266666666666666
+takeover_attack,31,takeover,False,0.0
+takeover_attack,32,takeover,False,0.0
+takeover_attack,33,takeover,False,0.0
+takeover_attack,34,takeover,True,17.383333333333333
+takeover_attack,35,takeover,False,0.0
+takeover_attack,36,takeover,False,0.0
+takeover_attack,37,takeover,True,18.05
+takeover_attack,38,takeover,True,9.65
+takeover_attack,39,takeover,False,0.0
+takeover_attack,40,takeover,False,1.75
+takeover_attack,41,takeover,False,0.0
+takeover_attack,42,takeover,False,0.0
+takeover_attack,43,takeover,False,0.0
+takeover_attack,44,takeover,False,0.0
+takeover_attack,45,takeover,True,25.75
+takeover_attack,46,takeover,False,0.0
+takeover_attack,47,takeover,True,21.583333333333332
+takeover_attack,48,takeover,False,0.0
+takeover_attack,49,takeover,False,0.0
+takeover_attack,50,takeover,True,23.7
+takeover_attack,51,takeover,False,0.0
+takeover_attack,52,takeover,True,12.466666666666667
+takeover_attack,53,takeover,True,19.266666666666666
+takeover_attack,54,takeover,False,0.0
+takeover_attack,55,takeover,False,0.0
+takeover_attack,56,takeover,False,0.0
+takeover_attack,57,takeover,False,0.0
+takeover_attack,58,takeover,False,0.0
+takeover_attack,59,takeover,False,0.0
+takeover_attack,60,takeover,False,0.0
+takeover_attack,61,takeover,False,0.0
+takeover_attack,62,takeover,False,0.0
+takeover_attack,63,takeover,False,0.0
+takeover_attack,64,takeover,False,0.0
+takeover_attack,65,takeover,False,0.0
+takeover_attack,66,takeover,True,11.633333333333333
+takeover_attack,67,takeover,False,0.0
+takeover_attack,68,takeover,True,14.283333333333333
+takeover_attack,69,takeover,False,0.0
+takeover_attack,70,takeover,False,0.0
+takeover_attack,71,takeover,True,24.233333333333334
+takeover_attack,72,takeover,False,0.4166666666666667
+takeover_attack,73,takeover,False,0.0
+takeover_attack,74,takeover,True,13.516666666666667
+takeover_attack,75,takeover,False,0.0
+takeover_attack,76,takeover,False,0.0
+takeover_attack,77,takeover,False,0.0
+takeover_attack,78,takeover,True,13.483333333333333
+takeover_attack,79,takeover,False,0.0
+takeover_attack,80,takeover,True,21.683333333333334
+takeover_attack,81,takeover,True,18.416666666666668
+takeover_attack,82,takeover,False,0.0
+takeover_attack,83,takeover,False,0.0
+takeover_attack,84,takeover,False,0.0
+takeover_attack,85,takeover,False,0.0
+takeover_attack,86,takeover,True,21.6
+takeover_attack,87,takeover,False,0.0
+takeover_attack,88,takeover,True,22.283333333333335
+takeover_attack,89,takeover,False,0.0
+takeover_attack,90,takeover,False,0.0
+takeover_attack,91,takeover,False,0.0
+takeover_attack,92,takeover,False,0.0
+takeover_attack,93,takeover,False,0.0
+takeover_attack,94,takeover,True,14.433333333333334
+takeover_attack,95,takeover,False,0.0
+takeover_attack,96,takeover,False,0.0
+takeover_attack,97,takeover,False,0.0
+takeover_attack,98,takeover,False,0.0
+takeover_attack,99,takeover,True,18.883333333333333
+takeover_attack,100,no action,True,23.066666666666666
+takeover_attack,101,no action,False,0.03333333333333333
+takeover_attack,102,no action,False,0.45
+takeover_attack,103,no action,False,0.0
+takeover_attack,104,no action,True,26.8
+takeover_attack,105,no action,False,0.0
+takeover_attack,106,no action,False,0.0
+takeover_attack,107,no action,True,18.35
+takeover_attack,108,no action,True,17.9
+takeover_attack,109,no action,True,20.483333333333334
+takeover_attack,110,no action,False,0.0
+takeover_attack,111,no action,True,24.416666666666668
+takeover_attack,112,no action,False,0.0
+takeover_attack,113,no action,False,0.0
+takeover_attack,114,no action,False,0.0
+takeover_attack,115,no action,False,0.0
+takeover_attack,116,no action,False,0.0
+takeover_attack,117,no action,False,0.0
+takeover_attack,118,no action,False,0.0
+takeover_attack,119,no action,True,20.716666666666665
+takeover_attack,120,no action,False,0.0
+takeover_attack,121,no action,False,0.4
+takeover_attack,122,no action,True,20.1
+takeover_attack,123,no action,True,18.083333333333332
+takeover_attack,124,no action,False,0.6
+takeover_attack,125,no action,False,0.0
+takeover_attack,126,no action,False,0.0
+takeover_attack,127,no action,False,0.0
+takeover_attack,128,no action,False,0.0
+takeover_attack,129,no action,True,24.15
+takeover_attack,130,no action,True,20.583333333333332
+takeover_attack,131,no action,False,0.0
+takeover_attack,132,no action,True,18.316666666666666
+takeover_attack,133,no action,True,25.133333333333333
+takeover_attack,134,no action,True,25.633333333333333
+takeover_attack,135,no action,False,0.0
+takeover_attack,136,no action,True,21.95
+takeover_attack,137,no action,False,0.0
+takeover_attack,138,no action,True,22.483333333333334
+takeover_attack,139,no action,True,24.416666666666668
+takeover_attack,140,no action,True,19.233333333333334
+takeover_attack,141,no action,True,20.066666666666666
+takeover_attack,142,no action,False,0.0
+takeover_attack,143,no action,True,26.15
+takeover_attack,144,no action,True,23.633333333333333
+takeover_attack,145,no action,False,0.0
+takeover_attack,146,no action,True,17.7
+takeover_attack,147,no action,False,0.2833333333333333
+takeover_attack,148,no action,False,1.3333333333333333
+takeover_attack,149,no action,False,1.0666666666666667
+takeover_attack,150,no action,True,19.9
+takeover_attack,151,no action,False,0.0
+takeover_attack,152,no action,True,22.583333333333332
+takeover_attack,153,no action,False,0.0
+takeover_attack,154,no action,True,23.8
+takeover_attack,155,no action,True,19.8
+takeover_attack,156,no action,False,0.0
+takeover_attack,157,no action,False,0.0
+takeover_attack,158,no action,False,0.0
+takeover_attack,159,no action,True,23.666666666666668
+takeover_attack,160,no action,True,22.766666666666666
+takeover_attack,161,no action,True,18.55
+takeover_attack,162,no action,False,0.0
+takeover_attack,163,no action,False,0.0
+takeover_attack,164,no action,True,21.5
+takeover_attack,165,no action,False,0.0
+takeover_attack,166,no action,True,20.1
+takeover_attack,167,no action,False,0.0
+takeover_attack,168,no action,True,16.45
+takeover_attack,169,no action,False,0.75
+takeover_attack,170,no action,False,2.3
+takeover_attack,171,no action,False,2.5166666666666666
+takeover_attack,172,no action,False,0.65
+takeover_attack,173,no action,False,0.0
+takeover_attack,174,no action,True,20.9
+takeover_attack,175,no action,False,0.0
+takeover_attack,176,no action,True,23.1
+takeover_attack,177,no action,True,24.183333333333334
+takeover_attack,178,no action,True,21.1
+takeover_attack,179,no action,False,0.0
+takeover_attack,180,no action,False,0.0
+takeover_attack,181,no action,False,0.0
+takeover_attack,182,no action,True,25.633333333333333
+takeover_attack,183,no action,True,24.966666666666665
+takeover_attack,184,no action,True,23.083333333333332
+takeover_attack,185,no action,False,0.0
+takeover_attack,186,no action,False,0.0
+takeover_attack,187,no action,True,20.55
+takeover_attack,188,no action,False,0.0
+takeover_attack,189,no action,False,0.0
+takeover_attack,190,no action,True,25.133333333333333
+takeover_attack,191,no action,False,0.0
+takeover_attack,192,no action,True,16.8
+takeover_attack,193,no action,False,0.0
+takeover_attack,194,no action,True,20.833333333333332
+takeover_attack,195,no action,False,0.0
+takeover_attack,196,no action,True,15.833333333333334
+takeover_attack,197,no action,True,23.433333333333334
+takeover_attack,198,no action,True,15.7
+takeover_attack,199,no action,True,23.65
+takeover_attack,100,limit,True,22.85
+takeover_attack,101,limit,False,0.03333333333333333
+takeover_attack,102,limit,False,0.0
+takeover_attack,103,limit,False,0.0
+takeover_attack,104,limit,False,0.0
+takeover_attack,105,limit,False,0.0
+takeover_attack,106,limit,False,0.0
+takeover_attack,107,limit,True,17.816666666666666
+takeover_attack,108,limit,False,0.15
+takeover_attack,109,limit,False,0.0
+takeover_attack,110,limit,False,0.0
+takeover_attack,111,limit,False,0.0
+takeover_attack,112,limit,False,0.0
+takeover_attack,113,limit,False,0.0
+takeover_attack,114,limit,False,0.0
+takeover_attack,115,limit,False,0.0
+takeover_attack,116,limit,False,0.0
+takeover_attack,117,limit,False,0.0
+takeover_attack,118,limit,False,0.0
+takeover_attack,119,limit,True,20.583333333333332
+takeover_attack,120,limit,False,0.0
+takeover_attack,121,limit,False,0.5166666666666667
+takeover_attack,122,limit,True,21.416666666666668
+takeover_attack,123,limit,False,0.0
+takeover_attack,124,limit,False,0.0
+takeover_attack,125,limit,False,0.0
+takeover_attack,126,limit,False,0.0
+takeover_attack,127,limit,False,0.0
+takeover_attack,128,limit,False,0.0
+takeover_attack,129,limit,False,0.0
+takeover_attack,130,limit,True,16.2
+takeover_attack,131,limit,False,0.0
+takeover_attack,132,limit,False,0.0
+takeover_attack,133,limit,False,0.0
+takeover_attack,134,limit,False,0.0
+takeover_attack,135,limit,False,0.0
+takeover_attack,136,limit,False,0.0
+takeover_attack,137,limit,False,0.0
+takeover_attack,138,limit,False,0.0
+takeover_attack,139,limit,False,0.0
+takeover_attack,140,limit,False,0.0
+takeover_attack,141,limit,False,0.0
+takeover_attack,142,limit,False,0.0
+takeover_attack,143,limit,False,0.0
+takeover_attack,144,limit,False,0.0
+takeover_attack,145,limit,False,0.0
+takeover_attack,146,limit,False,0.0
+takeover_attack,147,limit,False,0.26666666666666666
+takeover_attack,148,limit,False,0.0
+takeover_attack,149,limit,False,0.0
+takeover_attack,150,limit,True,19.766666666666666
+takeover_attack,151,limit,False,0.0
+takeover_attack,152,limit,False,0.0
+takeover_attack,153,limit,False,0.0
+takeover_attack,154,limit,False,0.0
+takeover_attack,155,limit,False,0.0
+takeover_attack,156,limit,False,0.0
+takeover_attack,157,limit,False,0.0
+takeover_attack,158,limit,False,0.0
+takeover_attack,159,limit,True,22.633333333333333
+takeover_attack,160,limit,False,1.2
+takeover_attack,161,limit,False,0.0
+takeover_attack,162,limit,False,0.0
+takeover_attack,163,limit,False,0.0
+takeover_attack,164,limit,False,0.0
+takeover_attack,165,limit,False,0.0
+takeover_attack,166,limit,True,20.183333333333334
+takeover_attack,167,limit,False,0.0
+takeover_attack,168,limit,True,16.416666666666668
+takeover_attack,169,limit,False,1.4
+takeover_attack,170,limit,True,16.883333333333333
+takeover_attack,171,limit,False,0.0
+takeover_attack,172,limit,False,0.6166666666666667
+takeover_attack,173,limit,False,0.0
+takeover_attack,174,limit,False,0.0
+takeover_attack,175,limit,False,0.0
+takeover_attack,176,limit,True,22.683333333333334
+takeover_attack,177,limit,False,0.0
+takeover_attack,178,limit,True,20.783333333333335
+takeover_attack,179,limit,False,0.0
+takeover_attack,180,limit,False,0.0
+takeover_attack,181,limit,False,0.0
+takeover_attack,182,limit,True,25.166666666666668
+takeover_attack,183,limit,True,19.966666666666665
+takeover_attack,184,limit,True,21.233333333333334
+takeover_attack,185,limit,False,0.0
+takeover_attack,186,limit,False,0.0
+takeover_attack,187,limit,False,0.0
+takeover_attack,188,limit,False,0.0
+takeover_attack,189,limit,False,0.0
+takeover_attack,190,limit,False,0.0
+takeover_attack,191,limit,False,0.0
+takeover_attack,192,limit,True,12.883333333333333
+takeover_attack,193,limit,False,0.0
+takeover_attack,194,limit,False,0.0
+takeover_attack,195,limit,False,0.0
+takeover_attack,196,limit,False,0.8833333333333333
+takeover_attack,197,limit,False,0.0
+takeover_attack,198,limit,False,0.0
+takeover_attack,199,limit,True,23.35
+takeover_attack,100,selective,True,8.216666666666667
+takeover_attack,101,selective,False,0.03333333333333333
+takeover_attack,102,selective,False,0.0
+takeover_attack,103,selective,False,0.0
+takeover_attack,104,selective,False,0.0
+takeover_attack,105,selective,False,0.0
+takeover_attack,106,selective,False,0.0
+takeover_attack,107,selective,True,17.866666666666667
+takeover_attack,108,selective,False,0.0
+takeover_attack,109,selective,False,0.0
+takeover_attack,110,selective,False,0.0
+takeover_attack,111,selective,False,0.0
+takeover_attack,112,selective,False,0.0
+takeover_attack,113,selective,False,0.0
+takeover_attack,114,selective,False,0.0
+takeover_attack,115,selective,False,0.0
+takeover_attack,116,selective,False,0.0
+takeover_attack,117,selective,False,0.0
+takeover_attack,118,selective,True,14.883333333333333
+takeover_attack,119,selective,False,0.0
+takeover_attack,120,selective,False,0.0
+takeover_attack,121,selective,False,0.0
+takeover_attack,122,selective,False,0.0
+takeover_attack,123,selective,False,0.0
+takeover_attack,124,selective,False,0.0
+takeover_attack,125,selective,False,0.0
+takeover_attack,126,selective,False,0.0
+takeover_attack,127,selective,False,0.0
+takeover_attack,128,selective,False,0.0
+takeover_attack,129,selective,False,0.0
+takeover_attack,130,selective,False,0.0
+takeover_attack,131,selective,False,0.0
+takeover_attack,132,selective,False,0.0
+takeover_attack,133,selective,False,0.0
+takeover_attack,134,selective,False,0.0
+takeover_attack,135,selective,False,0.0
+takeover_attack,136,selective,False,0.0
+takeover_attack,137,selective,False,0.0
+takeover_attack,138,selective,False,0.0
+takeover_attack,139,selective,False,0.0
+takeover_attack,140,selective,False,0.0
+takeover_attack,141,selective,False,0.0
+takeover_attack,142,selective,False,0.0
+takeover_attack,143,selective,False,0.0
+takeover_attack,144,selective,False,0.0
+takeover_attack,145,selective,False,0.0
+takeover_attack,146,selective,False,0.0
+takeover_attack,147,selective,True,21.05
+takeover_attack,148,selective,False,0.0
+takeover_attack,149,selective,False,0.0
+takeover_attack,150,selective,False,0.0
+takeover_attack,151,selective,False,0.0
+takeover_attack,152,selective,False,0.0
+takeover_attack,153,selective,False,0.0
+takeover_attack,154,selective,False,0.0
+takeover_attack,155,selective,False,0.0
+takeover_attack,156,selective,False,0.0
+takeover_attack,157,selective,False,0.0
+takeover_attack,158,selective,False,0.0
+takeover_attack,159,selective,False,0.0
+takeover_attack,160,selective,False,0.0
+takeover_attack,161,selective,False,0.0
+takeover_attack,162,selective,False,0.0
+takeover_attack,163,selective,False,0.0
+takeover_attack,164,selective,False,0.0
+takeover_attack,165,selective,False,0.0
+takeover_attack,166,selective,True,20.216666666666665
+takeover_attack,167,selective,False,0.0
+takeover_attack,168,selective,True,15.233333333333333
+takeover_attack,169,selective,True,22.183333333333334
+takeover_attack,170,selective,False,0.0
+takeover_attack,171,selective,False,0.0
+takeover_attack,172,selective,False,0.0
+takeover_attack,173,selective,False,0.0
+takeover_attack,174,selective,False,0.0
+takeover_attack,175,selective,False,0.0
+takeover_attack,176,selective,True,22.766666666666666
+takeover_attack,177,selective,False,0.0
+takeover_attack,178,selective,False,0.0
+takeover_attack,179,selective,False,0.0
+takeover_attack,180,selective,False,0.0
+takeover_attack,181,selective,False,0.0
+takeover_attack,182,selective,True,20.716666666666665
+takeover_attack,183,selective,False,0.0
+takeover_attack,184,selective,False,0.0
+takeover_attack,185,selective,False,0.0
+takeover_attack,186,selective,False,0.0
+takeover_attack,187,selective,False,0.0
+takeover_attack,188,selective,False,0.0
+takeover_attack,189,selective,False,0.0
+takeover_attack,190,selective,False,0.0
+takeover_attack,191,selective,False,0.0
+takeover_attack,192,selective,False,0.0
+takeover_attack,193,selective,False,0.0
+takeover_attack,194,selective,False,0.0
+takeover_attack,195,selective,False,0.0
+takeover_attack,196,selective,False,0.0
+takeover_attack,197,selective,False,0.0
+takeover_attack,198,selective,False,0.0
+takeover_attack,199,selective,False,0.0
+takeover_attack,100,takeover,False,8.216666666666667
+takeover_attack,101,takeover,False,0.03333333333333333
+takeover_attack,102,takeover,False,0.0
+takeover_attack,103,takeover,False,0.0
+takeover_attack,104,takeover,True,26.1
+takeover_attack,105,takeover,False,0.0
+takeover_attack,106,takeover,False,0.0
+takeover_attack,107,takeover,True,18.066666666666666
+takeover_attack,108,takeover,False,0.0
+takeover_attack,109,takeover,False,0.0
+takeover_attack,110,takeover,False,0.0
+takeover_attack,111,takeover,True,24.85
+takeover_attack,112,takeover,False,0.0
+takeover_attack,113,takeover,False,0.0
+takeover_attack,114,takeover,False,0.0
+takeover_attack,115,takeover,False,0.0
+takeover_attack,116,takeover,False,0.0
+takeover_attack,117,takeover,False,0.0
+takeover_attack,118,takeover,False,0.0
+takeover_attack,119,takeover,False,0.0
+takeover_attack,120,takeover,False,0.0
+takeover_attack,121,takeover,True,10.383333333333333
+takeover_attack,122,takeover,False,0.0
+takeover_attack,123,takeover,True,13.333333333333334
+takeover_attack,124,takeover,False,0.0
+takeover_attack,125,takeover,False,0.0
+takeover_attack,126,takeover,False,0.0
+takeover_attack,127,takeover,False,0.0
+takeover_attack,128,takeover,False,0.0
+takeover_attack,129,takeover,False,0.0
+takeover_attack,130,takeover,True,5.533333333333333
+takeover_attack,131,takeover,False,0.0
+takeover_attack,132,takeover,True,17.216666666666665
+takeover_attack,133,takeover,True,24.85
+takeover_attack,134,takeover,True,25.616666666666667
+takeover_attack,135,takeover,False,0.0
+takeover_attack,136,takeover,False,0.0
+takeover_attack,137,takeover,False,0.0
+takeover_attack,138,takeover,True,19.966666666666665
+takeover_attack,139,takeover,True,25.533333333333335
+takeover_attack,140,takeover,False,1.85
+takeover_attack,141,takeover,True,20.066666666666666
+takeover_attack,142,takeover,False,0.0
+takeover_attack,143,takeover,True,26.15
+takeover_attack,144,takeover,False,0.0
+takeover_attack,145,takeover,False,0.0
+takeover_attack,146,takeover,False,0.0
+takeover_attack,147,takeover,True,21.5
+takeover_attack,148,takeover,False,0.0
+takeover_attack,149,takeover,True,22.65
+takeover_attack,150,takeover,False,0.0
+takeover_attack,151,takeover,True,8.666666666666666
+takeover_attack,152,takeover,True,22.583333333333332
+takeover_attack,153,takeover,False,0.0
+takeover_attack,154,takeover,True,23.683333333333334
+takeover_attack,155,takeover,False,0.0
+takeover_attack,156,takeover,False,0.0
+takeover_attack,157,takeover,False,0.0
+takeover_attack,158,takeover,False,0.0
+takeover_attack,159,takeover,False,0.0
+takeover_attack,160,takeover,True,22.65
+takeover_attack,161,takeover,True,20.766666666666666
+takeover_attack,162,takeover,False,0.0
+takeover_attack,163,takeover,False,0.0
+takeover_attack,164,takeover,False,0.0
+takeover_attack,165,takeover,False,0.0
+takeover_attack,166,takeover,True,20.2
+takeover_attack,167,takeover,False,0.0
+takeover_attack,168,takeover,True,14.65
+takeover_attack,169,takeover,True,18.833333333333332
+takeover_attack,170,takeover,False,0.0
+takeover_attack,171,takeover,False,0.0
+takeover_attack,172,takeover,False,0.0
+takeover_attack,173,takeover,False,0.0
+takeover_attack,174,takeover,False,0.0
+takeover_attack,175,takeover,False,0.0
+takeover_attack,176,takeover,True,24.9
+takeover_attack,177,takeover,False,0.0
+takeover_attack,178,takeover,False,0.0
+takeover_attack,179,takeover,False,0.0
+takeover_attack,180,takeover,False,0.0
+takeover_attack,181,takeover,False,0.0
+takeover_attack,182,takeover,True,24.1
+takeover_attack,183,takeover,False,0.0
+takeover_attack,184,takeover,False,0.0
+takeover_attack,185,takeover,False,0.0
+takeover_attack,186,takeover,False,0.0
+takeover_attack,187,takeover,True,23.533333333333335
+takeover_attack,188,takeover,False,0.0
+takeover_attack,189,takeover,False,0.0
+takeover_attack,190,takeover,False,0.0
+takeover_attack,191,takeover,True,20.733333333333334
+takeover_attack,192,takeover,False,0.0
+takeover_attack,193,takeover,False,0.0
+takeover_attack,194,takeover,True,26.25
+takeover_attack,195,takeover,False,0.0
+takeover_attack,196,takeover,False,0.0
+takeover_attack,197,takeover,True,21.166666666666668
+takeover_attack,198,takeover,False,0.0
+takeover_attack,199,takeover,False,0.0

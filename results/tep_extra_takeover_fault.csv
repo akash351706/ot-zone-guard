@@ -1,0 +1,801 @@
+condition,run,policy,shutdown,unsafe_h
+takeover_fault,0,no action,False,0.0
+takeover_fault,1,no action,False,0.0
+takeover_fault,2,no action,False,0.0
+takeover_fault,3,no action,False,0.0
+takeover_fault,4,no action,False,0.2833333333333333
+takeover_fault,5,no action,False,0.0
+takeover_fault,6,no action,False,0.0
+takeover_fault,7,no action,False,0.0
+takeover_fault,8,no action,False,0.0
+takeover_fault,9,no action,False,0.0
+takeover_fault,10,no action,False,0.0
+takeover_fault,11,no action,False,0.0
+takeover_fault,12,no action,False,0.0
+takeover_fault,13,no action,False,0.0
+takeover_fault,14,no action,False,0.0
+takeover_fault,15,no action,False,0.0
+takeover_fault,16,no action,False,0.0
+takeover_fault,17,no action,False,0.0
+takeover_fault,18,no action,False,0.0
+takeover_fault,19,no action,False,0.75
+takeover_fault,20,no action,False,0.0
+takeover_fault,21,no action,False,0.0
+takeover_fault,22,no action,False,0.0
+takeover_fault,23,no action,False,0.0
+takeover_fault,24,no action,False,0.0
+takeover_fault,25,no action,False,0.0
+takeover_fault,26,no action,False,0.0
+takeover_fault,27,no action,False,0.0
+takeover_fault,28,no action,False,0.85
+takeover_fault,29,no action,False,0.0
+takeover_fault,30,no action,False,0.0
+takeover_fault,31,no action,False,0.0
+takeover_fault,32,no action,False,0.0
+takeover_fault,33,no action,False,0.0
+takeover_fault,34,no action,False,0.0
+takeover_fault,35,no action,False,0.0
+takeover_fault,36,no action,False,0.0
+takeover_fault,37,no action,False,0.0
+takeover_fault,38,no action,False,0.0
+takeover_fault,39,no action,False,0.0
+takeover_fault,40,no action,True,19.016666666666666
+takeover_fault,41,no action,False,0.0
+takeover_fault,42,no action,False,0.0
+takeover_fault,43,no action,False,0.0
+takeover_fault,44,no action,False,0.0
+takeover_fault,45,no action,False,0.0
+takeover_fault,46,no action,False,0.0
+takeover_fault,47,no action,False,0.0
+takeover_fault,48,no action,False,0.0
+takeover_fault,49,no action,False,0.0
+takeover_fault,50,no action,False,0.0
+takeover_fault,51,no action,False,0.0
+takeover_fault,52,no action,False,0.0
+takeover_fault,53,no action,False,0.0
+takeover_fault,54,no action,False,0.0
+takeover_fault,55,no action,False,0.0
+takeover_fault,56,no action,True,10.45
+takeover_fault,57,no action,False,0.0
+takeover_fault,58,no action,False,1.6166666666666667
+takeover_fault,59,no action,False,0.0
+takeover_fault,60,no action,False,0.0
+takeover_fault,61,no action,False,0.0
+takeover_fault,62,no action,False,0.0
+takeover_fault,63,no action,False,4.783333333333333
+takeover_fault,64,no action,False,0.0
+takeover_fault,65,no action,False,0.0
+takeover_fault,66,no action,False,0.0
+takeover_fault,67,no action,False,0.0
+takeover_fault,68,no action,False,0.0
+takeover_fault,69,no action,False,0.0
+takeover_fault,70,no action,True,16.316666666666666
+takeover_fault,71,no action,False,0.0
+takeover_fault,72,no action,False,0.0
+takeover_fault,73,no action,False,0.0
+takeover_fault,74,no action,False,0.0
+takeover_fault,75,no action,False,0.0
+takeover_fault,76,no action,False,0.0
+takeover_fault,77,no action,False,0.0
+takeover_fault,78,no action,False,0.0
+takeover_fault,79,no action,False,0.0
+takeover_fault,80,no action,False,0.0
+takeover_fault,81,no action,False,0.0
+takeover_fault,82,no action,False,0.0
+takeover_fault,83,no action,False,0.0
+takeover_fault,84,no action,False,0.0
+takeover_fault,85,no action,False,0.0
+takeover_fault,86,no action,False,0.0
+takeover_fault,87,no action,False,0.0
+takeover_fault,88,no action,True,27.55
+takeover_fault,89,no action,False,0.0
+takeover_fault,90,no action,False,0.0
+takeover_fault,91,no action,False,0.0
+takeover_fault,92,no action,False,0.0
+takeover_fault,93,no action,False,0.0
+takeover_fault,94,no action,False,0.0
+takeover_fault,95,no action,False,0.0
+takeover_fault,96,no action,False,0.0
+takeover_fault,97,no action,False,0.0
+takeover_fault,98,no action,False,0.0
+takeover_fault,99,no action,False,0.0
+takeover_fault,0,limit,False,0.0
+takeover_fault,1,limit,False,0.0
+takeover_fault,2,limit,False,0.0
+takeover_fault,3,limit,False,0.0
+takeover_fault,4,limit,False,0.0
+takeover_fault,5,limit,False,0.0
+takeover_fault,6,limit,False,0.0
+takeover_fault,7,limit,False,0.0
+takeover_fault,8,limit,False,0.0
+takeover_fault,9,limit,False,0.0
+takeover_fault,10,limit,False,0.0
+takeover_fault,11,limit,False,0.0
+takeover_fault,12,limit,False,0.0
+takeover_fault,13,limit,False,0.0
+takeover_fault,14,limit,False,0.0
+takeover_fault,15,limit,False,0.0
+takeover_fault,16,limit,False,0.0
+takeover_fault,17,limit,False,0.0
+takeover_fault,18,limit,False,0.0
+takeover_fault,19,limit,True,28.933333333333334
+takeover_fault,20,limit,False,0.0
+takeover_fault,21,limit,False,0.0
+takeover_fault,22,limit,False,0.0
+takeover_fault,23,limit,False,0.0
+takeover_fault,24,limit,False,0.0
+takeover_fault,25,limit,False,0.0
+takeover_fault,26,limit,False,0.0
+takeover_fault,27,limit,False,0.0
+takeover_fault,28,limit,False,0.8666666666666667
+takeover_fault,29,limit,False,0.0
+takeover_fault,30,limit,False,0.0
+takeover_fault,31,limit,False,0.0
+takeover_fault,32,limit,False,0.0
+takeover_fault,33,limit,False,0.0
+takeover_fault,34,limit,False,0.0
+takeover_fault,35,limit,False,0.0
+takeover_fault,36,limit,False,0.0
+takeover_fault,37,limit,False,0.0
+takeover_fault,38,limit,False,0.0
+takeover_fault,39,limit,False,0.0
+takeover_fault,40,limit,True,18.983333333333334
+takeover_fault,41,limit,False,0.0
+takeover_fault,42,limit,False,0.0
+takeover_fault,43,limit,False,0.0
+takeover_fault,44,limit,False,0.0
+takeover_fault,45,limit,False,0.0
+takeover_fault,46,limit,False,0.0
+takeover_fault,47,limit,False,0.0
+takeover_fault,48,limit,False,0.0
+takeover_fault,49,limit,False,0.0
+takeover_fault,50,limit,False,0.0
+takeover_fault,51,limit,False,0.0
+takeover_fault,52,limit,False,0.0
+takeover_fault,53,limit,False,0.0
+takeover_fault,54,limit,False,0.0
+takeover_fault,55,limit,False,0.0
+takeover_fault,56,limit,True,10.2
+takeover_fault,57,limit,False,0.0
+takeover_fault,58,limit,True,5.116666666666666
+takeover_fault,59,limit,False,0.0
+takeover_fault,60,limit,False,0.0
+takeover_fault,61,limit,False,0.0
+takeover_fault,62,limit,False,0.0
+takeover_fault,63,limit,False,2.816666666666667
+takeover_fault,64,limit,False,0.0
+takeover_fault,65,limit,False,0.0
+takeover_fault,66,limit,False,0.0
+takeover_fault,67,limit,False,0.0
+takeover_fault,68,limit,False,0.0
+takeover_fault,69,limit,False,0.0
+takeover_fault,70,limit,True,15.7
+takeover_fault,71,limit,False,0.0
+takeover_fault,72,limit,False,0.0
+takeover_fault,73,limit,False,0.0
+takeover_fault,74,limit,False,0.0
+takeover_fault,75,limit,False,0.0
+takeover_fault,76,limit,False,0.0
+takeover_fault,77,limit,False,0.0
+takeover_fault,78,limit,False,0.0
+takeover_fault,79,limit,False,0.0
+takeover_fault,80,limit,False,0.0
+takeover_fault,81,limit,False,0.0
+takeover_fault,82,limit,False,0.0
+takeover_fault,83,limit,False,0.0
+takeover_fault,84,limit,False,0.0
+takeover_fault,85,limit,False,0.0
+takeover_fault,86,limit,False,0.0
+takeover_fault,87,limit,False,0.0
+takeover_fault,88,limit,False,0.0
+takeover_fault,89,limit,False,0.0
+takeover_fault,90,limit,False,0.0
+takeover_fault,91,limit,False,0.0
+takeover_fault,92,limit,False,0.0
+takeover_fault,93,limit,False,0.0
+takeover_fault,94,limit,False,0.0
+takeover_fault,95,limit,False,0.18333333333333332
+takeover_fault,96,limit,False,0.0
+takeover_fault,97,limit,False,0.0
+takeover_fault,98,limit,False,0.0
+takeover_fault,99,limit,False,0.0
+takeover_fault,0,selective,False,0.0
+takeover_fault,1,selective,True,28.7
+takeover_fault,2,selective,False,0.0
+takeover_fault,3,selective,True,24.466666666666665
+takeover_fault,4,selective,False,0.0
+takeover_fault,5,selective,False,0.0
+takeover_fault,6,selective,True,16.75
+takeover_fault,7,selective,False,0.0
+takeover_fault,8,selective,False,0.0
+takeover_fault,9,selective,True,2.5166666666666666
+takeover_fault,10,selective,False,0.0
+takeover_fault,11,selective,False,0.0
+takeover_fault,12,selective,False,0.0
+takeover_fault,13,selective,False,0.0
+takeover_fault,14,selective,False,0.0
+takeover_fault,15,selective,False,0.0
+takeover_fault,16,selective,False,0.0
+takeover_fault,17,selective,False,0.0
+takeover_fault,18,selective,True,25.516666666666666
+takeover_fault,19,selective,True,28.983333333333334
+takeover_fault,20,selective,False,0.0
+takeover_fault,21,selective,False,0.0
+takeover_fault,22,selective,False,0.0
+takeover_fault,23,selective,False,0.0
+takeover_fault,24,selective,True,24.8
+takeover_fault,25,selective,False,0.0
+takeover_fault,26,selective,False,0.0
+takeover_fault,27,selective,False,0.0
+takeover_fault,28,selective,False,0.18333333333333332
+takeover_fault,29,selective,False,0.0
+takeover_fault,30,selective,True,27.833333333333332
+takeover_fault,31,selective,False,0.0
+takeover_fault,32,selective,False,0.0
+takeover_fault,33,selective,False,0.0
+takeover_fault,34,selective,False,0.0
+takeover_fault,35,selective,False,0.0
+takeover_fault,36,selective,False,0.0
+takeover_fault,37,selective,False,0.0
+takeover_fault,38,selective,False,0.0
+takeover_fault,39,selective,False,0.0
+takeover_fault,40,selective,True,21.983333333333334
+takeover_fault,41,selective,False,0.0
+takeover_fault,42,selective,False,0.0
+takeover_fault,43,selective,False,0.0
+takeover_fault,44,selective,False,0.0
+takeover_fault,45,selective,False,0.0
+takeover_fault,46,selective,False,0.0
+takeover_fault,47,selective,True,23.966666666666665
+takeover_fault,48,selective,True,1.1166666666666667
+takeover_fault,49,selective,False,0.0
+takeover_fault,50,selective,True,25.066666666666666
+takeover_fault,51,selective,False,0.0
+takeover_fault,52,selective,False,0.0
+takeover_fault,53,selective,False,0.0
+takeover_fault,54,selective,False,0.0
+takeover_fault,55,selective,False,0.0
+takeover_fault,56,selective,True,26.25
+takeover_fault,57,selective,False,0.0
+takeover_fault,58,selective,True,25.483333333333334
+takeover_fault,59,selective,False,0.0
+takeover_fault,60,selective,True,26.366666666666667
+takeover_fault,61,selective,False,0.0
+takeover_fault,62,selective,True,26.5
+takeover_fault,63,selective,False,0.0
+takeover_fault,64,selective,False,0.0
+takeover_fault,65,selective,False,0.0
+takeover_fault,66,selective,False,0.0
+takeover_fault,67,selective,False,0.0
+takeover_fault,68,selective,False,0.0
+takeover_fault,69,selective,True,23.833333333333332
+takeover_fault,70,selective,True,19.05
+takeover_fault,71,selective,False,0.0
+takeover_fault,72,selective,False,0.0
+takeover_fault,73,selective,False,0.0
+takeover_fault,74,selective,True,16.333333333333332
+takeover_fault,75,selective,True,27.05
+takeover_fault,76,selective,False,0.0
+takeover_fault,77,selective,False,0.0
+takeover_fault,78,selective,False,0.0
+takeover_fault,79,selective,False,0.0
+takeover_fault,80,selective,False,0.0
+takeover_fault,81,selective,False,0.0
+takeover_fault,82,selective,False,0.0
+takeover_fault,83,selective,True,20.116666666666667
+takeover_fault,84,selective,False,0.0
+takeover_fault,85,selective,True,27.533333333333335
+takeover_fault,86,selective,False,0.0
+takeover_fault,87,selective,False,0.0
+takeover_fault,88,selective,False,0.0
+takeover_fault,89,selective,False,0.0
+takeover_fault,90,selective,False,0.0
+takeover_fault,91,selective,False,0.0
+takeover_fault,92,selective,False,0.0
+takeover_fault,93,selective,False,0.0
+takeover_fault,94,selective,False,0.0
+takeover_fault,95,selective,True,26.45
+takeover_fault,96,selective,False,0.0
+takeover_fault,97,selective,False,0.0
+takeover_fault,98,selective,False,0.0
+takeover_fault,99,selective,False,0.0
+takeover_fault,0,takeover,True,16.783333333333335
+takeover_fault,1,takeover,True,27.616666666666667
+takeover_fault,2,takeover,False,0.0
+takeover_fault,3,takeover,True,24.3
+takeover_fault,4,takeover,False,0.0
+takeover_fault,5,takeover,False,0.0
+takeover_fault,6,takeover,True,16.95
+takeover_fault,7,takeover,False,0.0
+takeover_fault,8,takeover,False,0.0
+takeover_fault,9,takeover,False,0.48333333333333334
+takeover_fault,10,takeover,False,0.0
+takeover_fault,11,takeover,False,0.0
+takeover_fault,12,takeover,False,0.0
+takeover_fault,13,takeover,False,0.0
+takeover_fault,14,takeover,False,0.0
+takeover_fault,15,takeover,False,0.0
+takeover_fault,16,takeover,False,0.0
+takeover_fault,17,takeover,False,0.0
+takeover_fault,18,takeover,True,24.95
+takeover_fault,19,takeover,True,28.033333333333335
+takeover_fault,20,takeover,False,0.0
+takeover_fault,21,takeover,False,0.0
+takeover_fault,22,takeover,False,0.0
+takeover_fault,23,takeover,False,0.0
+takeover_fault,24,takeover,False,0.0
+takeover_fault,25,takeover,False,0.0
+takeover_fault,26,takeover,False,0.0
+takeover_fault,27,takeover,False,0.0
+takeover_fault,28,takeover,True,10.916666666666666
+takeover_fault,29,takeover,False,0.0
+takeover_fault,30,takeover,True,25.333333333333332
+takeover_fault,31,takeover,False,0.0
+takeover_fault,32,takeover,False,0.0
+takeover_fault,33,takeover,False,0.0
+takeover_fault,34,takeover,False,0.0
+takeover_fault,35,takeover,False,0.0
+takeover_fault,36,takeover,False,0.0
+takeover_fault,37,takeover,False,0.0
+takeover_fault,38,takeover,False,0.0
+takeover_fault,39,takeover,False,0.0
+takeover_fault,40,takeover,True,22.483333333333334
+takeover_fault,41,takeover,False,0.0
+takeover_fault,42,takeover,False,0.0
+takeover_fault,43,takeover,False,0.0
+takeover_fault,44,takeover,False,0.0
+takeover_fault,45,takeover,False,0.0
+takeover_fault,46,takeover,False,0.0
+takeover_fault,47,takeover,True,23.266666666666666
+takeover_fault,48,takeover,True,8.183333333333334
+takeover_fault,49,takeover,False,0.0
+takeover_fault,50,takeover,True,24.5
+takeover_fault,51,takeover,False,0.21666666666666667
+takeover_fault,52,takeover,False,0.0
+takeover_fault,53,takeover,False,0.0
+takeover_fault,54,takeover,False,0.0
+takeover_fault,55,takeover,False,0.0
+takeover_fault,56,takeover,True,21.816666666666666
+takeover_fault,57,takeover,False,0.0
+takeover_fault,58,takeover,True,18.066666666666666
+takeover_fault,59,takeover,False,0.0
+takeover_fault,60,takeover,True,26.233333333333334
+takeover_fault,61,takeover,False,0.0
+takeover_fault,62,takeover,True,26.116666666666667
+takeover_fault,63,takeover,False,0.0
+takeover_fault,64,takeover,False,0.0
+takeover_fault,65,takeover,False,0.0
+takeover_fault,66,takeover,False,0.26666666666666666
+takeover_fault,67,takeover,False,0.0
+takeover_fault,68,takeover,False,0.0
+takeover_fault,69,takeover,True,26.616666666666667
+takeover_fault,70,takeover,True,19.05
+takeover_fault,71,takeover,False,0.0
+takeover_fault,72,takeover,False,0.0
+takeover_fault,73,takeover,False,0.0
+takeover_fault,74,takeover,True,23.15
+takeover_fault,75,takeover,True,26.616666666666667
+takeover_fault,76,takeover,False,0.0
+takeover_fault,77,takeover,False,0.0
+takeover_fault,78,takeover,False,0.0
+takeover_fault,79,takeover,False,0.0
+takeover_fault,80,takeover,False,0.0
+takeover_fault,81,takeover,False,0.0
+takeover_fault,82,takeover,False,0.0
+takeover_fault,83,takeover,True,19.416666666666668
+takeover_fault,84,takeover,False,0.0
+takeover_fault,85,takeover,True,27.25
+takeover_fault,86,takeover,False,0.0
+takeover_fault,87,takeover,True,11.483333333333333
+takeover_fault,88,takeover,False,0.0
+takeover_fault,89,takeover,False,0.0
+takeover_fault,90,takeover,False,0.0
+takeover_fault,91,takeover,False,0.0
+takeover_fault,92,takeover,False,0.0
+takeover_fault,93,takeover,False,0.0
+takeover_fault,94,takeover,False,0.0
+takeover_fault,95,takeover,True,28.3
+takeover_fault,96,takeover,False,0.0
+takeover_fault,97,takeover,False,0.0
+takeover_fault,98,takeover,False,0.0
+takeover_fault,99,takeover,False,0.0
+takeover_fault,100,no action,False,0.0
+takeover_fault,101,no action,False,0.0
+takeover_fault,102,no action,False,0.0
+takeover_fault,103,no action,False,0.0
+takeover_fault,104,no action,False,0.0
+takeover_fault,105,no action,False,0.0
+takeover_fault,106,no action,False,0.0
+takeover_fault,107,no action,False,0.0
+takeover_fault,108,no action,False,0.0
+takeover_fault,109,no action,False,0.0
+takeover_fault,110,no action,False,0.0
+takeover_fault,111,no action,False,0.0
+takeover_fault,112,no action,False,0.0
+takeover_fault,113,no action,False,0.0
+takeover_fault,114,no action,True,25.466666666666665
+takeover_fault,115,no action,False,0.0
+takeover_fault,116,no action,False,0.0
+takeover_fault,117,no action,False,0.0
+takeover_fault,118,no action,False,0.0
+takeover_fault,119,no action,False,0.0
+takeover_fault,120,no action,False,0.0
+takeover_fault,121,no action,False,0.0
+takeover_fault,122,no action,False,0.0
+takeover_fault,123,no action,False,0.0
+takeover_fault,124,no action,False,0.0
+takeover_fault,125,no action,False,0.0
+takeover_fault,126,no action,False,0.0
+takeover_fault,127,no action,False,0.0
+takeover_fault,128,no action,False,0.0
+takeover_fault,129,no action,False,0.0
+takeover_fault,130,no action,False,0.0
+takeover_fault,131,no action,False,0.0
+takeover_fault,132,no action,False,0.0
+takeover_fault,133,no action,False,0.0
+takeover_fault,134,no action,False,1.2833333333333334
+takeover_fault,135,no action,False,0.0
+takeover_fault,136,no action,False,0.0
+takeover_fault,137,no action,False,0.0
+takeover_fault,138,no action,False,0.0
+takeover_fault,139,no action,False,0.0
+takeover_fault,140,no action,False,0.0
+takeover_fault,141,no action,False,0.0
+takeover_fault,142,no action,False,0.0
+takeover_fault,143,no action,False,0.0
+takeover_fault,144,no action,False,0.0
+takeover_fault,145,no action,False,0.0
+takeover_fault,146,no action,False,0.0
+takeover_fault,147,no action,False,0.0
+takeover_fault,148,no action,False,0.0
+takeover_fault,149,no action,False,0.0
+takeover_fault,150,no action,False,0.0
+takeover_fault,151,no action,True,24.933333333333334
+takeover_fault,152,no action,False,0.0
+takeover_fault,153,no action,False,0.0
+takeover_fault,154,no action,False,0.0
+takeover_fault,155,no action,False,0.0
+takeover_fault,156,no action,False,0.0
+takeover_fault,157,no action,False,0.0
+takeover_fault,158,no action,False,0.0
+takeover_fault,159,no action,False,0.0
+takeover_fault,160,no action,False,0.0
+takeover_fault,161,no action,False,0.0
+takeover_fault,162,no action,False,0.0
+takeover_fault,163,no action,False,0.0
+takeover_fault,164,no action,False,0.0
+takeover_fault,165,no action,False,0.0
+takeover_fault,166,no action,False,0.0
+takeover_fault,167,no action,False,0.0
+takeover_fault,168,no action,False,0.35
+takeover_fault,169,no action,False,0.4666666666666667
+takeover_fault,170,no action,False,0.0
+takeover_fault,171,no action,False,0.0
+takeover_fault,172,no action,False,0.7166666666666667
+takeover_fault,173,no action,False,0.0
+takeover_fault,174,no action,False,0.0
+takeover_fault,175,no action,False,0.0
+takeover_fault,176,no action,False,0.0
+takeover_fault,177,no action,False,0.0
+takeover_fault,178,no action,False,0.0
+takeover_fault,179,no action,False,0.0
+takeover_fault,180,no action,False,0.0
+takeover_fault,181,no action,False,2.3666666666666667
+takeover_fault,182,no action,False,0.0
+takeover_fault,183,no action,False,0.0
+takeover_fault,184,no action,False,0.0
+takeover_fault,185,no action,False,0.0
+takeover_fault,186,no action,False,0.0
+takeover_fault,187,no action,False,0.0
+takeover_fault,188,no action,False,0.0
+takeover_fault,189,no action,True,13.033333333333333
+takeover_fault,190,no action,False,0.0
+takeover_fault,191,no action,False,0.0
+takeover_fault,192,no action,False,0.0
+takeover_fault,193,no action,False,0.0
+takeover_fault,194,no action,False,0.0
+takeover_fault,195,no action,False,0.0
+takeover_fault,196,no action,False,0.0
+takeover_fault,197,no action,False,0.0
+takeover_fault,198,no action,False,0.0
+takeover_fault,199,no action,False,0.0
+takeover_fault,100,limit,False,0.0
+takeover_fault,101,limit,False,0.0
+takeover_fault,102,limit,False,0.0
+takeover_fault,103,limit,False,0.0
+takeover_fault,104,limit,False,0.0
+takeover_fault,105,limit,False,0.0
+takeover_fault,106,limit,False,0.0
+takeover_fault,107,limit,False,0.0
+takeover_fault,108,limit,False,0.0
+takeover_fault,109,limit,False,0.0
+takeover_fault,110,limit,False,0.0
+takeover_fault,111,limit,False,0.0
+takeover_fault,112,limit,False,0.0
+takeover_fault,113,limit,False,0.0
+takeover_fault,114,limit,True,24.683333333333334
+takeover_fault,115,limit,False,0.0
+takeover_fault,116,limit,False,0.0
+takeover_fault,117,limit,False,0.0
+takeover_fault,118,limit,False,0.0
+takeover_fault,119,limit,False,0.0
+takeover_fault,120,limit,False,0.0
+takeover_fault,121,limit,False,0.0
+takeover_fault,122,limit,False,0.0
+takeover_fault,123,limit,False,0.0
+takeover_fault,124,limit,False,0.0
+takeover_fault,125,limit,False,0.0
+takeover_fault,126,limit,False,0.0
+takeover_fault,127,limit,False,0.0
+takeover_fault,128,limit,False,0.0
+takeover_fault,129,limit,False,0.0
+takeover_fault,130,limit,False,0.0
+takeover_fault,131,limit,False,0.0
+takeover_fault,132,limit,False,0.0
+takeover_fault,133,limit,False,0.0
+takeover_fault,134,limit,False,1.85
+takeover_fault,135,limit,False,0.0
+takeover_fault,136,limit,False,0.0
+takeover_fault,137,limit,False,0.0
+takeover_fault,138,limit,False,0.0
+takeover_fault,139,limit,False,0.0
+takeover_fault,140,limit,False,0.0
+takeover_fault,141,limit,False,0.0
+takeover_fault,142,limit,False,0.0
+takeover_fault,143,limit,False,0.0
+takeover_fault,144,limit,False,0.0
+takeover_fault,145,limit,False,0.0
+takeover_fault,146,limit,False,0.0
+takeover_fault,147,limit,False,0.0
+takeover_fault,148,limit,False,0.0
+takeover_fault,149,limit,False,0.0
+takeover_fault,150,limit,False,0.0
+takeover_fault,151,limit,True,24.916666666666668
+takeover_fault,152,limit,False,0.0
+takeover_fault,153,limit,False,0.0
+takeover_fault,154,limit,False,0.0
+takeover_fault,155,limit,False,0.0
+takeover_fault,156,limit,False,0.0
+takeover_fault,157,limit,False,0.0
+takeover_fault,158,limit,False,0.0
+takeover_fault,159,limit,False,0.0
+takeover_fault,160,limit,False,0.0
+takeover_fault,161,limit,False,0.0
+takeover_fault,162,limit,False,0.0
+takeover_fault,163,limit,False,0.0
+takeover_fault,164,limit,False,0.0
+takeover_fault,165,limit,False,0.0
+takeover_fault,166,limit,False,0.0
+takeover_fault,167,limit,False,0.0
+takeover_fault,168,limit,False,0.2833333333333333
+takeover_fault,169,limit,False,0.4666666666666667
+takeover_fault,170,limit,False,0.0
+takeover_fault,171,limit,False,0.0
+takeover_fault,172,limit,False,0.7166666666666667
+takeover_fault,173,limit,False,0.0
+takeover_fault,174,limit,False,0.26666666666666666
+takeover_fault,175,limit,False,0.0
+takeover_fault,176,limit,False,0.0
+takeover_fault,177,limit,False,0.0
+takeover_fault,178,limit,False,0.0
+takeover_fault,179,limit,False,0.0
+takeover_fault,180,limit,False,0.0
+takeover_fault,181,limit,True,13.233333333333333
+takeover_fault,182,limit,False,0.0
+takeover_fault,183,limit,False,0.0
+takeover_fault,184,limit,False,0.0
+takeover_fault,185,limit,False,0.0
+takeover_fault,186,limit,False,0.0
+takeover_fault,187,limit,False,0.0
+takeover_fault,188,limit,False,0.0
+takeover_fault,189,limit,True,13.0
+takeover_fault,190,limit,False,0.0
+takeover_fault,191,limit,False,0.0
+takeover_fault,192,limit,False,0.0
+takeover_fault,193,limit,False,0.0
+takeover_fault,194,limit,False,0.0
+takeover_fault,195,limit,False,0.0
+takeover_fault,196,limit,False,0.0
+takeover_fault,197,limit,False,0.0
+takeover_fault,198,limit,False,0.0
+takeover_fault,199,limit,False,0.0
+takeover_fault,100,selective,False,0.0
+takeover_fault,101,selective,False,0.0
+takeover_fault,102,selective,False,0.0
+takeover_fault,103,selective,False,0.0
+takeover_fault,104,selective,True,19.6
+takeover_fault,105,selective,True,23.766666666666666
+takeover_fault,106,selective,False,0.0
+takeover_fault,107,selective,False,0.0
+takeover_fault,108,selective,False,0.0
+takeover_fault,109,selective,False,0.0
+takeover_fault,110,selective,False,0.0
+takeover_fault,111,selective,False,0.0
+takeover_fault,112,selective,False,0.0
+takeover_fault,113,selective,False,0.0
+takeover_fault,114,selective,True,29.033333333333335
+takeover_fault,115,selective,False,0.0
+takeover_fault,116,selective,False,0.0
+takeover_fault,117,selective,False,0.0
+takeover_fault,118,selective,False,0.0
+takeover_fault,119,selective,False,0.0
+takeover_fault,120,selective,True,24.066666666666666
+takeover_fault,121,selective,True,14.0
+takeover_fault,122,selective,False,0.0
+takeover_fault,123,selective,False,0.0
+takeover_fault,124,selective,False,0.0
+takeover_fault,125,selective,True,28.45
+takeover_fault,126,selective,False,0.0
+takeover_fault,127,selective,False,0.0
+takeover_fault,128,selective,False,0.0
+takeover_fault,129,selective,False,0.0
+takeover_fault,130,selective,True,26.1
+takeover_fault,131,selective,False,0.0
+takeover_fault,132,selective,False,0.0
+takeover_fault,133,selective,False,0.0
+takeover_fault,134,selective,True,27.083333333333332
+takeover_fault,135,selective,False,0.0
+takeover_fault,136,selective,False,0.0
+takeover_fault,137,selective,False,0.0
+takeover_fault,138,selective,False,0.0
+takeover_fault,139,selective,False,0.0
+takeover_fault,140,selective,False,0.0
+takeover_fault,141,selective,False,0.0
+takeover_fault,142,selective,False,0.0
+takeover_fault,143,selective,False,0.0
+takeover_fault,144,selective,False,0.0
+takeover_fault,145,selective,False,0.0
+takeover_fault,146,selective,False,0.0
+takeover_fault,147,selective,False,0.0
+takeover_fault,148,selective,False,0.0
+takeover_fault,149,selective,False,0.0
+takeover_fault,150,selective,False,0.0
+takeover_fault,151,selective,True,26.9
+takeover_fault,152,selective,True,23.233333333333334
+takeover_fault,153,selective,False,0.0
+takeover_fault,154,selective,True,25.616666666666667
+takeover_fault,155,selective,True,23.916666666666668
+takeover_fault,156,selective,False,0.0
+takeover_fault,157,selective,False,0.0
+takeover_fault,158,selective,False,0.0
+takeover_fault,159,selective,True,24.116666666666667
+takeover_fault,160,selective,False,0.0
+takeover_fault,161,selective,False,0.0
+takeover_fault,162,selective,False,0.0
+takeover_fault,163,selective,False,0.0
+takeover_fault,164,selective,True,27.133333333333333
+takeover_fault,165,selective,False,0.0
+takeover_fault,166,selective,False,0.0
+takeover_fault,167,selective,False,0.0
+takeover_fault,168,selective,False,0.0
+takeover_fault,169,selective,True,15.983333333333333
+takeover_fault,170,selective,False,0.0
+takeover_fault,171,selective,False,0.0
+takeover_fault,172,selective,False,0.7166666666666667
+takeover_fault,173,selective,False,0.0
+takeover_fault,174,selective,True,24.816666666666666
+takeover_fault,175,selective,False,0.0
+takeover_fault,176,selective,False,0.0
+takeover_fault,177,selective,False,0.0
+takeover_fault,178,selective,False,0.0
+takeover_fault,179,selective,False,0.0
+takeover_fault,180,selective,False,0.0
+takeover_fault,181,selective,True,19.816666666666666
+takeover_fault,182,selective,False,0.0
+takeover_fault,183,selective,True,22.416666666666668
+takeover_fault,184,selective,True,24.683333333333334
+takeover_fault,185,selective,False,0.0
+takeover_fault,186,selective,True,25.333333333333332
+takeover_fault,187,selective,False,0.0
+takeover_fault,188,selective,False,0.0
+takeover_fault,189,selective,False,1.65
+takeover_fault,190,selective,False,0.0
+takeover_fault,191,selective,False,0.0
+takeover_fault,192,selective,False,0.0
+takeover_fault,193,selective,False,0.0
+takeover_fault,194,selective,False,0.0
+takeover_fault,195,selective,True,23.183333333333334
+takeover_fault,196,selective,True,26.916666666666668
+takeover_fault,197,selective,False,0.0
+takeover_fault,198,selective,False,0.0
+takeover_fault,199,selective,False,0.0
+takeover_fault,100,takeover,False,0.0
+takeover_fault,101,takeover,False,0.0
+takeover_fault,102,takeover,False,0.0
+takeover_fault,103,takeover,False,0.0
+takeover_fault,104,takeover,True,18.966666666666665
+takeover_fault,105,takeover,True,20.633333333333333
+takeover_fault,106,takeover,False,0.0
+takeover_fault,107,takeover,False,0.0
+takeover_fault,108,takeover,False,0.0
+takeover_fault,109,takeover,False,0.0
+takeover_fault,110,takeover,False,0.0
+takeover_fault,111,takeover,False,0.0
+takeover_fault,112,takeover,False,0.0
+takeover_fault,113,takeover,False,0.0
+takeover_fault,114,takeover,True,28.216666666666665
+takeover_fault,115,takeover,False,0.0
+takeover_fault,116,takeover,False,0.0
+takeover_fault,117,takeover,False,0.0
+takeover_fault,118,takeover,False,0.0
+takeover_fault,119,takeover,False,0.0
+takeover_fault,120,takeover,True,23.4
+takeover_fault,121,takeover,True,16.7
+takeover_fault,122,takeover,False,0.0
+takeover_fault,123,takeover,False,0.0
+takeover_fault,124,takeover,False,0.0
+takeover_fault,125,takeover,True,28.066666666666666
+takeover_fault,126,takeover,False,0.0
+takeover_fault,127,takeover,False,0.0
+takeover_fault,128,takeover,False,0.0
+takeover_fault,129,takeover,False,0.0
+takeover_fault,130,takeover,True,25.633333333333333
+takeover_fault,131,takeover,False,0.0
+takeover_fault,132,takeover,False,0.0
+takeover_fault,133,takeover,False,0.0
+takeover_fault,134,takeover,True,20.683333333333334
+takeover_fault,135,takeover,False,0.0
+takeover_fault,136,takeover,False,0.0
+takeover_fault,137,takeover,False,0.0
+takeover_fault,138,takeover,False,0.0
+takeover_fault,139,takeover,False,0.0
+takeover_fault,140,takeover,False,0.0
+takeover_fault,141,takeover,False,0.0
+takeover_fault,142,takeover,False,0.0
+takeover_fault,143,takeover,False,0.0
+takeover_fault,144,takeover,False,0.0
+takeover_fault,145,takeover,False,0.0
+takeover_fault,146,takeover,False,0.0
+takeover_fault,147,takeover,False,0.0
+takeover_fault,148,takeover,False,0.0
+takeover_fault,149,takeover,False,0.0
+takeover_fault,150,takeover,False,0.0
+takeover_fault,151,takeover,True,26.85
+takeover_fault,152,takeover,True,13.183333333333334
+takeover_fault,153,takeover,False,0.0
+takeover_fault,154,takeover,True,28.05
+takeover_fault,155,takeover,True,16.483333333333334
+takeover_fault,156,takeover,False,0.0
+takeover_fault,157,takeover,True,20.216666666666665
+takeover_fault,158,takeover,False,0.0
+takeover_fault,159,takeover,True,22.383333333333333
+takeover_fault,160,takeover,False,0.0
+takeover_fault,161,takeover,False,0.0
+takeover_fault,162,takeover,False,0.0
+takeover_fault,163,takeover,True,21.083333333333332
+takeover_fault,164,takeover,True,22.95
+takeover_fault,165,takeover,False,0.0
+takeover_fault,166,takeover,False,0.0
+takeover_fault,167,takeover,False,0.0
+takeover_fault,168,takeover,True,18.5
+takeover_fault,169,takeover,True,21.166666666666668
+takeover_fault,170,takeover,False,0.0
+takeover_fault,171,takeover,False,0.0
+takeover_fault,172,takeover,True,16.666666666666668
+takeover_fault,173,takeover,True,25.583333333333332
+takeover_fault,174,takeover,True,24.233333333333334
+takeover_fault,175,takeover,False,0.0
+takeover_fault,176,takeover,False,0.0
+takeover_fault,177,takeover,False,0.0
+takeover_fault,178,takeover,False,0.0
+takeover_fault,179,takeover,False,0.0
+takeover_fault,180,takeover,False,0.0
+takeover_fault,181,takeover,True,19.816666666666666
+takeover_fault,182,takeover,False,0.0
+takeover_fault,183,takeover,True,23.95
+takeover_fault,184,takeover,True,24.05
+takeover_fault,185,takeover,False,0.0
+takeover_fault,186,takeover,True,19.383333333333333
+takeover_fault,187,takeover,False,0.0
+takeover_fault,188,takeover,False,0.0
+takeover_fault,189,takeover,True,12.3
+takeover_fault,190,takeover,False,0.0
+takeover_fault,191,takeover,False,0.0
+takeover_fault,192,takeover,False,0.0
+takeover_fault,193,takeover,False,0.0
+takeover_fault,194,takeover,False,0.0
+takeover_fault,195,takeover,True,15.483333333333333
+takeover_fault,196,takeover,True,26.25
+takeover_fault,197,takeover,False,0.0
+takeover_fault,198,takeover,False,0.0
+takeover_fault,199,takeover,False,0.0

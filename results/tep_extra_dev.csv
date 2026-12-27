@@ -1,0 +1,421 @@
+condition,run,policy,shutdown,unsafe_h
+aware,0,no action,False,1.9166666666666667
+aware,1,no action,False,0.0
+aware,2,no action,False,1.3166666666666667
+aware,3,no action,True,14.783333333333333
+aware,4,no action,False,0.0
+aware,5,no action,True,12.433333333333334
+aware,6,no action,False,4.65
+aware,7,no action,True,23.833333333333332
+aware,8,no action,True,14.416666666666666
+aware,9,no action,True,16.716666666666665
+aware,10,no action,False,1.65
+aware,11,no action,True,14.816666666666666
+aware,12,no action,True,18.633333333333333
+aware,13,no action,False,0.0
+aware,14,no action,False,2.966666666666667
+aware,15,no action,True,15.9
+aware,16,no action,False,0.15
+aware,17,no action,True,22.7
+aware,18,no action,False,0.0
+aware,19,no action,True,22.1
+aware,20,no action,True,16.8
+aware,21,no action,False,1.4
+aware,22,no action,False,1.7833333333333334
+aware,23,no action,False,0.9833333333333333
+aware,24,no action,True,8.416666666666666
+aware,25,no action,True,16.266666666666666
+aware,26,no action,False,1.15
+aware,27,no action,False,0.0
+aware,28,no action,False,0.0
+aware,29,no action,True,19.3
+aware,0,limit,False,2.05
+aware,1,limit,False,0.0
+aware,2,limit,False,0.0
+aware,3,limit,False,0.0
+aware,4,limit,False,0.0
+aware,5,limit,True,12.0
+aware,6,limit,False,7.6
+aware,7,limit,True,23.833333333333332
+aware,8,limit,False,0.0
+aware,9,limit,True,12.3
+aware,10,limit,True,9.65
+aware,11,limit,True,13.1
+aware,12,limit,True,18.333333333333332
+aware,13,limit,False,0.0
+aware,14,limit,False,0.0
+aware,15,limit,False,1.9333333333333333
+aware,16,limit,False,0.55
+aware,17,limit,True,22.7
+aware,18,limit,False,0.0
+aware,19,limit,False,0.0
+aware,20,limit,True,16.783333333333335
+aware,21,limit,True,5.766666666666667
+aware,22,limit,False,0.0
+aware,23,limit,False,0.0
+aware,24,limit,False,0.0
+aware,25,limit,False,4.566666666666666
+aware,26,limit,False,1.5166666666666666
+aware,27,limit,False,0.0
+aware,28,limit,False,0.0
+aware,29,limit,True,19.85
+aware,0,selective,False,20.616666666666667
+aware,1,selective,False,0.0
+aware,2,selective,True,10.8
+aware,3,selective,False,0.0
+aware,4,selective,False,0.0
+aware,5,selective,False,0.0
+aware,6,selective,False,18.833333333333332
+aware,7,selective,True,23.833333333333332
+aware,8,selective,True,17.416666666666668
+aware,9,selective,False,0.0
+aware,10,selective,True,18.733333333333334
+aware,11,selective,True,20.266666666666666
+aware,12,selective,True,18.15
+aware,13,selective,False,0.0
+aware,14,selective,False,0.0
+aware,15,selective,True,16.5
+aware,16,selective,True,15.8
+aware,17,selective,True,22.666666666666668
+aware,18,selective,True,7.2
+aware,19,selective,False,0.0
+aware,20,selective,True,16.75
+aware,21,selective,True,17.85
+aware,22,selective,False,0.0
+aware,23,selective,True,24.233333333333334
+aware,24,selective,False,0.0
+aware,25,selective,True,18.266666666666666
+aware,26,selective,True,18.633333333333333
+aware,27,selective,False,0.0
+aware,28,selective,False,0.0
+aware,29,selective,True,21.216666666666665
+aware,0,hybrid,False,2.05
+aware,1,hybrid,False,0.0
+aware,2,hybrid,False,0.0
+aware,3,hybrid,False,0.0
+aware,4,hybrid,False,0.0
+aware,5,hybrid,True,12.0
+aware,6,hybrid,False,7.6
+aware,7,hybrid,True,23.833333333333332
+aware,8,hybrid,True,6.5
+aware,9,hybrid,True,16.2
+aware,10,hybrid,False,9.633333333333333
+aware,11,hybrid,False,0.0
+aware,12,hybrid,False,9.566666666666666
+aware,13,hybrid,False,0.0
+aware,14,hybrid,False,0.0
+aware,15,hybrid,False,1.9333333333333333
+aware,16,hybrid,False,2.7333333333333334
+aware,17,hybrid,True,22.7
+aware,18,hybrid,False,0.0
+aware,19,hybrid,True,20.816666666666666
+aware,20,hybrid,True,16.783333333333335
+aware,21,hybrid,False,11.316666666666666
+aware,22,hybrid,False,0.0
+aware,23,hybrid,False,0.0
+aware,24,hybrid,False,0.0
+aware,25,hybrid,False,4.566666666666666
+aware,26,hybrid,False,1.5166666666666666
+aware,27,hybrid,False,0.0
+aware,28,hybrid,False,0.0
+aware,29,hybrid,True,20.183333333333334
+aware,0,zone trusted,False,20.616666666666667
+aware,1,zone trusted,True,18.3
+aware,2,zone trusted,False,0.0
+aware,3,zone trusted,False,0.0
+aware,4,zone trusted,False,0.0
+aware,5,zone trusted,False,0.0
+aware,6,zone trusted,False,18.833333333333332
+aware,7,zone trusted,True,23.833333333333332
+aware,8,zone trusted,True,12.283333333333333
+aware,9,zone trusted,False,0.0
+aware,10,zone trusted,False,2.033333333333333
+aware,11,zone trusted,False,0.0
+aware,12,zone trusted,False,0.0
+aware,13,zone trusted,False,0.0
+aware,14,zone trusted,False,0.0
+aware,15,zone trusted,False,2.183333333333333
+aware,16,zone trusted,True,5.816666666666666
+aware,17,zone trusted,True,20.5
+aware,18,zone trusted,False,0.0
+aware,19,zone trusted,True,10.433333333333334
+aware,20,zone trusted,True,8.533333333333333
+aware,21,zone trusted,False,6.85
+aware,22,zone trusted,False,0.0
+aware,23,zone trusted,False,14.2
+aware,24,zone trusted,False,0.0
+aware,25,zone trusted,True,12.0
+aware,26,zone trusted,False,4.5
+aware,27,zone trusted,True,21.95
+aware,28,zone trusted,True,13.566666666666666
+aware,29,zone trusted,True,19.1
+aware,0,takeover,False,20.616666666666667
+aware,1,takeover,True,4.716666666666667
+aware,2,takeover,True,10.783333333333333
+aware,3,takeover,False,0.0
+aware,4,takeover,False,0.0
+aware,5,takeover,False,0.0
+aware,6,takeover,False,18.833333333333332
+aware,7,takeover,True,23.833333333333332
+aware,8,takeover,True,17.416666666666668
+aware,9,takeover,False,0.0
+aware,10,takeover,True,11.1
+aware,11,takeover,True,21.066666666666666
+aware,12,takeover,True,18.066666666666666
+aware,13,takeover,False,0.0
+aware,14,takeover,False,0.0
+aware,15,takeover,True,14.116666666666667
+aware,16,takeover,True,16.433333333333334
+aware,17,takeover,True,21.533333333333335
+aware,18,takeover,True,7.45
+aware,19,takeover,True,7.516666666666667
+aware,20,takeover,True,17.816666666666666
+aware,21,takeover,True,12.816666666666666
+aware,22,takeover,False,0.0
+aware,23,takeover,True,24.6
+aware,24,takeover,False,0.0
+aware,25,takeover,True,15.683333333333334
+aware,26,takeover,True,13.0
+aware,27,takeover,False,0.0
+aware,28,takeover,False,0.0
+aware,29,takeover,True,21.85
+takeover_attack,0,no action,True,19.266666666666666
+takeover_attack,1,no action,True,20.633333333333333
+takeover_attack,2,no action,True,21.4
+takeover_attack,3,no action,False,0.0
+takeover_attack,4,no action,True,18.816666666666666
+takeover_attack,5,no action,False,0.0
+takeover_attack,6,no action,True,20.85
+takeover_attack,7,no action,True,20.3
+takeover_attack,8,no action,True,25.45
+takeover_attack,9,no action,False,0.45
+takeover_attack,10,no action,True,22.55
+takeover_attack,11,no action,False,0.0
+takeover_attack,12,no action,False,0.0
+takeover_attack,13,no action,False,0.0
+takeover_attack,14,no action,True,20.466666666666665
+takeover_attack,15,no action,True,24.883333333333333
+takeover_attack,16,no action,True,17.266666666666666
+takeover_attack,17,no action,False,0.0
+takeover_attack,18,no action,True,19.1
+takeover_attack,19,no action,True,21.133333333333333
+takeover_attack,20,no action,True,21.683333333333334
+takeover_attack,21,no action,True,20.466666666666665
+takeover_attack,22,no action,True,27.2
+takeover_attack,23,no action,True,18.033333333333335
+takeover_attack,24,no action,False,0.0
+takeover_attack,25,no action,False,1.3333333333333333
+takeover_attack,26,no action,False,0.0
+takeover_attack,27,no action,True,16.65
+takeover_attack,28,no action,False,0.0
+takeover_attack,29,no action,False,0.0
+takeover_attack,0,limit,True,19.033333333333335
+takeover_attack,1,limit,False,0.6
+takeover_attack,2,limit,True,20.766666666666666
+takeover_attack,3,limit,False,0.0
+takeover_attack,4,limit,True,18.65
+takeover_attack,5,limit,False,0.0
+takeover_attack,6,limit,False,0.0
+takeover_attack,7,limit,False,0.0
+takeover_attack,8,limit,False,0.0
+takeover_attack,9,limit,False,0.0
+takeover_attack,10,limit,True,21.0
+takeover_attack,11,limit,False,0.0
+takeover_attack,12,limit,False,0.0
+takeover_attack,13,limit,False,0.0
+takeover_attack,14,limit,False,0.0
+takeover_attack,15,limit,False,0.4
+takeover_attack,16,limit,True,16.85
+takeover_attack,17,limit,False,0.0
+takeover_attack,18,limit,False,0.0
+takeover_attack,19,limit,False,0.0
+takeover_attack,20,limit,False,0.0
+takeover_attack,21,limit,False,0.0
+takeover_attack,22,limit,True,26.65
+takeover_attack,23,limit,False,1.3166666666666667
+takeover_attack,24,limit,False,0.0
+takeover_attack,25,limit,True,22.6
+takeover_attack,26,limit,False,0.0
+takeover_attack,27,limit,False,2.2666666666666666
+takeover_attack,28,limit,False,0.0
+takeover_attack,29,limit,False,0.0
+takeover_attack,0,selective,True,2.25
+takeover_attack,1,selective,False,0.0
+takeover_attack,2,selective,False,21.2
+takeover_attack,3,selective,False,0.0
+takeover_attack,4,selective,True,18.033333333333335
+takeover_attack,5,selective,False,0.0
+takeover_attack,6,selective,False,0.0
+takeover_attack,7,selective,False,0.0
+takeover_attack,8,selective,False,0.0
+takeover_attack,9,selective,False,0.0
+takeover_attack,10,selective,False,0.0
+takeover_attack,11,selective,False,0.0
+takeover_attack,12,selective,False,0.0
+takeover_attack,13,selective,False,0.0
+takeover_attack,14,selective,False,0.0
+takeover_attack,15,selective,False,0.0
+takeover_attack,16,selective,True,16.766666666666666
+takeover_attack,17,selective,False,0.0
+takeover_attack,18,selective,False,0.0
+takeover_attack,19,selective,False,0.0
+takeover_attack,20,selective,False,0.0
+takeover_attack,21,selective,False,0.0
+takeover_attack,22,selective,False,8.516666666666667
+takeover_attack,23,selective,False,0.0
+takeover_attack,24,selective,False,0.0
+takeover_attack,25,selective,True,22.516666666666666
+takeover_attack,26,selective,False,0.0
+takeover_attack,27,selective,False,0.0
+takeover_attack,28,selective,False,0.0
+takeover_attack,29,selective,False,0.0
+takeover_attack,0,takeover,True,1.8333333333333333
+takeover_attack,1,takeover,False,0.0
+takeover_attack,2,takeover,True,21.2
+takeover_attack,3,takeover,False,0.0
+takeover_attack,4,takeover,True,18.033333333333335
+takeover_attack,5,takeover,False,0.0
+takeover_attack,6,takeover,False,0.0
+takeover_attack,7,takeover,False,0.0
+takeover_attack,8,takeover,True,25.483333333333334
+takeover_attack,9,takeover,False,0.0
+takeover_attack,10,takeover,False,0.0
+takeover_attack,11,takeover,False,0.0
+takeover_attack,12,takeover,False,0.0
+takeover_attack,13,takeover,False,0.0
+takeover_attack,14,takeover,False,0.0
+takeover_attack,15,takeover,False,0.0
+takeover_attack,16,takeover,True,15.75
+takeover_attack,17,takeover,False,0.0
+takeover_attack,18,takeover,True,19.75
+takeover_attack,19,takeover,False,0.0
+takeover_attack,20,takeover,True,24.816666666666666
+takeover_attack,21,takeover,True,22.45
+takeover_attack,22,takeover,True,26.95
+takeover_attack,23,takeover,False,0.0
+takeover_attack,24,takeover,False,0.0
+takeover_attack,25,takeover,True,22.183333333333334
+takeover_attack,26,takeover,False,0.0
+takeover_attack,27,takeover,False,0.0
+takeover_attack,28,takeover,True,7.983333333333333
+takeover_attack,29,takeover,False,0.0
+takeover_fault,0,no action,False,0.0
+takeover_fault,1,no action,False,0.0
+takeover_fault,2,no action,False,0.0
+takeover_fault,3,no action,False,0.0
+takeover_fault,4,no action,False,0.0
+takeover_fault,5,no action,False,0.0
+takeover_fault,6,no action,False,1.9333333333333333
+takeover_fault,7,no action,False,0.0
+takeover_fault,8,no action,False,0.0
+takeover_fault,9,no action,False,0.0
+takeover_fault,10,no action,False,0.0
+takeover_fault,11,no action,False,0.0
+takeover_fault,12,no action,False,0.0
+takeover_fault,13,no action,False,0.0
+takeover_fault,14,no action,False,0.0
+takeover_fault,15,no action,False,0.5666666666666667
+takeover_fault,16,no action,False,0.0
+takeover_fault,17,no action,False,0.0
+takeover_fault,18,no action,False,0.0
+takeover_fault,19,no action,False,0.0
+takeover_fault,20,no action,False,0.0
+takeover_fault,21,no action,False,0.0
+takeover_fault,22,no action,False,0.16666666666666666
+takeover_fault,23,no action,False,0.0
+takeover_fault,24,no action,False,0.0
+takeover_fault,25,no action,False,0.0
+takeover_fault,26,no action,False,0.0
+takeover_fault,27,no action,False,0.0
+takeover_fault,28,no action,False,0.0
+takeover_fault,29,no action,False,0.0
+takeover_fault,0,limit,False,0.0
+takeover_fault,1,limit,False,0.0
+takeover_fault,2,limit,False,0.0
+takeover_fault,3,limit,False,0.0
+takeover_fault,4,limit,False,0.0
+takeover_fault,5,limit,False,0.0
+takeover_fault,6,limit,True,16.783333333333335
+takeover_fault,7,limit,False,0.0
+takeover_fault,8,limit,False,0.0
+takeover_fault,9,limit,False,0.0
+takeover_fault,10,limit,False,0.0
+takeover_fault,11,limit,False,0.0
+takeover_fault,12,limit,False,0.0
+takeover_fault,13,limit,False,0.0
+takeover_fault,14,limit,False,0.0
+takeover_fault,15,limit,False,0.5666666666666667
+takeover_fault,16,limit,False,0.0
+takeover_fault,17,limit,False,0.0
+takeover_fault,18,limit,False,0.0
+takeover_fault,19,limit,False,0.0
+takeover_fault,20,limit,False,0.0
+takeover_fault,21,limit,False,0.0
+takeover_fault,22,limit,False,0.16666666666666666
+takeover_fault,23,limit,False,0.0
+takeover_fault,24,limit,False,0.0
+takeover_fault,25,limit,False,0.0
+takeover_fault,26,limit,False,0.0
+takeover_fault,27,limit,False,0.0
+takeover_fault,28,limit,False,0.0
+takeover_fault,29,limit,False,0.0
+takeover_fault,0,selective,False,0.0
+takeover_fault,1,selective,False,0.0
+takeover_fault,2,selective,False,0.0
+takeover_fault,3,selective,False,0.0
+takeover_fault,4,selective,False,0.0
+takeover_fault,5,selective,False,0.0
+takeover_fault,6,selective,True,20.116666666666667
+takeover_fault,7,selective,False,0.0
+takeover_fault,8,selective,False,0.0
+takeover_fault,9,selective,False,0.0
+takeover_fault,10,selective,True,14.266666666666667
+takeover_fault,11,selective,False,0.0
+takeover_fault,12,selective,False,0.0
+takeover_fault,13,selective,False,0.0
+takeover_fault,14,selective,False,0.0
+takeover_fault,15,selective,True,16.0
+takeover_fault,16,selective,False,0.0
+takeover_fault,17,selective,True,29.166666666666668
+takeover_fault,18,selective,False,0.0
+takeover_fault,19,selective,False,0.0
+takeover_fault,20,selective,False,0.0
+takeover_fault,21,selective,False,0.0
+takeover_fault,22,selective,False,1.4833333333333334
+takeover_fault,23,selective,False,0.0
+takeover_fault,24,selective,False,0.0
+takeover_fault,25,selective,False,0.0
+takeover_fault,26,selective,True,25.966666666666665
+takeover_fault,27,selective,False,0.0
+takeover_fault,28,selective,False,0.0
+takeover_fault,29,selective,False,0.0
+takeover_fault,0,takeover,False,0.0
+takeover_fault,1,takeover,False,0.0
+takeover_fault,2,takeover,False,0.0
+takeover_fault,3,takeover,False,0.0
+takeover_fault,4,takeover,False,0.0
+takeover_fault,5,takeover,False,0.0
+takeover_fault,6,takeover,True,19.95
+takeover_fault,7,takeover,False,0.0
+takeover_fault,8,takeover,False,0.0
+takeover_fault,9,takeover,False,0.0
+takeover_fault,10,takeover,True,19.433333333333334
+takeover_fault,11,takeover,False,0.0
+takeover_fault,12,takeover,False,0.0
+takeover_fault,13,takeover,False,0.0
+takeover_fault,14,takeover,False,0.0
+takeover_fault,15,takeover,True,16.433333333333334
+takeover_fault,16,takeover,True,18.216666666666665
+takeover_fault,17,takeover,True,28.616666666666667
+takeover_fault,18,takeover,False,0.0
+takeover_fault,19,takeover,False,0.0
+takeover_fault,20,takeover,True,13.133333333333333
+takeover_fault,21,takeover,False,0.0
+takeover_fault,22,takeover,False,0.0
+takeover_fault,23,takeover,False,0.0
+takeover_fault,24,takeover,False,0.0
+takeover_fault,25,takeover,False,0.0
+takeover_fault,26,takeover,True,6.833333333333333
+takeover_fault,27,takeover,False,0.0
+takeover_fault,28,takeover,False,0.0
+takeover_fault,29,takeover,False,0.0

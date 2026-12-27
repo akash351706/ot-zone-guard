@@ -1,0 +1,1201 @@
+condition,run,policy,shutdown,unsafe_h
+aware,0,no action,False,0.0
+aware,1,no action,True,11.716666666666667
+aware,2,no action,True,24.366666666666667
+aware,3,no action,True,16.15
+aware,4,no action,True,18.3
+aware,5,no action,False,0.0
+aware,6,no action,True,17.433333333333334
+aware,7,no action,True,21.983333333333334
+aware,8,no action,True,16.366666666666667
+aware,9,no action,True,13.05
+aware,10,no action,True,25.116666666666667
+aware,11,no action,True,19.333333333333332
+aware,12,no action,False,0.0
+aware,13,no action,True,20.45
+aware,14,no action,True,18.8
+aware,15,no action,True,12.483333333333333
+aware,16,no action,True,13.983333333333333
+aware,17,no action,True,22.216666666666665
+aware,18,no action,True,14.483333333333333
+aware,19,no action,False,0.55
+aware,20,no action,False,0.0
+aware,21,no action,False,2.0166666666666666
+aware,22,no action,False,0.0
+aware,23,no action,False,0.0
+aware,24,no action,False,1.1333333333333333
+aware,25,no action,False,0.0
+aware,26,no action,True,15.55
+aware,27,no action,False,0.0
+aware,28,no action,True,14.816666666666666
+aware,29,no action,True,15.85
+aware,30,no action,False,0.3
+aware,31,no action,True,15.316666666666666
+aware,32,no action,True,18.6
+aware,33,no action,True,19.383333333333333
+aware,34,no action,False,0.0
+aware,35,no action,False,4.85
+aware,36,no action,True,21.566666666666666
+aware,37,no action,False,0.0
+aware,38,no action,True,13.283333333333333
+aware,39,no action,True,20.866666666666667
+aware,40,no action,True,21.583333333333332
+aware,41,no action,False,1.35
+aware,42,no action,True,15.0
+aware,43,no action,True,15.483333333333333
+aware,44,no action,False,4.083333333333333
+aware,45,no action,False,0.0
+aware,46,no action,True,8.383333333333333
+aware,47,no action,True,18.083333333333332
+aware,48,no action,False,20.083333333333332
+aware,49,no action,True,16.833333333333332
+aware,50,no action,True,16.733333333333334
+aware,51,no action,False,1.95
+aware,52,no action,True,14.383333333333333
+aware,53,no action,True,12.833333333333334
+aware,54,no action,True,24.25
+aware,55,no action,False,1.0666666666666667
+aware,56,no action,True,8.083333333333334
+aware,57,no action,False,0.0
+aware,58,no action,False,15.233333333333333
+aware,59,no action,True,13.05
+aware,60,no action,False,0.7333333333333333
+aware,61,no action,False,2.183333333333333
+aware,62,no action,False,1.25
+aware,63,no action,False,0.0
+aware,64,no action,False,0.0
+aware,65,no action,False,0.7666666666666667
+aware,66,no action,True,14.083333333333334
+aware,67,no action,False,0.0
+aware,68,no action,False,0.0
+aware,69,no action,False,4.866666666666666
+aware,70,no action,True,23.883333333333333
+aware,71,no action,False,0.0
+aware,72,no action,False,0.0
+aware,73,no action,False,1.7833333333333334
+aware,74,no action,False,0.0
+aware,75,no action,True,19.016666666666666
+aware,76,no action,True,23.083333333333332
+aware,77,no action,True,16.133333333333333
+aware,78,no action,True,25.266666666666666
+aware,79,no action,False,0.0
+aware,80,no action,False,1.95
+aware,81,no action,False,0.0
+aware,82,no action,True,13.05
+aware,83,no action,True,14.9
+aware,84,no action,True,23.25
+aware,85,no action,True,9.966666666666667
+aware,86,no action,False,0.0
+aware,87,no action,True,15.983333333333333
+aware,88,no action,True,20.233333333333334
+aware,89,no action,False,1.8833333333333333
+aware,90,no action,True,12.416666666666666
+aware,91,no action,False,0.0
+aware,92,no action,False,0.4666666666666667
+aware,93,no action,False,0.2833333333333333
+aware,94,no action,True,20.9
+aware,95,no action,False,0.0
+aware,96,no action,True,11.85
+aware,97,no action,False,1.45
+aware,98,no action,True,13.916666666666666
+aware,99,no action,True,18.583333333333332
+aware,0,limit,False,0.0
+aware,1,limit,True,6.1
+aware,2,limit,True,23.866666666666667
+aware,3,limit,True,16.15
+aware,4,limit,False,3.7333333333333334
+aware,5,limit,False,0.0
+aware,6,limit,True,12.383333333333333
+aware,7,limit,True,21.983333333333334
+aware,8,limit,True,17.483333333333334
+aware,9,limit,True,10.35
+aware,10,limit,True,24.866666666666667
+aware,11,limit,True,14.0
+aware,12,limit,False,0.0
+aware,13,limit,True,20.45
+aware,14,limit,True,10.333333333333334
+aware,15,limit,True,10.95
+aware,16,limit,False,1.6333333333333333
+aware,17,limit,True,22.216666666666665
+aware,18,limit,False,0.0
+aware,19,limit,False,1.9
+aware,20,limit,False,0.0
+aware,21,limit,False,2.4166666666666665
+aware,22,limit,False,0.0
+aware,23,limit,False,0.0
+aware,24,limit,False,0.0
+aware,25,limit,False,0.0
+aware,26,limit,False,0.7
+aware,27,limit,False,0.0
+aware,28,limit,True,12.316666666666666
+aware,29,limit,True,15.783333333333333
+aware,30,limit,False,0.3
+aware,31,limit,False,0.0
+aware,32,limit,True,18.233333333333334
+aware,33,limit,True,18.95
+aware,34,limit,False,0.0
+aware,35,limit,False,7.75
+aware,36,limit,True,21.283333333333335
+aware,37,limit,False,0.0
+aware,38,limit,True,8.366666666666667
+aware,39,limit,True,20.866666666666667
+aware,40,limit,True,21.316666666666666
+aware,41,limit,False,1.4166666666666667
+aware,42,limit,True,10.816666666666666
+aware,43,limit,False,2.0833333333333335
+aware,44,limit,False,6.0
+aware,45,limit,False,0.0
+aware,46,limit,True,1.8166666666666667
+aware,47,limit,True,18.066666666666666
+aware,48,limit,False,9.266666666666667
+aware,49,limit,True,16.833333333333332
+aware,50,limit,True,14.283333333333333
+aware,51,limit,False,1.9666666666666666
+aware,52,limit,False,0.0
+aware,53,limit,True,6.016666666666667
+aware,54,limit,True,23.95
+aware,55,limit,False,0.0
+aware,56,limit,True,2.966666666666667
+aware,57,limit,False,0.0
+aware,58,limit,False,8.45
+aware,59,limit,False,0.0
+aware,60,limit,False,0.7333333333333333
+aware,61,limit,False,2.6666666666666665
+aware,62,limit,False,2.533333333333333
+aware,63,limit,False,0.0
+aware,64,limit,False,0.0
+aware,65,limit,False,0.0
+aware,66,limit,False,1.2166666666666666
+aware,67,limit,False,0.0
+aware,68,limit,False,0.0
+aware,69,limit,False,1.6
+aware,70,limit,True,23.883333333333333
+aware,71,limit,False,0.0
+aware,72,limit,False,0.0
+aware,73,limit,True,7.566666666666666
+aware,74,limit,False,0.0
+aware,75,limit,True,21.8
+aware,76,limit,True,23.083333333333332
+aware,77,limit,True,16.133333333333333
+aware,78,limit,True,24.966666666666665
+aware,79,limit,False,0.0
+aware,80,limit,False,2.0
+aware,81,limit,False,0.0
+aware,82,limit,True,8.15
+aware,83,limit,True,14.4
+aware,84,limit,True,23.7
+aware,85,limit,False,0.0
+aware,86,limit,False,0.0
+aware,87,limit,True,11.383333333333333
+aware,88,limit,True,19.883333333333333
+aware,89,limit,True,10.983333333333333
+aware,90,limit,True,11.933333333333334
+aware,91,limit,False,0.0
+aware,92,limit,False,0.0
+aware,93,limit,False,0.0
+aware,94,limit,True,20.9
+aware,95,limit,False,0.0
+aware,96,limit,True,7.666666666666667
+aware,97,limit,False,1.3333333333333333
+aware,98,limit,True,9.133333333333333
+aware,99,limit,False,0.0
+aware,0,selective,False,0.0
+aware,1,selective,False,0.0
+aware,2,selective,True,25.7
+aware,3,selective,True,16.166666666666668
+aware,4,selective,True,19.433333333333334
+aware,5,selective,False,0.0
+aware,6,selective,False,0.0
+aware,7,selective,True,21.983333333333334
+aware,8,selective,True,17.25
+aware,9,selective,False,0.0
+aware,10,selective,True,27.35
+aware,11,selective,False,0.0
+aware,12,selective,False,0.0
+aware,13,selective,True,20.45
+aware,14,selective,True,20.516666666666666
+aware,15,selective,True,14.95
+aware,16,selective,False,12.116666666666667
+aware,17,selective,True,22.65
+aware,18,selective,False,0.0
+aware,19,selective,False,1.95
+aware,20,selective,False,0.0
+aware,21,selective,False,17.566666666666666
+aware,22,selective,False,0.0
+aware,23,selective,False,0.0
+aware,24,selective,False,0.0
+aware,25,selective,False,0.0
+aware,26,selective,False,0.0
+aware,27,selective,False,0.0
+aware,28,selective,False,0.0
+aware,29,selective,True,14.916666666666666
+aware,30,selective,False,0.3
+aware,31,selective,False,0.0
+aware,32,selective,True,18.183333333333334
+aware,33,selective,False,0.0
+aware,34,selective,False,0.0
+aware,35,selective,False,24.25
+aware,36,selective,True,21.1
+aware,37,selective,False,0.0
+aware,38,selective,False,0.0
+aware,39,selective,True,20.85
+aware,40,selective,True,21.133333333333333
+aware,41,selective,False,0.0
+aware,42,selective,False,0.0
+aware,43,selective,True,16.2
+aware,44,selective,False,20.033333333333335
+aware,45,selective,False,0.0
+aware,46,selective,False,0.0
+aware,47,selective,True,18.466666666666665
+aware,48,selective,False,20.083333333333332
+aware,49,selective,True,16.65
+aware,50,selective,False,0.0
+aware,51,selective,False,15.766666666666667
+aware,52,selective,True,19.9
+aware,53,selective,False,0.0
+aware,54,selective,True,23.75
+aware,55,selective,True,14.4
+aware,56,selective,False,0.0
+aware,57,selective,True,18.366666666666667
+aware,58,selective,False,15.416666666666666
+aware,59,selective,False,0.0
+aware,60,selective,False,9.6
+aware,61,selective,False,16.766666666666666
+aware,62,selective,False,1.15
+aware,63,selective,False,0.0
+aware,64,selective,False,0.0
+aware,65,selective,True,10.083333333333334
+aware,66,selective,False,7.633333333333334
+aware,67,selective,True,5.383333333333334
+aware,68,selective,False,0.0
+aware,69,selective,False,8.316666666666666
+aware,70,selective,True,23.883333333333333
+aware,71,selective,False,0.0
+aware,72,selective,False,0.0
+aware,73,selective,True,20.9
+aware,74,selective,False,0.0
+aware,75,selective,True,24.516666666666666
+aware,76,selective,True,23.083333333333332
+aware,77,selective,True,16.133333333333333
+aware,78,selective,True,24.833333333333332
+aware,79,selective,False,0.0
+aware,80,selective,False,23.4
+aware,81,selective,False,0.0
+aware,82,selective,False,0.0
+aware,83,selective,False,0.0
+aware,84,selective,True,23.966666666666665
+aware,85,selective,True,14.85
+aware,86,selective,False,0.0
+aware,87,selective,False,0.0
+aware,88,selective,True,19.766666666666666
+aware,89,selective,True,16.8
+aware,90,selective,False,0.0
+aware,91,selective,False,0.0
+aware,92,selective,True,14.833333333333334
+aware,93,selective,True,9.2
+aware,94,selective,True,20.8
+aware,95,selective,False,0.0
+aware,96,selective,False,3.15
+aware,97,selective,True,18.783333333333335
+aware,98,selective,False,0.0
+aware,99,selective,True,18.316666666666666
+aware,0,hybrid,False,0.0
+aware,1,hybrid,True,6.733333333333333
+aware,2,hybrid,True,23.866666666666667
+aware,3,hybrid,True,16.15
+aware,4,hybrid,True,18.616666666666667
+aware,5,hybrid,False,0.0
+aware,6,hybrid,True,11.666666666666666
+aware,7,hybrid,True,21.983333333333334
+aware,8,hybrid,True,17.483333333333334
+aware,9,hybrid,True,9.783333333333333
+aware,10,hybrid,True,24.866666666666667
+aware,11,hybrid,True,16.366666666666667
+aware,12,hybrid,False,0.0
+aware,13,hybrid,True,20.45
+aware,14,hybrid,True,20.7
+aware,15,hybrid,True,10.6
+aware,16,hybrid,True,12.583333333333334
+aware,17,hybrid,False,13.233333333333333
+aware,18,hybrid,False,0.0
+aware,19,hybrid,True,17.95
+aware,20,hybrid,False,0.0
+aware,21,hybrid,False,2.4166666666666665
+aware,22,hybrid,False,0.0
+aware,23,hybrid,False,0.0
+aware,24,hybrid,False,0.0
+aware,25,hybrid,False,0.0
+aware,26,hybrid,True,5.7
+aware,27,hybrid,False,0.0
+aware,28,hybrid,True,11.5
+aware,29,hybrid,True,15.783333333333333
+aware,30,hybrid,False,0.3
+aware,31,hybrid,False,0.0
+aware,32,hybrid,False,3.6166666666666667
+aware,33,hybrid,True,18.95
+aware,34,hybrid,False,0.0
+aware,35,hybrid,False,7.75
+aware,36,hybrid,False,12.5
+aware,37,hybrid,False,0.0
+aware,38,hybrid,True,12.35
+aware,39,hybrid,True,20.866666666666667
+aware,40,hybrid,False,1.8166666666666667
+aware,41,hybrid,True,11.466666666666667
+aware,42,hybrid,True,13.433333333333334
+aware,43,hybrid,False,8.716666666666667
+aware,44,hybrid,False,6.0
+aware,45,hybrid,False,0.0
+aware,46,hybrid,False,0.0
+aware,47,hybrid,True,18.066666666666666
+aware,48,hybrid,False,9.266666666666667
+aware,49,hybrid,True,16.833333333333332
+aware,50,hybrid,True,8.5
+aware,51,hybrid,False,1.9666666666666666
+aware,52,hybrid,True,11.85
+aware,53,hybrid,True,9.6
+aware,54,hybrid,False,13.783333333333333
+aware,55,hybrid,False,0.0
+aware,56,hybrid,True,7.45
+aware,57,hybrid,True,7.733333333333333
+aware,58,hybrid,False,8.45
+aware,59,hybrid,False,0.0
+aware,60,hybrid,False,0.7333333333333333
+aware,61,hybrid,False,2.6666666666666665
+aware,62,hybrid,False,11.883333333333333
+aware,63,hybrid,False,0.0
+aware,64,hybrid,False,0.0
+aware,65,hybrid,False,0.0
+aware,66,hybrid,True,7.666666666666667
+aware,67,hybrid,False,0.0
+aware,68,hybrid,False,0.0
+aware,69,hybrid,False,2.95
+aware,70,hybrid,True,23.883333333333333
+aware,71,hybrid,False,0.0
+aware,72,hybrid,True,5.2
+aware,73,hybrid,True,17.266666666666666
+aware,74,hybrid,False,0.0
+aware,75,hybrid,True,20.583333333333332
+aware,76,hybrid,True,23.083333333333332
+aware,77,hybrid,True,16.133333333333333
+aware,78,hybrid,True,17.283333333333335
+aware,79,hybrid,False,0.0
+aware,80,hybrid,False,2.0
+aware,81,hybrid,False,0.0
+aware,82,hybrid,True,12.366666666666667
+aware,83,hybrid,True,14.4
+aware,84,hybrid,False,21.066666666666666
+aware,85,hybrid,False,0.0
+aware,86,hybrid,False,0.0
+aware,87,hybrid,True,10.383333333333333
+aware,88,hybrid,False,7.083333333333333
+aware,89,hybrid,False,11.683333333333334
+aware,90,hybrid,True,11.933333333333334
+aware,91,hybrid,False,0.0
+aware,92,hybrid,False,0.0
+aware,93,hybrid,False,0.0
+aware,94,hybrid,True,20.9
+aware,95,hybrid,False,0.0
+aware,96,hybrid,True,11.05
+aware,97,hybrid,False,0.0
+aware,98,hybrid,False,0.0
+aware,99,hybrid,True,18.95
+aware,0,zone trusted,False,8.45
+aware,1,zone trusted,False,0.0
+aware,2,zone trusted,False,8.45
+aware,3,zone trusted,True,16.15
+aware,4,zone trusted,False,7.366666666666666
+aware,5,zone trusted,False,0.0
+aware,6,zone trusted,True,15.65
+aware,7,zone trusted,True,8.55
+aware,8,zone trusted,False,11.833333333333334
+aware,9,zone trusted,False,0.0
+aware,10,zone trusted,False,5.8
+aware,11,zone trusted,False,0.0
+aware,12,zone trusted,False,0.0
+aware,13,zone trusted,True,20.45
+aware,14,zone trusted,True,25.883333333333333
+aware,15,zone trusted,False,6.216666666666667
+aware,16,zone trusted,False,0.0
+aware,17,zone trusted,False,0.0
+aware,18,zone trusted,False,0.0
+aware,19,zone trusted,False,1.5166666666666666
+aware,20,zone trusted,False,0.0
+aware,21,zone trusted,True,17.566666666666666
+aware,22,zone trusted,False,0.0
+aware,23,zone trusted,True,15.116666666666667
+aware,24,zone trusted,False,0.0
+aware,25,zone trusted,False,0.0
+aware,26,zone trusted,False,0.0
+aware,27,zone trusted,True,12.216666666666667
+aware,28,zone trusted,True,7.233333333333333
+aware,29,zone trusted,True,16.683333333333334
+aware,30,zone trusted,False,0.3
+aware,31,zone trusted,False,0.0
+aware,32,zone trusted,False,0.0
+aware,33,zone trusted,False,0.0
+aware,34,zone trusted,False,0.0
+aware,35,zone trusted,False,24.333333333333332
+aware,36,zone trusted,False,0.0
+aware,37,zone trusted,False,0.0
+aware,38,zone trusted,False,0.0
+aware,39,zone trusted,True,21.75
+aware,40,zone trusted,False,5.116666666666666
+aware,41,zone trusted,False,0.0
+aware,42,zone trusted,False,0.0
+aware,43,zone trusted,True,16.983333333333334
+aware,44,zone trusted,False,20.033333333333335
+aware,45,zone trusted,False,0.0
+aware,46,zone trusted,False,4.05
+aware,47,zone trusted,True,18.783333333333335
+aware,48,zone trusted,False,20.016666666666666
+aware,49,zone trusted,True,14.833333333333334
+aware,50,zone trusted,False,8.35
+aware,51,zone trusted,False,15.766666666666667
+aware,52,zone trusted,False,5.483333333333333
+aware,53,zone trusted,True,8.016666666666667
+aware,54,zone trusted,False,4.533333333333333
+aware,55,zone trusted,True,21.933333333333334
+aware,56,zone trusted,False,0.0
+aware,57,zone trusted,False,9.116666666666667
+aware,58,zone trusted,False,15.416666666666666
+aware,59,zone trusted,False,0.0
+aware,60,zone trusted,False,0.7666666666666667
+aware,61,zone trusted,False,16.883333333333333
+aware,62,zone trusted,False,1.6666666666666667
+aware,63,zone trusted,True,2.95
+aware,64,zone trusted,False,0.0
+aware,65,zone trusted,False,0.0
+aware,66,zone trusted,False,0.0
+aware,67,zone trusted,False,0.0
+aware,68,zone trusted,False,2.716666666666667
+aware,69,zone trusted,False,18.116666666666667
+aware,70,zone trusted,True,23.883333333333333
+aware,71,zone trusted,True,21.966666666666665
+aware,72,zone trusted,True,12.7
+aware,73,zone trusted,True,15.233333333333333
+aware,74,zone trusted,True,7.333333333333333
+aware,75,zone trusted,True,15.533333333333333
+aware,76,zone trusted,True,23.083333333333332
+aware,77,zone trusted,True,16.133333333333333
+aware,78,zone trusted,True,20.916666666666668
+aware,79,zone trusted,False,0.0
+aware,80,zone trusted,False,23.416666666666668
+aware,81,zone trusted,False,11.316666666666666
+aware,82,zone trusted,False,0.0
+aware,83,zone trusted,False,0.0
+aware,84,zone trusted,True,23.966666666666665
+aware,85,zone trusted,False,0.0
+aware,86,zone trusted,False,0.0
+aware,87,zone trusted,False,0.0
+aware,88,zone trusted,False,0.0
+aware,89,zone trusted,False,2.1166666666666667
+aware,90,zone trusted,False,0.0
+aware,91,zone trusted,True,11.2
+aware,92,zone trusted,False,0.0
+aware,93,zone trusted,False,0.0
+aware,94,zone trusted,True,20.116666666666667
+aware,95,zone trusted,False,0.0
+aware,96,zone trusted,True,11.25
+aware,97,zone trusted,False,7.966666666666667
+aware,98,zone trusted,True,12.116666666666667
+aware,99,zone trusted,False,8.2
+aware,0,takeover,False,0.0
+aware,1,takeover,True,6.633333333333334
+aware,2,takeover,True,26.516666666666666
+aware,3,takeover,True,16.866666666666667
+aware,4,takeover,True,19.733333333333334
+aware,5,takeover,False,0.0
+aware,6,takeover,True,5.433333333333334
+aware,7,takeover,True,21.966666666666665
+aware,8,takeover,True,18.65
+aware,9,takeover,True,18.083333333333332
+aware,10,takeover,True,27.6
+aware,11,takeover,True,16.116666666666667
+aware,12,takeover,False,0.0
+aware,13,takeover,True,20.45
+aware,14,takeover,True,16.0
+aware,15,takeover,True,9.233333333333333
+aware,16,takeover,True,19.333333333333332
+aware,17,takeover,True,23.133333333333333
+aware,18,takeover,False,0.0
+aware,19,takeover,True,18.183333333333334
+aware,20,takeover,False,0.0
+aware,21,takeover,False,17.366666666666667
+aware,22,takeover,True,10.05
+aware,23,takeover,False,0.0
+aware,24,takeover,False,0.0
+aware,25,takeover,False,0.0
+aware,26,takeover,False,0.0
+aware,27,takeover,True,2.1166666666666667
+aware,28,takeover,True,11.35
+aware,29,takeover,True,12.9
+aware,30,takeover,False,0.3
+aware,31,takeover,False,0.0
+aware,32,takeover,True,18.1
+aware,33,takeover,False,0.0
+aware,34,takeover,False,0.0
+aware,35,takeover,False,24.316666666666666
+aware,36,takeover,True,21.016666666666666
+aware,37,takeover,False,0.0
+aware,38,takeover,False,0.0
+aware,39,takeover,True,18.433333333333334
+aware,40,takeover,True,21.016666666666666
+aware,41,takeover,False,0.0
+aware,42,takeover,False,0.0
+aware,43,takeover,True,18.383333333333333
+aware,44,takeover,False,19.983333333333334
+aware,45,takeover,False,0.0
+aware,46,takeover,False,0.0
+aware,47,takeover,True,19.35
+aware,48,takeover,False,20.083333333333332
+aware,49,takeover,True,13.483333333333333
+aware,50,takeover,True,13.466666666666667
+aware,51,takeover,False,15.766666666666667
+aware,52,takeover,True,20.233333333333334
+aware,53,takeover,True,9.2
+aware,54,takeover,True,23.633333333333333
+aware,55,takeover,True,14.733333333333333
+aware,56,takeover,False,0.0
+aware,57,takeover,True,18.1
+aware,58,takeover,False,15.416666666666666
+aware,59,takeover,False,0.0
+aware,60,takeover,False,7.25
+aware,61,takeover,False,16.766666666666666
+aware,62,takeover,True,9.966666666666667
+aware,63,takeover,False,0.0
+aware,64,takeover,False,0.03333333333333333
+aware,65,takeover,False,0.0
+aware,66,takeover,True,19.333333333333332
+aware,67,takeover,True,5.95
+aware,68,takeover,False,0.0
+aware,69,takeover,False,9.7
+aware,70,takeover,True,23.883333333333333
+aware,71,takeover,True,4.833333333333333
+aware,72,takeover,False,0.0
+aware,73,takeover,True,16.383333333333333
+aware,74,takeover,True,1.9166666666666667
+aware,75,takeover,True,24.516666666666666
+aware,76,takeover,True,23.083333333333332
+aware,77,takeover,True,16.133333333333333
+aware,78,takeover,True,25.083333333333332
+aware,79,takeover,False,0.0
+aware,80,takeover,True,23.416666666666668
+aware,81,takeover,True,11.35
+aware,82,takeover,False,0.0
+aware,83,takeover,False,0.0
+aware,84,takeover,True,23.966666666666665
+aware,85,takeover,True,16.2
+aware,86,takeover,False,0.0
+aware,87,takeover,False,0.0
+aware,88,takeover,True,19.666666666666668
+aware,89,takeover,True,15.116666666666667
+aware,90,takeover,False,0.0
+aware,91,takeover,False,0.0
+aware,92,takeover,True,14.95
+aware,93,takeover,False,0.0
+aware,94,takeover,True,20.833333333333332
+aware,95,takeover,False,0.0
+aware,96,takeover,True,10.516666666666667
+aware,97,takeover,True,19.55
+aware,98,takeover,False,0.0
+aware,99,takeover,True,22.65
+aware,100,no action,False,0.2833333333333333
+aware,101,no action,True,19.266666666666666
+aware,102,no action,True,14.533333333333333
+aware,103,no action,True,16.866666666666667
+aware,104,no action,False,1.8833333333333333
+aware,105,no action,True,8.1
+aware,106,no action,False,0.0
+aware,107,no action,True,13.583333333333334
+aware,108,no action,False,0.0
+aware,109,no action,True,10.2
+aware,110,no action,False,2.35
+aware,111,no action,False,0.0
+aware,112,no action,True,10.433333333333334
+aware,113,no action,True,9.55
+aware,114,no action,False,1.5
+aware,115,no action,True,14.633333333333333
+aware,116,no action,False,0.0
+aware,117,no action,False,1.5333333333333334
+aware,118,no action,False,0.0
+aware,119,no action,False,0.0
+aware,120,no action,False,1.7333333333333334
+aware,121,no action,True,16.666666666666668
+aware,122,no action,False,0.38333333333333336
+aware,123,no action,True,21.4
+aware,124,no action,False,0.0
+aware,125,no action,False,1.75
+aware,126,no action,True,17.966666666666665
+aware,127,no action,True,21.5
+aware,128,no action,False,1.7833333333333334
+aware,129,no action,True,15.35
+aware,130,no action,True,21.933333333333334
+aware,131,no action,False,0.0
+aware,132,no action,True,11.15
+aware,133,no action,True,16.566666666666666
+aware,134,no action,False,1.4
+aware,135,no action,False,0.0
+aware,136,no action,False,0.0
+aware,137,no action,False,1.2833333333333334
+aware,138,no action,False,0.0
+aware,139,no action,True,10.0
+aware,140,no action,True,22.6
+aware,141,no action,True,23.983333333333334
+aware,142,no action,False,0.0
+aware,143,no action,False,0.0
+aware,144,no action,False,0.7666666666666667
+aware,145,no action,True,14.65
+aware,146,no action,True,13.383333333333333
+aware,147,no action,True,15.05
+aware,148,no action,False,0.0
+aware,149,no action,False,0.0
+aware,150,no action,False,0.0
+aware,151,no action,True,16.65
+aware,152,no action,True,20.016666666666666
+aware,153,no action,True,20.483333333333334
+aware,154,no action,True,26.216666666666665
+aware,155,no action,True,13.85
+aware,156,no action,False,0.0
+aware,157,no action,True,18.0
+aware,158,no action,True,12.8
+aware,159,no action,True,21.0
+aware,160,no action,True,24.516666666666666
+aware,161,no action,True,12.15
+aware,162,no action,False,0.0
+aware,163,no action,False,0.8333333333333334
+aware,164,no action,True,13.0
+aware,165,no action,True,14.35
+aware,166,no action,True,16.2
+aware,167,no action,False,0.0
+aware,168,no action,True,9.916666666666666
+aware,169,no action,False,0.0
+aware,170,no action,True,14.75
+aware,171,no action,True,23.766666666666666
+aware,172,no action,True,15.166666666666666
+aware,173,no action,True,20.566666666666666
+aware,174,no action,False,1.7666666666666666
+aware,175,no action,True,13.816666666666666
+aware,176,no action,False,0.0
+aware,177,no action,True,13.333333333333334
+aware,178,no action,False,1.1833333333333333
+aware,179,no action,False,0.0
+aware,180,no action,False,0.0
+aware,181,no action,True,11.516666666666667
+aware,182,no action,True,21.7
+aware,183,no action,False,1.9833333333333334
+aware,184,no action,True,19.016666666666666
+aware,185,no action,True,16.383333333333333
+aware,186,no action,False,0.9666666666666667
+aware,187,no action,True,19.483333333333334
+aware,188,no action,False,0.0
+aware,189,no action,False,8.233333333333333
+aware,190,no action,False,4.616666666666666
+aware,191,no action,True,19.766666666666666
+aware,192,no action,False,0.0
+aware,193,no action,False,1.1166666666666667
+aware,194,no action,False,0.8833333333333333
+aware,195,no action,True,14.833333333333334
+aware,196,no action,True,15.85
+aware,197,no action,False,1.6166666666666667
+aware,198,no action,True,21.85
+aware,199,no action,False,0.0
+aware,100,limit,False,0.9833333333333333
+aware,101,limit,True,19.266666666666666
+aware,102,limit,True,14.1
+aware,103,limit,True,10.8
+aware,104,limit,False,1.9666666666666666
+aware,105,limit,False,1.3166666666666667
+aware,106,limit,False,0.0
+aware,107,limit,False,0.0
+aware,108,limit,False,0.0
+aware,109,limit,True,6.716666666666667
+aware,110,limit,False,0.0
+aware,111,limit,False,0.0
+aware,112,limit,False,0.0
+aware,113,limit,True,5.116666666666666
+aware,114,limit,False,0.06666666666666667
+aware,115,limit,True,8.65
+aware,116,limit,False,0.0
+aware,117,limit,False,1.55
+aware,118,limit,False,0.0
+aware,119,limit,False,0.0
+aware,120,limit,False,0.0
+aware,121,limit,False,3.45
+aware,122,limit,False,0.0
+aware,123,limit,True,21.533333333333335
+aware,124,limit,False,0.0
+aware,125,limit,True,10.3
+aware,126,limit,True,17.983333333333334
+aware,127,limit,True,21.5
+aware,128,limit,True,9.766666666666667
+aware,129,limit,True,14.95
+aware,130,limit,True,21.616666666666667
+aware,131,limit,False,0.0
+aware,132,limit,True,3.316666666666667
+aware,133,limit,True,14.733333333333333
+aware,134,limit,False,0.0
+aware,135,limit,False,0.0
+aware,136,limit,False,0.0
+aware,137,limit,False,0.0
+aware,138,limit,False,0.0
+aware,139,limit,True,4.283333333333333
+aware,140,limit,True,22.6
+aware,141,limit,True,24.016666666666666
+aware,142,limit,False,0.0
+aware,143,limit,False,0.0
+aware,144,limit,False,0.0
+aware,145,limit,False,0.45
+aware,146,limit,True,10.866666666666667
+aware,147,limit,True,14.05
+aware,148,limit,False,0.0
+aware,149,limit,False,0.0
+aware,150,limit,False,0.0
+aware,151,limit,False,0.0
+aware,152,limit,False,0.0
+aware,153,limit,True,20.416666666666668
+aware,154,limit,True,26.216666666666665
+aware,155,limit,True,9.483333333333333
+aware,156,limit,False,0.0
+aware,157,limit,False,0.0
+aware,158,limit,False,2.6166666666666667
+aware,159,limit,True,20.716666666666665
+aware,160,limit,True,24.516666666666666
+aware,161,limit,False,2.0
+aware,162,limit,False,0.0
+aware,163,limit,False,0.0
+aware,164,limit,False,0.0
+aware,165,limit,False,0.4166666666666667
+aware,166,limit,True,16.2
+aware,167,limit,False,0.0
+aware,168,limit,False,0.9666666666666667
+aware,169,limit,False,0.0
+aware,170,limit,True,15.616666666666667
+aware,171,limit,True,24.0
+aware,172,limit,True,15.166666666666666
+aware,173,limit,True,21.2
+aware,174,limit,True,12.383333333333333
+aware,175,limit,True,11.083333333333334
+aware,176,limit,False,0.0
+aware,177,limit,False,0.0
+aware,178,limit,False,1.2
+aware,179,limit,False,0.0
+aware,180,limit,False,0.0
+aware,181,limit,True,6.783333333333333
+aware,182,limit,True,20.883333333333333
+aware,183,limit,True,7.466666666666667
+aware,184,limit,True,13.133333333333333
+aware,185,limit,False,0.0
+aware,186,limit,True,9.666666666666666
+aware,187,limit,True,16.516666666666666
+aware,188,limit,False,0.0
+aware,189,limit,False,7.4
+aware,190,limit,False,7.383333333333334
+aware,191,limit,True,19.6
+aware,192,limit,False,1.0
+aware,193,limit,False,1.3666666666666667
+aware,194,limit,False,0.0
+aware,195,limit,False,1.8333333333333333
+aware,196,limit,True,16.15
+aware,197,limit,False,1.0333333333333334
+aware,198,limit,True,21.833333333333332
+aware,199,limit,False,0.0
+aware,100,selective,True,21.916666666666668
+aware,101,selective,True,19.233333333333334
+aware,102,selective,False,0.0
+aware,103,selective,False,0.0
+aware,104,selective,False,21.15
+aware,105,selective,False,0.0
+aware,106,selective,False,0.0
+aware,107,selective,False,0.0
+aware,108,selective,False,0.7666666666666667
+aware,109,selective,True,15.316666666666666
+aware,110,selective,True,22.283333333333335
+aware,111,selective,False,0.0
+aware,112,selective,True,9.7
+aware,113,selective,False,0.0
+aware,114,selective,True,8.683333333333334
+aware,115,selective,False,0.0
+aware,116,selective,True,5.283333333333333
+aware,117,selective,False,21.266666666666666
+aware,118,selective,False,0.0
+aware,119,selective,False,0.0
+aware,120,selective,False,0.0
+aware,121,selective,True,22.85
+aware,122,selective,True,8.616666666666667
+aware,123,selective,True,23.116666666666667
+aware,124,selective,False,0.0
+aware,125,selective,True,21.5
+aware,126,selective,True,18.1
+aware,127,selective,True,22.533333333333335
+aware,128,selective,True,21.116666666666667
+aware,129,selective,True,17.533333333333335
+aware,130,selective,False,0.0
+aware,131,selective,False,0.0
+aware,132,selective,True,17.65
+aware,133,selective,False,0.0
+aware,134,selective,True,7.35
+aware,135,selective,True,21.716666666666665
+aware,136,selective,False,0.0
+aware,137,selective,False,0.0
+aware,138,selective,False,0.0
+aware,139,selective,False,0.0
+aware,140,selective,True,22.6
+aware,141,selective,True,24.9
+aware,142,selective,False,0.0
+aware,143,selective,False,0.0
+aware,144,selective,True,15.45
+aware,145,selective,False,10.85
+aware,146,selective,False,0.0
+aware,147,selective,True,14.466666666666667
+aware,148,selective,True,9.5
+aware,149,selective,False,0.0
+aware,150,selective,False,0.0
+aware,151,selective,True,20.433333333333334
+aware,152,selective,False,0.0
+aware,153,selective,True,21.783333333333335
+aware,154,selective,True,26.4
+aware,155,selective,False,0.0
+aware,156,selective,False,0.0
+aware,157,selective,False,7.616666666666666
+aware,158,selective,True,16.033333333333335
+aware,159,selective,True,20.55
+aware,160,selective,True,24.516666666666666
+aware,161,selective,True,13.166666666666666
+aware,162,selective,False,0.0
+aware,163,selective,False,0.0
+aware,164,selective,False,0.7166666666666667
+aware,165,selective,False,16.366666666666667
+aware,166,selective,True,16.266666666666666
+aware,167,selective,False,0.0
+aware,168,selective,False,0.0
+aware,169,selective,False,0.0
+aware,170,selective,True,15.383333333333333
+aware,171,selective,True,25.016666666666666
+aware,172,selective,True,15.05
+aware,173,selective,True,21.3
+aware,174,selective,True,22.733333333333334
+aware,175,selective,False,0.0
+aware,176,selective,False,0.0
+aware,177,selective,False,0.0
+aware,178,selective,False,20.433333333333334
+aware,179,selective,False,0.0
+aware,180,selective,True,7.733333333333333
+aware,181,selective,True,16.2
+aware,182,selective,True,23.866666666666667
+aware,183,selective,False,4.466666666666667
+aware,184,selective,True,22.1
+aware,185,selective,True,20.683333333333334
+aware,186,selective,False,0.9333333333333333
+aware,187,selective,False,0.0
+aware,188,selective,False,0.0
+aware,189,selective,False,18.483333333333334
+aware,190,selective,False,18.6
+aware,191,selective,True,21.266666666666666
+aware,192,selective,False,0.0
+aware,193,selective,False,0.0
+aware,194,selective,False,0.0
+aware,195,selective,False,14.883333333333333
+aware,196,selective,True,16.083333333333332
+aware,197,selective,True,20.466666666666665
+aware,198,selective,True,21.833333333333332
+aware,199,selective,False,0.0
+aware,100,hybrid,True,19.733333333333334
+aware,101,hybrid,True,19.066666666666666
+aware,102,hybrid,True,14.1
+aware,103,hybrid,True,9.733333333333333
+aware,104,hybrid,False,1.9666666666666666
+aware,105,hybrid,False,0.0
+aware,106,hybrid,False,0.0
+aware,107,hybrid,False,0.0
+aware,108,hybrid,False,0.0
+aware,109,hybrid,True,7.0
+aware,110,hybrid,True,16.916666666666668
+aware,111,hybrid,False,0.0
+aware,112,hybrid,False,0.0
+aware,113,hybrid,False,0.0
+aware,114,hybrid,False,0.06666666666666667
+aware,115,hybrid,False,0.0
+aware,116,hybrid,False,0.0
+aware,117,hybrid,False,1.55
+aware,118,hybrid,False,0.0
+aware,119,hybrid,False,0.0
+aware,120,hybrid,False,0.0
+aware,121,hybrid,True,21.3
+aware,122,hybrid,False,0.0
+aware,123,hybrid,True,21.533333333333335
+aware,124,hybrid,False,0.0
+aware,125,hybrid,False,12.416666666666666
+aware,126,hybrid,True,17.983333333333334
+aware,127,hybrid,True,21.5
+aware,128,hybrid,False,14.1
+aware,129,hybrid,False,2.7666666666666666
+aware,130,hybrid,True,21.616666666666667
+aware,131,hybrid,False,0.0
+aware,132,hybrid,True,8.216666666666667
+aware,133,hybrid,True,17.233333333333334
+aware,134,hybrid,False,0.0
+aware,135,hybrid,True,18.666666666666668
+aware,136,hybrid,False,0.0
+aware,137,hybrid,True,15.033333333333333
+aware,138,hybrid,False,0.0
+aware,139,hybrid,False,0.0
+aware,140,hybrid,True,22.6
+aware,141,hybrid,True,24.016666666666666
+aware,142,hybrid,False,0.0
+aware,143,hybrid,False,0.0
+aware,144,hybrid,False,0.0
+aware,145,hybrid,False,2.216666666666667
+aware,146,hybrid,False,0.0
+aware,147,hybrid,False,8.05
+aware,148,hybrid,False,0.0
+aware,149,hybrid,False,0.0
+aware,150,hybrid,False,0.0
+aware,151,hybrid,True,9.816666666666666
+aware,152,hybrid,True,18.566666666666666
+aware,153,hybrid,True,20.416666666666668
+aware,154,hybrid,True,26.216666666666665
+aware,155,hybrid,True,12.9
+aware,156,hybrid,False,0.0
+aware,157,hybrid,True,15.483333333333333
+aware,158,hybrid,True,14.983333333333333
+aware,159,hybrid,True,18.516666666666666
+aware,160,hybrid,True,21.366666666666667
+aware,161,hybrid,False,2.35
+aware,162,hybrid,False,0.0
+aware,163,hybrid,False,0.0
+aware,164,hybrid,True,11.283333333333333
+aware,165,hybrid,True,15.816666666666666
+aware,166,hybrid,True,16.2
+aware,167,hybrid,False,0.0
+aware,168,hybrid,False,3.9166666666666665
+aware,169,hybrid,False,0.0
+aware,170,hybrid,True,15.666666666666666
+aware,171,hybrid,True,24.0
+aware,172,hybrid,True,15.166666666666666
+aware,173,hybrid,True,21.2
+aware,174,hybrid,True,17.5
+aware,175,hybrid,True,6.25
+aware,176,hybrid,False,0.0
+aware,177,hybrid,False,0.0
+aware,178,hybrid,False,1.2
+aware,179,hybrid,False,0.0
+aware,180,hybrid,True,16.166666666666668
+aware,181,hybrid,True,13.416666666666666
+aware,182,hybrid,True,20.883333333333333
+aware,183,hybrid,True,14.583333333333334
+aware,184,hybrid,True,19.283333333333335
+aware,185,hybrid,False,0.0
+aware,186,hybrid,True,14.816666666666666
+aware,187,hybrid,True,13.383333333333333
+aware,188,hybrid,False,0.0
+aware,189,hybrid,False,7.4
+aware,190,hybrid,False,7.383333333333334
+aware,191,hybrid,True,19.6
+aware,192,hybrid,True,9.383333333333333
+aware,193,hybrid,False,0.0
+aware,194,hybrid,False,0.08333333333333333
+aware,195,hybrid,False,14.9
+aware,196,hybrid,True,15.8
+aware,197,hybrid,True,21.85
+aware,198,hybrid,True,21.833333333333332
+aware,199,hybrid,False,0.0
+aware,100,zone trusted,True,21.9
+aware,101,zone trusted,True,19.016666666666666
+aware,102,zone trusted,False,0.0
+aware,103,zone trusted,False,0.0
+aware,104,zone trusted,False,21.216666666666665
+aware,105,zone trusted,False,1.2333333333333334
+aware,106,zone trusted,False,0.0
+aware,107,zone trusted,False,0.0
+aware,108,zone trusted,True,3.9833333333333334
+aware,109,zone trusted,False,7.5
+aware,110,zone trusted,False,2.183333333333333
+aware,111,zone trusted,False,0.0
+aware,112,zone trusted,False,0.0
+aware,113,zone trusted,True,8.966666666666667
+aware,114,zone trusted,False,0.7333333333333333
+aware,115,zone trusted,True,9.833333333333334
+aware,116,zone trusted,False,0.016666666666666666
+aware,117,zone trusted,False,20.533333333333335
+aware,118,zone trusted,True,6.616666666666666
+aware,119,zone trusted,False,0.0
+aware,120,zone trusted,False,0.0
+aware,121,zone trusted,False,0.0
+aware,122,zone trusted,False,0.0
+aware,123,zone trusted,False,2.716666666666667
+aware,124,zone trusted,False,0.0
+aware,125,zone trusted,False,4.183333333333334
+aware,126,zone trusted,True,19.516666666666666
+aware,127,zone trusted,True,23.883333333333333
+aware,128,zone trusted,False,1.85
+aware,129,zone trusted,False,2.85
+aware,130,zone trusted,False,0.0
+aware,131,zone trusted,True,12.316666666666666
+aware,132,zone trusted,False,0.0
+aware,133,zone trusted,True,3.4166666666666665
+aware,134,zone trusted,False,0.7666666666666667
+aware,135,zone trusted,True,19.366666666666667
+aware,136,zone trusted,False,0.0
+aware,137,zone trusted,True,19.95
+aware,138,zone trusted,True,14.533333333333333
+aware,139,zone trusted,True,8.666666666666666
+aware,140,zone trusted,False,0.0
+aware,141,zone trusted,False,5.333333333333333
+aware,142,zone trusted,False,0.0
+aware,143,zone trusted,False,0.0
+aware,144,zone trusted,False,0.0
+aware,145,zone trusted,False,2.2666666666666666
+aware,146,zone trusted,True,12.683333333333334
+aware,147,zone trusted,True,20.433333333333334
+aware,148,zone trusted,False,1.1333333333333333
+aware,149,zone trusted,True,3.3333333333333335
+aware,150,zone trusted,False,0.0
+aware,151,zone trusted,False,0.0
+aware,152,zone trusted,True,16.066666666666666
+aware,153,zone trusted,False,0.0
+aware,154,zone trusted,False,0.0
+aware,155,zone trusted,False,0.0
+aware,156,zone trusted,False,0.0
+aware,157,zone trusted,False,10.633333333333333
+aware,158,zone trusted,True,15.8
+aware,159,zone trusted,False,0.0
+aware,160,zone trusted,True,21.3
+aware,161,zone trusted,True,17.583333333333332
+aware,162,zone trusted,True,14.5
+aware,163,zone trusted,True,6.866666666666666
+aware,164,zone trusted,False,0.0
+aware,165,zone trusted,False,7.633333333333334
+aware,166,zone trusted,True,16.25
+aware,167,zone trusted,False,1.7333333333333334
+aware,168,zone trusted,False,0.0
+aware,169,zone trusted,True,13.916666666666666
+aware,170,zone trusted,True,17.016666666666666
+aware,171,zone trusted,False,0.0
+aware,172,zone trusted,True,15.816666666666666
+aware,173,zone trusted,True,20.2
+aware,174,zone trusted,False,0.0
+aware,175,zone trusted,False,7.933333333333334
+aware,176,zone trusted,False,0.0
+aware,177,zone trusted,False,0.0
+aware,178,zone trusted,False,1.2333333333333334
+aware,179,zone trusted,False,0.0
+aware,180,zone trusted,False,9.4
+aware,181,zone trusted,True,16.233333333333334
+aware,182,zone trusted,True,23.2
+aware,183,zone trusted,True,13.35
+aware,184,zone trusted,True,19.516666666666666
+aware,185,zone trusted,True,14.283333333333333
+aware,186,zone trusted,False,2.8333333333333335
+aware,187,zone trusted,True,8.383333333333333
+aware,188,zone trusted,False,0.0
+aware,189,zone trusted,False,18.516666666666666
+aware,190,zone trusted,False,17.883333333333333
+aware,191,zone trusted,False,0.0
+aware,192,zone trusted,False,0.0
+aware,193,zone trusted,True,10.3
+aware,194,zone trusted,True,14.9
+aware,195,zone trusted,False,9.95
+aware,196,zone trusted,False,6.05
+aware,197,zone trusted,False,2.3833333333333333
+aware,198,zone trusted,True,21.7
+aware,199,zone trusted,False,0.0
+aware,100,takeover,True,21.916666666666668
+aware,101,takeover,True,16.683333333333334
+aware,102,takeover,False,0.0
+aware,103,takeover,False,0.0
+aware,104,takeover,False,21.15
+aware,105,takeover,False,0.0
+aware,106,takeover,False,0.0
+aware,107,takeover,False,0.0
+aware,108,takeover,False,0.0
+aware,109,takeover,True,15.666666666666666
+aware,110,takeover,True,18.916666666666668
+aware,111,takeover,False,0.0
+aware,112,takeover,True,16.283333333333335
+aware,113,takeover,False,0.0
+aware,114,takeover,True,11.4
+aware,115,takeover,True,15.333333333333334
+aware,116,takeover,True,5.3
+aware,117,takeover,False,21.266666666666666
+aware,118,takeover,False,0.0
+aware,119,takeover,False,0.0
+aware,120,takeover,False,0.0
+aware,121,takeover,True,23.366666666666667
+aware,122,takeover,True,9.15
+aware,123,takeover,True,23.816666666666666
+aware,124,takeover,False,0.0
+aware,125,takeover,True,12.233333333333333
+aware,126,takeover,True,17.766666666666666
+aware,127,takeover,True,21.583333333333332
+aware,128,takeover,True,17.816666666666666
+aware,129,takeover,True,17.533333333333335
+aware,130,takeover,False,0.0
+aware,131,takeover,False,0.0
+aware,132,takeover,False,0.0
+aware,133,takeover,False,2.566666666666667
+aware,134,takeover,True,7.35
+aware,135,takeover,True,20.5
+aware,136,takeover,False,0.0
+aware,137,takeover,False,0.0
+aware,138,takeover,False,0.0
+aware,139,takeover,False,0.0
+aware,140,takeover,True,22.6
+aware,141,takeover,True,25.683333333333334
+aware,142,takeover,False,0.0
+aware,143,takeover,False,0.0
+aware,144,takeover,True,15.45
+aware,145,takeover,True,10.116666666666667
+aware,146,takeover,True,11.533333333333333
+aware,147,takeover,True,16.133333333333333
+aware,148,takeover,True,9.5
+aware,149,takeover,True,11.35
+aware,150,takeover,False,0.0
+aware,151,takeover,True,21.733333333333334
+aware,152,takeover,True,7.466666666666667
+aware,153,takeover,True,22.616666666666667
+aware,154,takeover,True,26.2
+aware,155,takeover,False,0.0
+aware,156,takeover,False,0.0
+aware,157,takeover,False,11.583333333333334
+aware,158,takeover,True,17.733333333333334
+aware,159,takeover,True,20.466666666666665
+aware,160,takeover,True,24.483333333333334
+aware,161,takeover,True,19.716666666666665
+aware,162,takeover,False,0.0
+aware,163,takeover,False,0.0
+aware,164,takeover,True,10.116666666666667
+aware,165,takeover,False,18.133333333333333
+aware,166,takeover,True,17.0
+aware,167,takeover,False,0.0
+aware,168,takeover,False,0.0
+aware,169,takeover,False,0.0
+aware,170,takeover,True,12.05
+aware,171,takeover,True,24.983333333333334
+aware,172,takeover,True,15.066666666666666
+aware,173,takeover,True,19.183333333333334
+aware,174,takeover,True,14.4
+aware,175,takeover,True,8.083333333333334
+aware,176,takeover,False,0.0
+aware,177,takeover,False,0.0
+aware,178,takeover,False,20.433333333333334
+aware,179,takeover,False,0.0
+aware,180,takeover,True,21.75
+aware,181,takeover,True,16.233333333333334
+aware,182,takeover,True,23.866666666666667
+aware,183,takeover,True,10.233333333333333
+aware,184,takeover,True,20.966666666666665
+aware,185,takeover,True,21.75
+aware,186,takeover,True,13.566666666666666
+aware,187,takeover,True,11.633333333333333
+aware,188,takeover,False,0.0
+aware,189,takeover,False,18.5
+aware,190,takeover,False,18.6
+aware,191,takeover,True,21.916666666666668
+aware,192,takeover,False,1.3
+aware,193,takeover,True,10.283333333333333
+aware,194,takeover,False,0.0
+aware,195,takeover,False,14.866666666666667
+aware,196,takeover,True,17.016666666666666
+aware,197,takeover,True,18.216666666666665
+aware,198,takeover,True,22.1
+aware,199,takeover,False,0.0

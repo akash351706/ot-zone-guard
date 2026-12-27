@@ -40,6 +40,8 @@ On the Tennessee Eastman process, a plant model by other authors, with the same 
 
 **Hazard:** replacing signals can shut down a healthy plant during an ordinary process fault. Limiting is the safer form, and only for disturbances of a kind seen in training (48 of 200 otherwise). This is research code on simulated plants; do not connect it to real equipment.
 
+Model-aware attacker and takeover (`src/tep_extra.py`, 200 new runs each, hashed in `results/tep_extra_frozen.sha256`): an attacker who sends the gateway's own estimate plus 0.95 of the threshold causes 106/200 shutdowns without action, 86 with limiting and 68 with zone isolation, so the models must be protected. A latched virtual-sensor takeover did worse than replacement (57 vs 21 under attack, 52 vs 45 under faults). The gateway needs about 4 µs per value (`results/tep_timing.json`).
+
 ## Reproduce
 
 ```bash

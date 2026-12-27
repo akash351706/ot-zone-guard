@@ -1,0 +1,17 @@
+{
+ "limit": {
+  "ms_per_plant_minute": 0.09197056116666621,
+  "ms_per_value": 0.00437955053174601,
+  "values": 21
+ },
+ "hybrid": {
+  "ms_per_plant_minute": 0.08609340516671674,
+  "ms_per_value": 0.004099685960319845,
+  "values": 21
+ },
+ "takeover": {
+  "ms_per_plant_minute": 0.06633811716667044,
+  "ms_per_value": 0.00315895796031764,
+  "values": 21
+ }
+}
